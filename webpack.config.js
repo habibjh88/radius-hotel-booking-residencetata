@@ -17,6 +17,9 @@ module.exports = {
 	output: {
 		...defaults.output,
 		path: path.resolve( __dirname, 'build' ),
+		// Lazy chunks carry a content hash: the entry's version string does
+		// not cover them, so a plain `530.js` could stay cached after an update.
+		chunkFilename: '[name].[contenthash:8].js',
 	},
 	externals: {
 		...( defaults.externals || {} ),

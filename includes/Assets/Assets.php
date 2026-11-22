@@ -73,6 +73,14 @@ final class Assets {
 			true
 		);
 
+		// Where the bundle's lazy chunks live (read by src/admin/public-path.js),
+		// so they still load when an optimizer combines or moves admin.js.
+		wp_add_inline_script(
+			self::HANDLE,
+			'window.rtbpTataBuildUrl=' . wp_json_encode( RADIUS_HOTEL_BOOKING_TATA_URL . 'build/' ) . ';',
+			'before'
+		);
+
 		// What the add-on's screens need to know about the current user.
 		wp_localize_script(
 			self::HANDLE,

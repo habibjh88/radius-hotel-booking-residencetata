@@ -6,6 +6,8 @@
  * Pro, the add-on has no screens outside the free app: everything is added
  * through the `rtbp.*` filters (ADR-015).
  */
+// First: sets where lazy chunks load from (see the file).
+import './public-path';
 import { lazy } from 'react';
 import { addFilter } from '@wordpress/hooks';
 import { __ } from '@wordpress/i18n';
