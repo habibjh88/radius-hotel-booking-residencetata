@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingPro\Staff\ContractService;
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingTata\Staff\StaffNames;
@@ -67,7 +69,7 @@ final class EmployeeContractImporter extends AbstractImporter {
 				$context->report->issue( $this->key(), $legacy_id, __( 'Its staff member was not imported.', 'radius-hotel-booking-residencetata' ), 'error' );
 				continue;
 			}
-			$files = maybe_unserialize( (string) ( $row['file_path'] ?? '' ) );
+			$files = LegacySource::unserialize( (string) ( $row['file_path'] ?? '' ) );
 			if ( is_array( $files ) ? (bool) array_filter( $files ) : '' !== trim( (string) $files ) ) {
 				$context->report->issue( $this->key(), $legacy_id, __( 'The old contract has a document file; attach it to the staff file by hand.', 'radius-hotel-booking-residencetata' ) );
 			}

@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\EmployeePayRepository;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\EmployeePayService;
@@ -72,7 +74,7 @@ final class EmployeePayImporter extends AbstractImporter {
 		$context->report->found( $this->key(), count( $rows ) );
 		$extras = array();
 		foreach ( $context->source->rows( "SELECT user_id, meta_value FROM {usermeta} WHERE meta_key = 'staff_additional_pays'" ) as $meta ) {
-			$extras[ (int) $meta['user_id'] ] = maybe_unserialize( (string) $meta['meta_value'] );
+			$extras[ (int) $meta['user_id'] ] = LegacySource::unserialize( (string) $meta['meta_value'] );
 		}
 		$service = new EmployeePayService();
 		$profile = new EmployeePayRepository();

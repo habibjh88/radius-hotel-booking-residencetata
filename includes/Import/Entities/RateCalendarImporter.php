@@ -7,7 +7,7 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
-use RadiusTheme\RadiusHotelBooking\Services\Availability\CalendarService;
+use RadiusTheme\RadiusHotelBookingPro\Availability\CalendarService;
 use RadiusTheme\RadiusHotelBooking\Support\Dates;
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 
@@ -20,7 +20,8 @@ defined( 'ABSPATH' ) || exit;
  * that date (M08 migration notes); a text status `closed`, `unavailable` or
  * `blocked` counts too. Only dates from the cutover on — and not before
  * today, the calendar does not take past dates. Written through
- * `CalendarService::save()`, one cell per legacy row.
+ * Pro's `CalendarService::save()`, one cell per legacy row (listed only when
+ * Pro is loaded, `Plugin::importers()`).
  */
 final class RateCalendarImporter extends AbstractImporter {
 

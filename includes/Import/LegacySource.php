@@ -97,6 +97,21 @@ final class LegacySource {
 	}
 
 	/**
+	 * Unserialise a legacy value without ever creating objects (legacy rows may
+	 * hold staff-typed text; no class's __wakeup or __destruct may run).
+	 *
+	 * @param mixed $value Raw column value.
+	 * @return mixed
+	 */
+	public static function unserialize( $value ) {
+		if ( ! is_string( $value ) || ! is_serialized( $value ) ) {
+			return $value;
+		}
+		$result = @unserialize( trim( $value ), array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize, WordPress.PHP.NoSilencedErrors.Discouraged -- objects are never created (allowed_classes false).
+		return false === $result && 'b:0;' !== trim( $value ) ? $value : $result;
+	}
+
+	/**
 	 * Rows of a read-only query. `{name}` placeholders become legacy table
 	 * names (`{hbfwc_restata_rooms}`); values go through `$wpdb->prepare()`.
 	 *

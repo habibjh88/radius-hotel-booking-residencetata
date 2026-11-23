@@ -7,7 +7,7 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
-use RadiusTheme\RadiusHotelBooking\Services\Inventory\FloorService;
+use RadiusTheme\RadiusHotelBookingPro\Floors\FloorService;
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 
 defined( 'ABSPATH' ) || exit;

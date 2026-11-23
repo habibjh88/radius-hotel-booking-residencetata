@@ -139,6 +139,10 @@ final class LocalDefaults {
 		if ( isset( $sections['booking']['deskStartedSlots'] ) ) {
 			$sections['booking']['deskStartedSlots']['default'] = true;
 		}
+		// … and so does the website, until 30 minutes before the end (client review 5).
+		if ( isset( $sections['booking']['startedSlotsWebsite'] ) ) {
+			$sections['booking']['startedSlotsWebsite']['default'] = true;
+		}
 		// Pro's cash register (R3-T7): the desk opens it before taking any payment.
 		if ( isset( $sections['pro_cash_register']['requireOpen'] ) ) {
 			$sections['pro_cash_register']['requireOpen']['default'] = true;

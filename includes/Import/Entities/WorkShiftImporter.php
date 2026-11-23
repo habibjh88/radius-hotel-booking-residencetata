@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\WorkShiftRepository;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\WorkShiftService;
@@ -75,7 +77,7 @@ final class WorkShiftImporter extends AbstractImporter {
 		foreach ( $rows as $row ) {
 			$legacy_id = (int) $row['id'];
 			$name      = self::text( $row['name'] );
-			$days      = self::days( maybe_unserialize( (string) $row['schedules'] ) );
+			$days      = self::days( LegacySource::unserialize( (string) $row['schedules'] ) );
 			$input     = array(
 				'name'        => $name,
 				'description' => self::text( $row['description'] ?? '' ),

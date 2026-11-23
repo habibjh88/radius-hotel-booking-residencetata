@@ -169,7 +169,8 @@ final class Plugin {
 		if ( class_exists( $free . 'RoomTypeService' ) ) {
 			$importers[] = new \RadiusTheme\RadiusHotelBookingTata\Import\Entities\RoomTypeImporter();
 		}
-		if ( class_exists( $free . 'FloorService' ) ) {
+		// The floor writer moved to Pro (`floors`); the data stays in free's tables.
+		if ( class_exists( '\\RadiusTheme\\RadiusHotelBookingPro\\Floors\\FloorService' ) ) {
 			$importers[] = new \RadiusTheme\RadiusHotelBookingTata\Import\Entities\FloorImporter();
 		}
 		if ( class_exists( $free . 'RoomService' ) && class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Repositories\\RoomRepository' ) ) {
@@ -182,7 +183,8 @@ final class Plugin {
 		if ( class_exists( $pricing . 'RoomTypeRateService' ) && class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Repositories\\RoomTypeRateRepository' ) ) {
 			$importers[] = new \RadiusTheme\RadiusHotelBookingTata\Import\Entities\RoomTypeRateImporter();
 		}
-		if ( class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Services\\Availability\\CalendarService' ) ) {
+		// The rate calendar's writer moved to Pro (`room_calendar`); the data stays in free's tables.
+		if ( class_exists( '\\RadiusTheme\\RadiusHotelBookingPro\\Availability\\CalendarService' ) ) {
 			$importers[] = new \RadiusTheme\RadiusHotelBookingTata\Import\Entities\RateCalendarImporter();
 		}
 		if ( class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Services\\Guests\\GuestService' ) && class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Repositories\\GuestRepository' ) && class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Support\\Phone' ) ) {

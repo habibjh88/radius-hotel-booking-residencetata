@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\DeductionService;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\EmployeeDeductionRepository;
@@ -65,7 +67,7 @@ final class EmployeeDeductionImporter extends AbstractImporter {
 
 		foreach ( $metas as $meta ) {
 			$user_id = (int) $meta['user_id'];
-			$entries = maybe_unserialize( (string) $meta['meta_value'] );
+			$entries = LegacySource::unserialize( (string) $meta['meta_value'] );
 			if ( ! is_array( $entries ) ) {
 				continue;
 			}

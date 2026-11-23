@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBooking\Repositories\RoomTypeRateRepository;
 use RadiusTheme\RadiusHotelBooking\Services\Pricing\RoomTypeRateService;
 use RadiusTheme\RadiusHotelBooking\Support\Money;
@@ -163,7 +165,7 @@ final class RoomTypeRateImporter extends AbstractImporter {
 			$out[ $default ] = $this->rate( $context, $product_id . ':' . $default, true, $regular, $sale, $min );
 		}
 
-		$custom = maybe_unserialize( (string) ( $meta['_hbfwc_rate_plans'] ?? '' ) );
+		$custom = LegacySource::unserialize( (string) ( $meta['_hbfwc_rate_plans'] ?? '' ) );
 		foreach ( is_array( $custom ) ? $custom : array() as $key => $rate ) {
 			$term_id = absint( str_replace( 'rate_', '', (string) $key ) );
 			if ( ! $term_id || ! is_array( $rate ) ) {

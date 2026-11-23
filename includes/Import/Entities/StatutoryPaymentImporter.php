@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\EmployeeDeductionRepository;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\StatutoryService;
@@ -161,7 +163,7 @@ final class StatutoryPaymentImporter extends AbstractImporter {
 	private static function legacySlugs( ImportContext $context ): array {
 		$slugs = array();
 		foreach ( $context->source->rows( "SELECT meta_value FROM {usermeta} WHERE meta_key = 'staff_deductions'" ) as $meta ) {
-			foreach ( (array) maybe_unserialize( (string) $meta['meta_value'] ) as $entry ) {
+			foreach ( (array) LegacySource::unserialize( (string) $meta['meta_value'] ) as $entry ) {
 				$name = is_array( $entry ) ? (string) ( $entry['fields']['name'] ?? '' ) : '';
 				if ( '' !== $name ) {
 					$slugs[ str_replace( '-', '_', sanitize_title( self::text( $name ) ) ) ][] = 0;

@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingTata\Import\ImportContext;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\EmployeeDeductionRepository;
 use RadiusTheme\RadiusHotelBookingPro\Payroll\PayItemTypes;
@@ -196,7 +198,7 @@ final class PayrollHistoryImporter extends AbstractImporter {
 			foreach ( $source->rows( "SELECT payroll_item_id, parent_id, meta_key, meta_value, meta_type FROM {hbfwc_payroll_itemmeta} WHERE payroll_item_id IN ( $ids ) ORDER BY id" ) as $m ) {
 				if ( 0 === (int) $m['parent_id'] ) {
 					$meta[ (int) $m['payroll_item_id'] ][ (string) $m['meta_key'] ] = array(
-						'value' => maybe_unserialize( (string) $m['meta_value'] ),
+						'value' => LegacySource::unserialize( (string) $m['meta_value'] ),
 						'type'  => (string) $m['meta_type'],
 					);
 				}
@@ -523,7 +525,7 @@ final class PayrollHistoryImporter extends AbstractImporter {
 				continue;
 			}
 			list( $code, $unit ) = self::BALANCES[ $m[1] ];
-			$legacy_value        = maybe_unserialize( (string) $row['meta_value'] );
+			$legacy_value        = LegacySource::unserialize( (string) $row['meta_value'] );
 			$legacy              = is_array( $legacy_value ) ? array_sum( array_map( 'floatval', $legacy_value ) ) : (float) $legacy_value;
 			$column              = 'hours' === $unit ? 'quantity' : 'amount';
 			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, PluginCheck.Security.DirectDB.UnescapedDBParameter -- $column is one of two literals.

@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingPro\Access\PasscodeService;
 use RadiusTheme\RadiusHotelBookingPro\Access\ProfileFields;
 use RadiusTheme\RadiusHotelBookingPro\Access\UserAccessService;
@@ -58,7 +60,7 @@ final class StaffAccessImporter extends AbstractImporter {
 	 */
 	public function run( ImportContext $context ): void {
 		$source = $context->source;
-		$site   = LegacyAccessMap::translate( maybe_unserialize( (string) $source->value( "SELECT option_value FROM {options} WHERE option_name = 'hbfwc_rta_protected_dashboard'" ) ) );
+		$site   = LegacyAccessMap::translate( LegacySource::unserialize( (string) $source->value( "SELECT option_value FROM {options} WHERE option_name = 'hbfwc_rta_protected_dashboard'" ) ) );
 		$rows   = $source->rows(
 			"SELECT user_id, meta_key, meta_value FROM {usermeta}
 			WHERE meta_key IN ( 'hbfwc_rta_protected_dashboard', 'hbfwc_rta_protected_dashboard_extra', 'user_passcode' )"
@@ -80,7 +82,7 @@ final class StaffAccessImporter extends AbstractImporter {
 				$context->report->issue( $this->key(), $legacy_id, __( 'Not a staff member who was imported; their permissions and PIN were skipped.', 'radius-hotel-booking-residencetata' ) );
 				continue;
 			}
-			$mine      = LegacyAccessMap::translate( maybe_unserialize( $m['hbfwc_rta_protected_dashboard'] ?? '' ), maybe_unserialize( $m['hbfwc_rta_protected_dashboard_extra'] ?? '' ) );
+			$mine      = LegacyAccessMap::translate( LegacySource::unserialize( $m['hbfwc_rta_protected_dashboard'] ?? '' ), LegacySource::unserialize( $m['hbfwc_rta_protected_dashboard_extra'] ?? '' ) );
 			$overrides = array_diff_assoc( $mine['levels'], $site['levels'] );
 			$pin       = trim( $m['user_passcode'] ?? '' );
 			$pin_ok    = PasscodeService::is_valid_pin( $pin );

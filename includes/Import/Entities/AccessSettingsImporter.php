@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBooking\Services\SettingsService;
 use RadiusTheme\RadiusHotelBookingPro\Access\AccessSettings;
 use RadiusTheme\RadiusHotelBookingPro\Access\PasscodeService;
@@ -61,7 +63,7 @@ final class AccessSettingsImporter extends AbstractImporter {
 			return;
 		}
 		$context->report->found( $this->key(), 1 );
-		$map      = LegacyAccessMap::translate( maybe_unserialize( (string) $main ), maybe_unserialize( (string) $option( 'hbfwc_rta_protected_dashboard_extra' ) ) );
+		$map      = LegacyAccessMap::translate( LegacySource::unserialize( (string) $main ), LegacySource::unserialize( (string) $option( 'hbfwc_rta_protected_dashboard_extra' ) ) );
 		$fallback = trim( (string) $option( 'hbfwc_rta_passcode_fallback' ) );
 		$validity = (int) $option( 'hbfwc_rta_passcode_expiration' );
 		$data     = array(

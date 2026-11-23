@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBooking\Exceptions\DomainException;
 use RadiusTheme\RadiusHotelBooking\Models\Room;
 use RadiusTheme\RadiusHotelBooking\Repositories\RoomRepository;
@@ -212,7 +214,7 @@ final class RoomImporter extends AbstractImporter {
 	private function compareProList( ImportContext $context, array $rows ): void {
 		$pro = $context->source->rows( "SELECT post_id, meta_value FROM {postmeta} WHERE meta_key = '_hbfwc_room_numbers'" );
 		foreach ( $pro as $meta ) {
-			$value   = maybe_unserialize( $meta['meta_value'] );
+			$value   = LegacySource::unserialize( $meta['meta_value'] );
 			$numbers = is_array( $value ) ? $value : preg_split( '/[\s,;]+/', (string) $value );
 			$numbers = array_values( array_filter( array_map( static fn( $n ) => trim( (string) ( is_array( $n ) ? ( $n['number'] ?? '' ) : $n ) ), (array) $numbers ) ) );
 			$ours    = array_map( static fn( $row ) => trim( (string) $row['number'] ), array_filter( $rows, static fn( $row ) => (int) $row['room_id'] === (int) $meta['post_id'] ) );

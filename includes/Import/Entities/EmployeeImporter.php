@@ -7,6 +7,8 @@
 
 namespace RadiusTheme\RadiusHotelBookingTata\Import\Entities;
 
+use RadiusTheme\RadiusHotelBookingTata\Import\LegacySource;
+
 use RadiusTheme\RadiusHotelBookingPro\Staff\Employee;
 use RadiusTheme\RadiusHotelBookingPro\Staff\EmployeeRepository;
 use RadiusTheme\RadiusHotelBookingPro\Staff\EmployeeService;
@@ -206,7 +208,7 @@ final class EmployeeImporter extends AbstractImporter {
 			}
 		}
 
-		$contact   = maybe_unserialize( (string) ( $m['staff_em_contact'] ?? '' ) );
+		$contact   = LegacySource::unserialize( (string) ( $m['staff_em_contact'] ?? '' ) );
 		if ( ! is_array( $contact ) ) {
 			$contact = json_decode( (string) ( $m['staff_em_contact'] ?? '' ), true );
 			$contact = is_array( $contact ) ? $contact : array();

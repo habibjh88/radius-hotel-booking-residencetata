@@ -80,6 +80,10 @@ The seniority bonus rule is set up automatically for every employee.
 Staff photos from the old dashboard are imported and linked to each staff file.
 Fixed: importing after activation now brings the old work accident rate into Social contributions.
 Fixed Plugin Check errors and warnings; marked as tested up to WordPress 7.1.
+Security: the legacy import never creates PHP objects from imported data.
+Changed: the date-price import now needs Pro's availability calendar.
+Changed: the floor import now needs Pro's Floors feature.
+Changed: the website sells started same-day slots until 30 minutes before they end.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.
