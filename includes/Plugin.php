@@ -259,6 +259,6 @@ final class Plugin {
 	 * @return void
 	 */
 	public function load_textdomain(): void {
-		load_plugin_textdomain( 'radius-hotel-booking-residencetata', false, dirname( plugin_basename( RADIUS_HOTEL_BOOKING_TATA_FILE ) ) . '/languages' );
+		load_plugin_textdomain( 'radius-hotel-booking-residencetata', false, dirname( plugin_basename( RADIUS_HOTEL_BOOKING_TATA_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- not on wordpress.org; loads its bundled translations.
 	}
 }

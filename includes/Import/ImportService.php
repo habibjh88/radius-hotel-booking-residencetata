@@ -91,7 +91,7 @@ final class ImportService {
 		$this->savePrefix( $params['source_prefix'] );
 
 		if ( function_exists( 'set_time_limit' ) ) {
-			@set_time_limit( 0 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged -- may be disabled on the host; the run continues either way.
+			@set_time_limit( 0 ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, Squiz.PHP.DiscouragedFunctions.Discouraged -- a long admin import; may be disabled on the host; the run continues either way.
 		}
 		// One run at a time (two admins, or the screen and WP-CLI): a second run would create records twice.
 		global $wpdb;

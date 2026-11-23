@@ -526,7 +526,7 @@ final class PayrollHistoryImporter extends AbstractImporter {
 			$legacy_value        = maybe_unserialize( (string) $row['meta_value'] );
 			$legacy              = is_array( $legacy_value ) ? array_sum( array_map( 'floatval', $legacy_value ) ) : (float) $legacy_value;
 			$column              = 'hours' === $unit ? 'quantity' : 'amount';
-			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $column is one of two literals.
+			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared, PluginCheck.Security.DirectDB.UnescapedDBParameter -- $column is one of two literals.
 			$here = (float) $wpdb->get_var( $wpdb->prepare( "SELECT COALESCE( SUM( l.$column ), 0 ) FROM %i l JOIN %i r ON r.id = l.run_id WHERE l.employee_id = %d AND l.code = %s AND l.year = %d AND r.status = 'settled'", $ledger, $runs, $employee_id, $code, (int) $m[2] ) );
 			if ( abs( $legacy - $here ) >= 0.01 ) {
 				$employee = self::employee( $employee_id );

@@ -106,7 +106,7 @@ final class LegacySource {
 	 */
 	public function rows( string $sql, array $args = array() ): array {
 		global $wpdb;
-		// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- select() prepares it; read-only legacy data, read once per run.
+		// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- select() prepares it; read-only legacy data, read once per run.
 		return (array) $wpdb->get_results( $this->select( $sql, $args ), ARRAY_A );
 	}
 
@@ -119,7 +119,7 @@ final class LegacySource {
 	 */
 	public function value( string $sql, array $args = array() ) {
 		global $wpdb;
-		// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- select() prepares it; read-only legacy data.
+		// phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared, PluginCheck.Security.DirectDB.UnescapedDBParameter, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- select() prepares it; read-only legacy data.
 		return $wpdb->get_var( $this->select( $sql, $args ) );
 	}
 

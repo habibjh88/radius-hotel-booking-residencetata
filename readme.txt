@@ -2,7 +2,7 @@
 Contributors: radiustheme
 Tags: hotel booking
 Requires at least: 6.5
-Tested up to: 6.8
+Tested up to: 7.1
 Requires PHP: 8.0
 Stable tag: 1.0.0
 License: GPLv2 or later
@@ -79,6 +79,7 @@ Seniority bonus is now 1 % per year since hiring (max 25 %), rising each work an
 The seniority bonus rule is set up automatically for every employee.
 Staff photos from the old dashboard are imported and linked to each staff file.
 Fixed: importing after activation now brings the old work accident rate into Social contributions.
+Fixed Plugin Check errors and warnings; marked as tested up to WordPress 7.1.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.
