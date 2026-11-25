@@ -114,3 +114,4 @@ The front desk can sell a slot already started (walk-ins), as in the old system.
 French translation completed for every add-on screen.
 Night, Sunday and holiday work start at Ivorian rates, with fixed-date public holidays listed.
 Fixed add-on screens not loading when a caching plugin combines or moves JavaScript files.
+Pro's Attendance feature is switched on by default for the hotel.

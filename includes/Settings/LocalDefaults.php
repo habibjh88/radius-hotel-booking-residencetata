@@ -24,6 +24,9 @@ defined( 'ABSPATH' ) || exit;
  *   is converted by the published rule — its second digit picks the
  *   operator: 0–3 → 01, 4–6 → 05, 7–9 → 07. An old 8-digit fixed number
  *   (first digit 2 or 3) is not guessed: it is refused.
+ * - Pro's Attendance feature starts switched on (`rtbp_pro_features`): staff
+ *   without a login are recorded by a manager and paid from it (M19). The
+ *   hotel can still switch it off under Settings → Pro features.
  */
 final class LocalDefaults {
 
@@ -53,8 +56,25 @@ final class LocalDefaults {
 	public static function register(): void {
 		add_filter( 'rtbp_settings_schema', array( self::class, 'defaults' ) );
 		add_filter( 'rtbp_phone_to_e164', array( self::class, 'phone' ), 10, 3 );
+		add_filter( 'rtbp_pro_features', array( self::class, 'features' ) );
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
+	}
+
+	/**
+	 * Pro features on by default for the hotel. Only the default changes: a
+	 * switch the hotel saved is kept. Without Pro, or with a Pro that has no
+	 * such feature, nothing happens.
+	 *
+	 * @param array $features Feature key => definition.
+	 * @return array
+	 */
+	public static function features( $features ): array {
+		$features = (array) $features;
+		if ( isset( $features['attendance'] ) && is_array( $features['attendance'] ) ) {
+			$features['attendance']['default'] = true;
+		}
+		return $features;
 	}
 
 	/**
