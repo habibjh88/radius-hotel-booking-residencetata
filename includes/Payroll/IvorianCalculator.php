@@ -104,7 +104,7 @@ final class IvorianCalculator extends AbstractCalculator {
 			} else {
 				$amount = Decimal::mul( $base, $row['rate'] );
 			}
-			$line   = array(
+			$line = array(
 				'code'      => $row['code'],
 				'authority' => $row['authority'],
 				'side'      => $row['side'],

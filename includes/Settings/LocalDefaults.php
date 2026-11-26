@@ -27,6 +27,9 @@ defined( 'ABSPATH' ) || exit;
  * - Pro's Attendance feature starts switched on (`rtbp_pro_features`): staff
  *   without a login are recorded by a manager and paid from it (M19). The
  *   hotel can still switch it off under Settings → Pro features.
+ * - Pro's Final settlements feature starts switched on (R5); payslips and
+ *   final settlements print in French, "fait à Abidjan", with the Ivorian
+ *   legal reference of each item (IvorianLegalReferences).
  */
 final class LocalDefaults {
 
@@ -56,7 +59,7 @@ final class LocalDefaults {
 	public static function register(): void {
 		add_filter( 'rtbp_settings_schema', array( self::class, 'defaults' ) );
 		add_filter( 'rtbp_phone_to_e164', array( self::class, 'phone' ), 10, 3 );
-		add_filter( 'rtbp_pro_features', array( self::class, 'features' ) );
+		// `rtbp_pro_features` is hooked in Plugin's constructor: Pro reads it before this runs.
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
 	}
@@ -73,6 +76,10 @@ final class LocalDefaults {
 		$features = (array) $features;
 		if ( isset( $features['attendance'] ) && is_array( $features['attendance'] ) ) {
 			$features['attendance']['default'] = true;
+		}
+		// R5: final settlements ("solde de tout compte") when a worker leaves.
+		if ( isset( $features['final_settlement'] ) && is_array( $features['final_settlement'] ) ) {
+			$features['final_settlement']['default'] = true;
 		}
 		return $features;
 	}
@@ -155,6 +162,17 @@ final class LocalDefaults {
 		if ( isset( $sections['payroll']['holidays'] ) ) {
 			$sections['payroll']['holidays']['default'] = array( \RadiusTheme\RadiusHotelBookingTata\Payroll\WorkPremiumDefaults::class, 'holidays' );
 		}
+		// R5: payslips and final settlements are handed over in French (the law), signed in Abidjan,
+		// each item with its Ivorian legal reference.
+		if ( isset( $sections['payroll']['documentLocale'] ) ) {
+			$sections['payroll']['documentLocale']['default'] = 'fr_FR';
+		}
+		if ( isset( $sections['payroll']['settlementPlace'] ) ) {
+			$sections['payroll']['settlementPlace']['default'] = 'Abidjan';
+		}
+		if ( isset( $sections['payroll']['legalRefs'] ) ) {
+			$sections['payroll']['legalRefs']['default'] = array( \RadiusTheme\RadiusHotelBookingTata\Payroll\IvorianLegalReferences::class, 'defaults' );
+		}
 		// The desk sells a slot that has already started (a walk-in at 14:00 takes the Half Day), as the old system.
 		if ( isset( $sections['booking']['deskStartedSlots'] ) ) {
 			$sections['booking']['deskStartedSlots']['default'] = true;
@@ -182,27 +200,27 @@ final class LocalDefaults {
 			: array();
 		$local   = array(
 			array(
-				'key'          => 'wave',
-				'label'        => 'Wave',
+				'key'             => 'wave',
+				'label'           => 'Wave',
 				/* translators: Keep the {…} merge tags as they are. */
-				'instructions' => __( 'Send {amount} by Wave before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
-				'account'      => '',
+				'instructions'    => __( 'Send {amount} by Wave before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
+				'account'         => '',
 				// Each mobile money payment carries its transaction number, to check it against the statement (R3-T3).
 				'reference'       => 'required',
 				'reference_label' => __( 'Transaction ID', 'radius-hotel-booking-residencetata' ),
-				'enabled'      => true,
+				'enabled'         => true,
 			),
 			array(
-				'key'          => 'orange_money',
-				'label'        => 'Orange Money',
-				'short'        => 'OM',
+				'key'             => 'orange_money',
+				'label'           => 'Orange Money',
+				'short'           => 'OM',
 				/* translators: Keep the {…} merge tags as they are. */
-				'instructions' => __( 'Send {amount} by Orange Money before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
-				'account'      => '',
+				'instructions'    => __( 'Send {amount} by Orange Money before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
+				'account'         => '',
 				// Each mobile money payment carries its transaction number, to check it against the statement (R3-T3).
 				'reference'       => 'required',
 				'reference_label' => __( 'Transaction ID', 'radius-hotel-booking-residencetata' ),
-				'enabled'      => true,
+				'enabled'         => true,
 			),
 		);
 		array_splice( $methods, $methods ? 1 : 0, 0, $local );

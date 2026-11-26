@@ -82,8 +82,8 @@ final class StatutoryTable {
 				'brackets'        => $scale( $taxes['igrBrackets'] ),
 			),
 		);
-		$legacy  = self::fingerprint( self::legacy() );
-		$current = self::fingerprint( $table );
+		$legacy   = self::fingerprint( self::legacy() );
+		$current  = self::fingerprint( $table );
 		return $table + array(
 			'version'        => $legacy === $current ? 'ci-legacy' : 'ci-' . substr( $current, 0, 10 ),
 			'effective_from' => $date,

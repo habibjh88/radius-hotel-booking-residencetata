@@ -64,6 +64,10 @@ final class Plugin {
 	 */
 	private function __construct() {
 		add_action( 'rtbp_pro_loaded', array( $this, 'boot' ) );
+		// Before Pro boots its features (plugins_loaded 99, ahead of rtbp_pro_loaded): the
+		// hotel's features that start switched on (Attendance, Final settlements) must be
+		// known then, or they only start once the hotel saves Settings → Pro features.
+		add_filter( 'rtbp_pro_features', array( LocalDefaults::class, 'features' ) );
 		add_action( 'plugins_loaded', array( $this, 'check_dependencies' ), 100 );
 		add_action( 'init', array( $this, 'load_textdomain' ) );
 	}
@@ -243,8 +247,8 @@ final class Plugin {
 	 * @return array
 	 */
 	public function activity_actions( $actions ): array {
-		$actions                = (array) $actions;
-		$actions['import.run'] = array(
+		$actions                  = (array) $actions;
+		$actions['import.run']    = array(
 			'kind'  => 'system',
 			'label' => __( 'Ran the legacy data import', 'radius-hotel-booking-residencetata' ),
 		);

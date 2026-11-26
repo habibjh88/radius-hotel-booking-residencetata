@@ -84,6 +84,9 @@ Security: the legacy import never creates PHP objects from imported data.
 Changed: the date-price import now needs Pro's availability calendar.
 Changed: the floor import now needs Pro's Floors feature.
 Changed: the website sells started same-day slots until 30 minutes before they end.
+Final settlements (solde de tout compte) are switched on, printed in French, signed in Abidjan.
+Ivorian Labour Code and collective agreement references are filled in for every pay item.
+Fixed: Pro feature defaults from this add-on were applied too late and ignored.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.
