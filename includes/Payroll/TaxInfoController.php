@@ -69,7 +69,7 @@ class TaxInfoController {
 		return array(
 			'contributions' => array_map(
 				static fn( $row ) => array(
-					'label'     => (string) ( $row['label'] ?? $row['code'] ?? '' ),
+					'label'     => self::label( (string) ( $row['label'] ?? $row['code'] ?? '' ) ),
 					'authority' => (string) ( $row['authority'] ?? '' ),
 					'side'      => 'employer' === ( $row['side'] ?? '' ) ? 'employer' : 'employee',
 					'rate'      => (float) ( $row['rate'] ?? 0 ),
@@ -92,5 +92,17 @@ class TaxInfoController {
 				'brackets'        => $scale( $taxes['igrBrackets'] ),
 			),
 		);
+	}
+
+	/**
+	 * A contribution name in the reader's language: Pro 1.0.0 UNRELEASE shows
+	 * a name saved in English translated; an older Pro shows it as saved.
+	 *
+	 * @param string $label Saved name.
+	 * @return string
+	 */
+	private static function label( string $label ): string {
+		$labels = '\\RadiusTheme\\RadiusHotelBookingPro\\Payroll\\LineLabels';
+		return class_exists( $labels ) && method_exists( $labels, 'label' ) ? (string) $labels::label( $label ) : $label;
 	}
 }

@@ -59,6 +59,10 @@ final class LocalDefaults {
 	public static function register(): void {
 		add_filter( 'rtbp_settings_schema', array( self::class, 'defaults' ) );
 		add_filter( 'rtbp_phone_to_e164', array( self::class, 'phone' ), 10, 3 );
+		// Free 1.0.0.1 UNRELEASE: our saved "Transaction ID" default shows in the reader's language.
+		add_filter( 'rtbp_payment_default_texts', array( self::class, 'payment_texts' ) );
+		// Free 1.0.0.1 UNRELEASE: our activity sentences show in the reader's language too.
+		add_filter( 'rtbp_activity_text_domains', array( self::class, 'activity_domains' ) );
 		// `rtbp_pro_features` is hooked in Plugin's constructor: Pro reads it before this runs.
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
@@ -186,6 +190,31 @@ final class LocalDefaults {
 			$sections['pro_cash_register']['requireOpen']['default'] = true;
 		}
 		return $sections;
+	}
+
+	/**
+	 * `rtbp_activity_text_domains`: this add-on's text domain.
+	 *
+	 * @param mixed $domains Text domains.
+	 * @return array
+	 */
+	public static function activity_domains( $domains ): array {
+		$domains   = (array) $domains;
+		$domains[] = 'radius-hotel-booking-residencetata';
+		return $domains;
+	}
+
+	/**
+	 * `rtbp_payment_default_texts`: the English defaults this add-on saves, so
+	 * the free plugin can show them translated.
+	 *
+	 * @param mixed $texts English text => translated text.
+	 * @return array
+	 */
+	public static function payment_texts( $texts ): array {
+		$texts = is_array( $texts ) ? $texts : array();
+		$texts['Transaction ID'] = __( 'Transaction ID', 'radius-hotel-booking-residencetata' );
+		return $texts;
 	}
 
 	/**

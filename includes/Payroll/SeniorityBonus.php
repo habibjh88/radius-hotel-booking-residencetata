@@ -45,6 +45,9 @@ final class SeniorityBonus {
 	public static function register(): void {
 		add_filter( 'rtbp_pro_payroll_bonus_kinds', array( self::class, 'kinds' ) );
 		add_filter( 'rtbp_pro_payroll_bonus_resolve', array( self::class, 'resolve' ), 10, 4 );
+		// Pro 1.0.0 UNRELEASE: saved pay line labels shown in the reader's language.
+		add_filter( 'rtbp_pro_payroll_label_domains', array( self::class, 'label_domains' ) );
+		add_filter( 'rtbp_pro_payroll_label', array( self::class, 'display_label' ), 10, 2 );
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'ensure_rule' ), 20 );
 	}
@@ -122,9 +125,54 @@ final class SeniorityBonus {
 		return array(
 			'kind'  => 'percent',
 			'value' => (string) $rate,
-			/* translators: 1: bonus name, 2: percentage, 3: years of service. */
-			'label' => sprintf( __( '%1$s (%2$d %%, %3$d years)', 'radius-hotel-booking-residencetata' ), (string) ( $rule['label'] ?? '' ), $rate, $years ),
+			'label' => self::label( (string) ( $rule['label'] ?? '' ), $rate, $years ),
 		);
+	}
+
+	/**
+	 * The bonus line's label: "Seniority bonus (2 %, 2 years)".
+	 *
+	 * @param string $name  Rule name.
+	 * @param int    $rate  Percentage.
+	 * @param int    $years Full years of service.
+	 * @return string
+	 */
+	private static function label( string $name, int $rate, int $years ): string {
+		return sprintf(
+			/* translators: 1: bonus name, 2: percentage, 3: years of service. */
+			_n( '%1$s (%2$d %%, %3$d year)', '%1$s (%2$d %%, %3$d years)', $years, 'radius-hotel-booking-residencetata' ),
+			$name,
+			$rate,
+			$years
+		);
+	}
+
+	/**
+	 * `rtbp_pro_payroll_label_domains`: this add-on's statutory and bonus names.
+	 *
+	 * @param mixed $domains Text domains.
+	 * @return array
+	 */
+	public static function label_domains( $domains ): array {
+		$domains   = (array) $domains;
+		$domains[] = 'radius-hotel-booking-residencetata';
+		return $domains;
+	}
+
+	/**
+	 * `rtbp_pro_payroll_label`: a seniority label saved in English, rebuilt in
+	 * the reader's language. Any other label is left as it is.
+	 *
+	 * @param mixed $shown Label as shown so far.
+	 * @param mixed $saved Label as saved.
+	 * @return string
+	 */
+	public static function display_label( $shown, $saved ): string {
+		if ( ! is_string( $saved ) || ! preg_match( '/^(.+) \((\d{1,3}) %, (\d{1,3}) years?\)$/u', $saved, $m ) ) {
+			return (string) $shown;
+		}
+		// phpcs:ignore WordPress.WP.I18n -- re-translating the saved English rule name.
+		return self::label( translate( $m[1], 'radius-hotel-booking-residencetata' ), (int) $m[2], (int) $m[3] );
 	}
 
 	/**

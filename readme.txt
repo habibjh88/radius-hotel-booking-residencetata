@@ -87,6 +87,10 @@ Changed: the website sells started same-day slots until 30 minutes before they e
 Final settlements (solde de tout compte) are switched on, printed in French, signed in Abidjan.
 Ivorian Labour Code and collective agreement references are filled in for every pay item.
 Fixed: Pro feature defaults from this add-on were applied too late and ignored.
+French: the mobile money reference field now reads "N° de transaction".
+Activity log: payroll and import entries show in the reader's language too.
+Seniority bonus line says "1 year" for one year, and is translated into French.
+Tax info: contribution names and rates show in the reader's language and number format.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.

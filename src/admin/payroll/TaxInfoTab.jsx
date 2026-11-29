@@ -20,7 +20,11 @@ const percent = ( value ) =>
 	sprintf(
 		/* translators: %s: a percentage number, e.g. 6.3. */
 		__( '%s %%', 'radius-hotel-booking-residencetata' ),
-		String( Number( value || 0 ) )
+		// In the dashboard language ("6,3" in French), not the browser's.
+		Number( value || 0 ).toLocaleString(
+			document.documentElement.lang || undefined,
+			{ maximumFractionDigits: 3 }
+		)
 	);
 
 /**

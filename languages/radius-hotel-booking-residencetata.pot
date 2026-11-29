@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-16T08:48:51+00:00\n"
+"POT-Creation-Date: 2026-11-29T06:48:23+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: radius-hotel-booking-residencetata\n"
@@ -43,21 +43,21 @@ msgstr ""
 msgid "An existing record was linked, not changed."
 msgstr ""
 
-#: includes/Import/Entities/AccessSettingsImporter.php:41
+#: includes/Import/Entities/AccessSettingsImporter.php:43
 msgid "Access settings"
 msgstr ""
 
 #. translators: %s: legacy keys.
-#: includes/Import/Entities/AccessSettingsImporter.php:74
+#: includes/Import/Entities/AccessSettingsImporter.php:76
 #, php-format
 msgid "Not carried over (no matching permission): %s."
 msgstr ""
 
-#: includes/Import/Entities/AccessSettingsImporter.php:77
+#: includes/Import/Entities/AccessSettingsImporter.php:79
 msgid "The old fallback PIN is not 4 to 8 digits; it was not carried over. Set one under Settings → Passcodes."
 msgstr ""
 
-#: includes/Import/Entities/AccessSettingsImporter.php:109
+#: includes/Import/Entities/AccessSettingsImporter.php:111
 msgid "The Staff role's permissions are already set here; they were kept, not replaced."
 msgstr ""
 
@@ -163,55 +163,55 @@ msgstr ""
 msgid "The room is not free for %1$s: %2$s"
 msgstr ""
 
-#: includes/Import/Entities/EmployeeContractImporter.php:39
+#: includes/Import/Entities/EmployeeContractImporter.php:41
 msgid "Staff contracts"
 msgstr ""
 
-#: includes/Import/Entities/EmployeeContractImporter.php:67
-#: includes/Import/Entities/EmployeeDeductionImporter.php:81
-#: includes/Import/Entities/EmployeePayImporter.php:93
+#: includes/Import/Entities/EmployeeContractImporter.php:69
+#: includes/Import/Entities/EmployeeDeductionImporter.php:83
+#: includes/Import/Entities/EmployeePayImporter.php:95
 #: includes/Import/Entities/TimeOffImporter.php:69
 msgid "Its staff member was not imported."
 msgstr ""
 
-#: includes/Import/Entities/EmployeeContractImporter.php:72
+#: includes/Import/Entities/EmployeeContractImporter.php:74
 msgid "The old contract has a document file; attach it to the staff file by hand."
 msgstr ""
 
 #. translators: %s: date.
-#: includes/Import/Entities/EmployeeContractImporter.php:88
+#: includes/Import/Entities/EmployeeContractImporter.php:90
 #, php-format
 msgid "The contract ended in the old system, which keeps no end date; %s (its last change) was used."
 msgstr ""
 
-#: includes/Import/Entities/EmployeeDeductionImporter.php:45
+#: includes/Import/Entities/EmployeeDeductionImporter.php:47
 msgid "Staff deductions and garnishments"
 msgstr ""
 
 #. translators: 1: garnishment name, 2: amount still owed, 3: original total.
-#: includes/Import/Entities/EmployeeDeductionImporter.php:94
+#: includes/Import/Entities/EmployeeDeductionImporter.php:96
 #, php-format
 msgid "%1$s was imported with the %2$s still owed (of %3$s); what was already taken stays in the pay history."
 msgstr ""
 
-#: includes/Import/Entities/EmployeeImporter.php:64
+#: includes/Import/Entities/EmployeeImporter.php:66
 msgid "Staff files"
 msgstr ""
 
 #. translators: %s: login.
-#: includes/Import/Entities/EmployeeImporter.php:115
+#: includes/Import/Entities/EmployeeImporter.php:117
 #, php-format
 msgid "Staff user %s has no first and last name."
 msgstr ""
 
 #. translators: %s: name.
-#: includes/Import/Entities/EmployeeImporter.php:119
+#: includes/Import/Entities/EmployeeImporter.php:121
 #, php-format
 msgid "%s has no phone number in the old system; add it to the staff file."
 msgstr ""
 
-#: includes/Import/Entities/EmployeeImporter.php:153
-#: includes/Import/Entities/EmployeeImporter.php:167
+#: includes/Import/Entities/EmployeeImporter.php:155
+#: includes/Import/Entities/EmployeeImporter.php:169
 #: includes/Import/Entities/GuestImporter.php:236
 #: includes/Import/Entities/GuestImporter.php:244
 #: includes/Import/Entities/GuestImporter.php:485
@@ -219,32 +219,32 @@ msgid "Banned in the old system."
 msgstr ""
 
 #. translators: %s: login.
-#: includes/Import/Entities/EmployeeImporter.php:170
+#: includes/Import/Entities/EmployeeImporter.php:172
 #, php-format
 msgid "User %s already has a staff file; it was linked, not changed."
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:52
+#: includes/Import/Entities/EmployeePayImporter.php:54
 msgid "Staff pay"
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:86
+#: includes/Import/Entities/EmployeePayImporter.php:88
 msgid "A later contract of the same staff member; the old system only used the first one."
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:103
+#: includes/Import/Entities/EmployeePayImporter.php:105
 msgid "Its pay schedule was not imported; choose one on the Pay tab."
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:104
+#: includes/Import/Entities/EmployeePayImporter.php:106
 msgid "Its work shift was not imported; choose one on the Pay tab."
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:107
+#: includes/Import/Entities/EmployeePayImporter.php:109
 msgid "The salary period was missing or unknown; a monthly salary was assumed."
 msgstr ""
 
-#: includes/Import/Entities/EmployeePayImporter.php:129
+#: includes/Import/Entities/EmployeePayImporter.php:131
 msgid "This staff member already has pay set up here; it was kept."
 msgstr ""
 
@@ -419,42 +419,42 @@ msgid_plural "%1$d old log entries kept as a file; keep it with the cutover back
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Import/Entities/PayrollHistoryImporter.php:78
+#: includes/Import/Entities/PayrollHistoryImporter.php:80
 msgid "Pay runs (history)"
 msgstr ""
 
 #. translators: 1: status, 2: pay date.
-#: includes/Import/Entities/PayrollHistoryImporter.php:111
+#: includes/Import/Entities/PayrollHistoryImporter.php:113
 #, php-format
 msgid "A %1$s run (pay day %2$s) is not history yet; run that period again here."
 msgstr ""
 
-#: includes/Import/Entities/PayrollHistoryImporter.php:178
+#: includes/Import/Entities/PayrollHistoryImporter.php:180
 msgid "Voided in the old system."
 msgstr ""
 
 #. translators: %d: legacy user id.
-#: includes/Import/Entities/PayrollHistoryImporter.php:222
+#: includes/Import/Entities/PayrollHistoryImporter.php:224
 #, php-format
 msgid "A line of this run belongs to staff member #%d, who was not imported; the run was left out."
 msgstr ""
 
 #. translators: %s: pay type (Paid time off, Sick pay).
-#: includes/Import/Entities/PayrollHistoryImporter.php:283
+#: includes/Import/Entities/PayrollHistoryImporter.php:285
 #, php-format
 msgid "%s over the yearly limit"
 msgstr ""
 
-#: includes/Import/Entities/PayrollHistoryImporter.php:299
+#: includes/Import/Entities/PayrollHistoryImporter.php:301
 msgid "Vacation pay"
 msgstr ""
 
-#: includes/Import/Entities/PayrollHistoryImporter.php:510
+#: includes/Import/Entities/PayrollHistoryImporter.php:512
 msgid "The yearly time-off and vacation balances are checked against the history on the real import, not in a dry run."
 msgstr ""
 
 #. translators: 1: balance name (legacy key), 2: employee, 3: old value, 4: value from the imported runs.
-#: includes/Import/Entities/PayrollHistoryImporter.php:538
+#: includes/Import/Entities/PayrollHistoryImporter.php:540
 #, php-format
 msgid "%1$s of %2$s: %3$s in the old system, %4$s from the imported pay runs. Balances are derived here; check the history."
 msgstr ""
@@ -533,12 +533,12 @@ msgid_plural "%d room types sync a calendar (iCal) in the old system: add the fe
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Import/Entities/RateCalendarImporter.php:40
+#: includes/Import/Entities/RateCalendarImporter.php:41
 msgid "Prices and closures by date"
 msgstr ""
 
-#: includes/Import/Entities/RateCalendarImporter.php:92
-#: includes/Import/Entities/RoomTypeRateImporter.php:91
+#: includes/Import/Entities/RateCalendarImporter.php:93
+#: includes/Import/Entities/RoomTypeRateImporter.php:93
 msgid "Its room type or rate plan was not imported."
 msgstr ""
 
@@ -568,63 +568,63 @@ msgstr ""
 msgid "%s has no valid check-in and check-out times."
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:45
+#: includes/Import/Entities/RoomImporter.php:47
 #: includes/Import/LegacyImporter.php:199
 msgid "Rooms"
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:93
+#: includes/Import/Entities/RoomImporter.php:95
 msgid "The room has no number."
 msgstr ""
 
 #. translators: %s: room number.
-#: includes/Import/Entities/RoomImporter.php:96
+#: includes/Import/Entities/RoomImporter.php:98
 #, php-format
 msgid "Room number %s appears twice in the legacy list."
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:98
+#: includes/Import/Entities/RoomImporter.php:100
 msgid "The room has no floor."
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:100
+#: includes/Import/Entities/RoomImporter.php:102
 msgid "Its room type or floor was not imported."
 msgstr ""
 
 #. translators: 1: room number, 2: legacy status.
-#: includes/Import/Entities/RoomImporter.php:114
+#: includes/Import/Entities/RoomImporter.php:116
 #, php-format
 msgid "Room %1$s has the unknown status \"%2$s\"; imported as available."
 msgstr ""
 
 #. translators: 1: room number, 2: room type name.
-#: includes/Import/Entities/RoomImporter.php:146
+#: includes/Import/Entities/RoomImporter.php:148
 #, php-format
 msgid "Room number %1$s is already used by a room of %2$s (or a removed room)."
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:161
+#: includes/Import/Entities/RoomImporter.php:163
 msgid "Imported from the old system"
 msgstr ""
 
 #. translators: %s: room number.
-#: includes/Import/Entities/RoomImporter.php:172
+#: includes/Import/Entities/RoomImporter.php:174
 #, php-format
 msgid "Room %s changed room type in the old system; move it by hand if that is right."
 msgstr ""
 
-#: includes/Import/Entities/RoomImporter.php:189
+#: includes/Import/Entities/RoomImporter.php:191
 msgid "Changed in the old system"
 msgstr ""
 
 #. translators: %s: room number.
-#: includes/Import/Entities/RoomImporter.php:196
+#: includes/Import/Entities/RoomImporter.php:198
 #, php-format
 msgid "Room %s already exists in this room type; it was linked, not changed."
 msgstr ""
 
 #. translators: 1: numbers only in the PRO list, 2: numbers only in the room list.
-#: includes/Import/Entities/RoomImporter.php:227
+#: includes/Import/Entities/RoomImporter.php:229
 #, php-format
 msgid "The two legacy room lists differ. Only in the PRO list: %1$s. Only in the room list: %2$s."
 msgstr ""
@@ -653,52 +653,52 @@ msgid_plural "%d photos are not in this site's media library; add them by hand."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Import/Entities/RoomTypeRateImporter.php:47
+#: includes/Import/Entities/RoomTypeRateImporter.php:49
 msgid "Room-type prices"
 msgstr ""
 
-#: includes/Import/Entities/RoomTypeRateImporter.php:114
+#: includes/Import/Entities/RoomTypeRateImporter.php:116
 msgid "This room type already has a price for this rate plan; it was linked, not changed."
 msgstr ""
 
-#: includes/Import/Entities/RoomTypeRateImporter.php:215
+#: includes/Import/Entities/RoomTypeRateImporter.php:217
 msgid "The old sale price was not lower than the price; the sale was dropped."
 msgstr ""
 
-#: includes/Import/Entities/StaffAccessImporter.php:44
+#: includes/Import/Entities/StaffAccessImporter.php:46
 msgid "Staff permissions and PINs"
 msgstr ""
 
-#: includes/Import/Entities/StaffAccessImporter.php:80
+#: includes/Import/Entities/StaffAccessImporter.php:82
 msgid "Not a staff member who was imported; their permissions and PIN were skipped."
 msgstr ""
 
-#: includes/Import/Entities/StaffAccessImporter.php:88
+#: includes/Import/Entities/StaffAccessImporter.php:90
 msgid "The old PIN is not 4 to 8 digits; it was not carried over. Set a new one for this person."
 msgstr ""
 
-#: includes/Import/Entities/StaffAccessImporter.php:132
+#: includes/Import/Entities/StaffAccessImporter.php:134
 msgid "This person already has permissions or a PIN here; they were kept, not changed."
 msgstr ""
 
 #. translators: %d: number of PINs.
-#: includes/Import/Entities/StaffAccessImporter.php:142
+#: includes/Import/Entities/StaffAccessImporter.php:144
 #, php-format
 msgid "%d PIN is carried over hashed; the old system kept it in plain text."
 msgid_plural "%d PINs are carried over hashed; the old system kept them in plain text."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Import/Entities/StatutoryPaymentImporter.php:46
+#: includes/Import/Entities/StatutoryPaymentImporter.php:48
 msgid "Statutory payments"
 msgstr ""
 
-#: includes/Import/Entities/StatutoryPaymentImporter.php:81
+#: includes/Import/Entities/StatutoryPaymentImporter.php:83
 msgid "The old system lost which contribution this payment was for; enter it by hand."
 msgstr ""
 
 #. translators: 1: name, 2: amount, 3: date.
-#: includes/Import/Entities/StatutoryPaymentImporter.php:94
+#: includes/Import/Entities/StatutoryPaymentImporter.php:96
 #, php-format
 msgid "A payment for %1$s (%2$s on %3$s) matches no single imported deduction; enter it by hand."
 msgstr ""
@@ -711,15 +711,15 @@ msgstr ""
 msgid "The last day was before the first; it was set to the first day."
 msgstr ""
 
-#: includes/Import/Entities/WorkShiftImporter.php:48
+#: includes/Import/Entities/WorkShiftImporter.php:50
 msgid "Work shifts"
 msgstr ""
 
-#: includes/Import/Entities/WorkShiftImporter.php:85
+#: includes/Import/Entities/WorkShiftImporter.php:87
 msgid "Every day of this shift is a day off in the old system; set its hours here."
 msgstr ""
 
-#: includes/Import/Entities/WorkShiftImporter.php:94
+#: includes/Import/Entities/WorkShiftImporter.php:96
 msgid "A work shift with this name already exists; it was linked, not changed."
 msgstr ""
 
@@ -762,7 +762,7 @@ msgid "Set the legacy import source to the tables starting with %s"
 msgstr ""
 
 #: includes/Import/LegacyImporter.php:115
-#: includes/Plugin.php:247
+#: includes/Plugin.php:253
 msgid "Ran the legacy data import"
 msgstr ""
 
@@ -856,19 +856,21 @@ msgstr ""
 msgid "Côte d'Ivoire payroll settings"
 msgstr ""
 
-#: includes/Payroll/SeniorityBonus.php:76
+#: includes/Payroll/SeniorityBonus.php:79
 msgid "Seniority bonus"
 msgstr ""
 
-#: includes/Payroll/SeniorityBonus.php:100
+#: includes/Payroll/SeniorityBonus.php:103
 msgid "Seniority bonus (1 % per year since hiring, max 25 %)"
 msgstr ""
 
 #. translators: 1: bonus name, 2: percentage, 3: years of service.
-#: includes/Payroll/SeniorityBonus.php:126
+#: includes/Payroll/SeniorityBonus.php:143
 #, php-format
-msgid "%1$s (%2$d %%, %3$d years)"
-msgstr ""
+msgid "%1$s (%2$d %%, %3$d year)"
+msgid_plural "%1$s (%2$d %%, %3$d years)"
+msgstr[0] ""
+msgstr[1] ""
 
 #: includes/Payroll/StatutorySettings.php:53
 msgid "Retirement fund (employee)"
@@ -947,17 +949,17 @@ msgstr ""
 msgid "Christmas Day"
 msgstr ""
 
-#: includes/Plugin.php:89
+#: includes/Plugin.php:93
 msgid "Radius Hotel Booking - Residence TATA needs Radius Hotel Booking and Radius Hotel Booking Pro to be installed and active."
 msgstr ""
 
-#: includes/Plugin.php:251
+#: includes/Plugin.php:257
 msgid "Changed the legacy import source"
 msgstr ""
 
 #: includes/Settings/CnpsLabels.php:41
 #: includes/Settings/CnpsLabels.php:59
-#: src/admin/index.js:21
+#: src/admin/index.js:23
 msgid "CNPS number"
 msgstr ""
 
@@ -987,18 +989,19 @@ msgstr ""
 msgid "Set the time zone to Abidjan"
 msgstr ""
 
-#. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/LocalDefaults.php:164
-msgid "Send {amount} by Wave before {deadline}, with {reference} as the message."
-msgstr ""
-
-#: includes/Settings/LocalDefaults.php:168
-#: includes/Settings/LocalDefaults.php:180
+#: includes/Settings/LocalDefaults.php:216
+#: includes/Settings/LocalDefaults.php:239
+#: includes/Settings/LocalDefaults.php:251
 msgid "Transaction ID"
 msgstr ""
 
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/LocalDefaults.php:176
+#: includes/Settings/LocalDefaults.php:235
+msgid "Send {amount} by Wave before {deadline}, with {reference} as the message."
+msgstr ""
+
+#. translators: Keep the {…} merge tags as they are.
+#: includes/Settings/LocalDefaults.php:247
 msgid "Send {amount} by Orange Money before {deadline}, with {reference} as the message."
 msgstr ""
 
@@ -1184,31 +1187,31 @@ msgstr ""
 msgid "Everything the dry run counted is written into the new system. Running it again later updates what changed and creates no duplicates."
 msgstr ""
 
-#: src/admin/index.js:24
+#: src/admin/index.js:26
 msgid "Your employer number with the CNPS, printed on invoices and payslips."
 msgstr ""
 
-#: src/admin/index.js:50
+#: src/admin/index.js:52
 msgid "Data import"
 msgstr ""
 
-#: src/admin/index.js:54
+#: src/admin/index.js:56
 msgid "Bring the data across from the old hotel plugins"
 msgstr ""
 
-#: src/admin/index.js:78
+#: src/admin/index.js:80
 msgid "Côte d’Ivoire payroll"
 msgstr ""
 
-#: src/admin/index.js:82
+#: src/admin/index.js:84
 msgid "IS, CN and IGR rates and scales"
 msgstr ""
 
-#: src/admin/index.js:104
+#: src/admin/index.js:106
 msgid "Tax info"
 msgstr ""
 
-#: src/admin/index.js:151
+#: src/admin/index.js:153
 msgid "Food Order and Inventory"
 msgstr ""
 
