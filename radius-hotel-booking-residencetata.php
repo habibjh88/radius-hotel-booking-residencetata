@@ -25,6 +25,10 @@ define( 'RADIUS_HOTEL_BOOKING_TATA_FILE', __FILE__ );
 define( 'RADIUS_HOTEL_BOOKING_TATA_DIR', plugin_dir_path( __FILE__ ) );
 define( 'RADIUS_HOTEL_BOOKING_TATA_URL', plugin_dir_url( __FILE__ ) );
 
+//if ( ! defined( 'RTBP_TATA_IMPORT' ) ) {
+//	define( 'RTBP_TATA_IMPORT', true );
+//}
+
 if ( ! file_exists( RADIUS_HOTEL_BOOKING_TATA_DIR . 'vendor/autoload.php' ) ) {
 	add_action(
 		'admin_notices',

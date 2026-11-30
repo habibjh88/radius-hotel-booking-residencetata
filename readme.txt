@@ -30,6 +30,8 @@ First version of the Residence TATA add-on, loading on top of Radius Hotel Booki
 Administrators are warned when the site time zone is not Africa/Abidjan.
 New command wp radius-hotel-booking import:legacy reports the legacy data; --dry-run writes nothing.
 New Data import screen for administrators: dry run first, then import the legacy data.
+Data import screen is hidden unless the RTBP_TATA_IMPORT constant is true.
+Staff Pay tab: each employee can have their own CMU amount, replacing the hotel amount.
 The import brings room types, floors and rooms across; matching existing records are linked.
 The import brings rate plans (merged by window), prices per room type and dated prices across.
 The import reports old pricing rules, blocked dates and calendar sync to set up by hand.
@@ -122,3 +124,4 @@ French translation completed for every add-on screen.
 Night, Sunday and holiday work start at Ivorian rates, with fixed-date public holidays listed.
 Fixed add-on screens not loading when a caching plugin combines or moves JavaScript files.
 Pro's Attendance feature is switched on by default for the hotel.
+Cash and card at the desk start as dashboard-only payment methods, hidden from guests.

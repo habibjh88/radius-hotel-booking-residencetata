@@ -32,6 +32,10 @@ class ImportController {
 	 * @return void
 	 */
 	public static function routes( $router ): void {
+		// Off unless wp-config.php switches the import on (Plugin::import_enabled()).
+		if ( ! \RadiusTheme\RadiusHotelBookingTata\Plugin::import_enabled() ) {
+			return;
+		}
 		$router->get( 'tata/import', array( self::class, 'status' ) );
 		$router->post( 'tata/import/dry-run', array( self::class, 'dry_run' ) );
 		$router->post( 'tata/import/run', array( self::class, 'run' ) );

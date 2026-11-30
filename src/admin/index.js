@@ -108,6 +108,20 @@ if ( window.rtbp_tata?.ivorian_payroll ) {
 			},
 		]
 	);
+
+	// Staff → Pay tab: the employee's own CMU amount (replaces the hotel-wide one).
+	// Pro without the `rtbp.staff.pay.panels` filter simply never calls this.
+	addFilter(
+		'rtbp.staff.pay.panels',
+		'radius-hotel-booking-residencetata/cmu',
+		( panels ) => [
+			...panels,
+			{
+				key: 'tata-cmu',
+				Component: lazy( () => import( './payroll/CmuPanel' ) ),
+			},
+		]
+	);
 }
 
 /*

@@ -219,7 +219,9 @@ final class LocalDefaults {
 
 	/**
 	 * Payment methods on a fresh install: the free plugin's, with Wave and
-	 * Orange Money after cash, each requiring its transaction ID.
+	 * Orange Money after cash, each requiring its transaction ID. Cash and
+	 * card are taken at reception, so guests are not offered them (client,
+	 * 2026-11-30): the dashboard only, where the free plugin knows the choice.
 	 *
 	 * @return array[]
 	 */
@@ -227,6 +229,13 @@ final class LocalDefaults {
 		$methods = class_exists( '\\RadiusTheme\\RadiusHotelBooking\\Settings\\PaymentSettings' )
 			? \RadiusTheme\RadiusHotelBooking\Settings\PaymentSettings::default_methods()
 			: array();
+		if ( defined( '\\RadiusTheme\\RadiusHotelBooking\\Settings\\PaymentSettings::SHOW_ON' ) ) {
+			foreach ( $methods as $index => $method ) {
+				if ( in_array( $method['key'] ?? '', array( 'cash', 'card' ), true ) ) {
+					$methods[ $index ]['show_on'] = 'desk';
+				}
+			}
+		}
 		$local   = array(
 			array(
 				'key'             => 'wave',

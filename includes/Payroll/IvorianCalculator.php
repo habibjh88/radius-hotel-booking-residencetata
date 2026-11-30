@@ -76,10 +76,20 @@ final class IvorianCalculator extends AbstractCalculator {
 	}
 
 	/**
+	 * Whether a contribution row is the employee's fixed-amount CMU.
+	 *
+	 * @param array $row Row (StatutoryTable::for()).
+	 * @return bool
+	 */
+	private static function isCmu( array $row ): bool {
+		return 'CMU' === ( $row['code'] ?? '' ) && 'employee' === ( $row['side'] ?? '' ) && null !== ( $row['amount'] ?? null );
+	}
+
+	/**
 	 * The lines.
 	 *
 	 * @param string $monthly Monthly taxable pay.
-	 * @param array  $input   Input (`pay_date`, `parts`).
+	 * @param array  $input   Input (`pay_date`, `parts`, `cmu_amount`).
 	 * @return array
 	 * @throws InvalidArgumentException On bad input.
 	 */
@@ -95,7 +105,26 @@ final class IvorianCalculator extends AbstractCalculator {
 		$employee = array();
 		$employer = array();
 		$withheld = '0';
-		foreach ( $table['contributions'] as $row ) {
+		// The employee's own CMU (EmployeeCmu, frozen with the line) replaces the hotel-wide amount;
+		// with no CMU row in the settings it is still taken, as its own line.
+		$own_cmu  = isset( $input['cmu_amount'] ) && is_numeric( $input['cmu_amount'] ) ? (string) $input['cmu_amount'] : null;
+		$rows     = $table['contributions'];
+		if ( null !== $own_cmu && ! array_filter( $rows, static fn( $row ) => self::isCmu( $row ) ) ) {
+			$rows[] = array(
+				'key'       => 'C_CMU_EMPLOYEE',
+				'code'      => 'CMU',
+				'label'     => 'CMU',
+				'authority' => '',
+				'side'      => 'employee',
+				'rate'      => '0',
+				'cap'       => null,
+				'amount'    => $own_cmu,
+			);
+		}
+		foreach ( $rows as $row ) {
+			if ( null !== $own_cmu && self::isCmu( $row ) ) {
+				$row['amount'] = $own_cmu;
+			}
 			$base = null === $row['cap'] ? $monthly : Decimal::min( $monthly, $row['cap'] );
 			if ( null !== ( $row['amount'] ?? null ) ) {
 				// A fixed amount per month (e.g. CMU), taken whenever there is pay; no rate.

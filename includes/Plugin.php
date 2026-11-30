@@ -44,6 +44,18 @@ final class Plugin {
 	private bool $booted = false;
 
 	/**
+	 * The legacy data import screen and its API exist only while wp-config.php
+	 * defines `RTBP_TATA_IMPORT` as `true`: switched on for the migration run
+	 * and off again afterwards, so the hotel's staff never see it. The WP-CLI
+	 * command stays available (shell access only).
+	 *
+	 * @return bool On.
+	 */
+	public static function import_enabled(): bool {
+		return defined( 'RTBP_TATA_IMPORT' ) && true === RTBP_TATA_IMPORT;
+	}
+
+	/**
 	 * Get the instance.
 	 *
 	 * @return Plugin
@@ -128,6 +140,8 @@ final class Plugin {
 		\RadiusTheme\RadiusHotelBookingTata\Payroll\IvorianPayroll::register();
 		// The seniority bonus as a Pro bonus rule kind (R1-T17; Pro's filters, unused without them).
 		\RadiusTheme\RadiusHotelBookingTata\Payroll\SeniorityBonus::register();
+		// Each employee's own CMU amount on the Pay tab, replacing the hotel-wide one (Pro's filters, unused without them).
+		\RadiusTheme\RadiusHotelBookingTata\Payroll\EmployeeCmu::register();
 		add_filter( 'rtbp_activity_actions', array( $this, 'activity_actions' ) );
 		// Past bookings stay readable on their WooCommerce orders once the legacy plugins are off (18.9).
 		// On `init`: the add-on boots before WooCommerce (and the legacy plugin) may have loaded.

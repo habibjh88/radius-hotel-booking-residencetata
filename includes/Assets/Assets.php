@@ -86,8 +86,10 @@ final class Assets {
 			self::HANDLE,
 			'rtbp_tata',
 			array(
-				// The legacy import screen (M18): administrators only, enforced by the API too.
-				'can_import' => current_user_can( 'manage_options' ),
+				// The legacy import screen (M18): administrators only, enforced by the API too,
+				// and only while wp-config.php switches it on (RTBP_TATA_IMPORT).
+				'can_import' => \RadiusTheme\RadiusHotelBookingTata\Plugin::import_enabled()
+					&& current_user_can( 'manage_options' ),
 				// The Côte d'Ivoire payroll settings tab: only with Pro's payroll.
 				'ivorian_payroll' => \RadiusTheme\RadiusHotelBookingTata\Payroll\IvorianPayroll::active(),
 				// The Food Menu dashboard, for the sidebar link ('' when not available to this user, R1-T18).
