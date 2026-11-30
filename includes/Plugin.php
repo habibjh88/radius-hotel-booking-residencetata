@@ -80,6 +80,9 @@ final class Plugin {
 		// hotel's features that start switched on (Attendance, Final settlements) must be
 		// known then, or they only start once the hotel saves Settings → Pro features.
 		add_filter( 'rtbp_pro_features', array( LocalDefaults::class, 'features' ) );
+		// The hotel's choice: express booking greets a guest found by phone with their full
+		// name (e-mail and ID stay masked). Free fires it from 1.0.0.1; older never asks.
+		add_filter( 'rtbp_express_show_name', '__return_true' );
 		add_action( 'plugins_loaded', array( $this, 'check_dependencies' ), 100 );
 		add_action( 'init', array( $this, 'load_textdomain' ) );
 	}

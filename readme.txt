@@ -125,3 +125,4 @@ Night, Sunday and holiday work start at Ivorian rates, with fixed-date public ho
 Fixed add-on screens not loading when a caching plugin combines or moves JavaScript files.
 Pro's Attendance feature is switched on by default for the hotel.
 Cash and card at the desk start as dashboard-only payment methods, hidden from guests.
+Express booking greets returning guests by full name; e-mail and ID stay masked.
