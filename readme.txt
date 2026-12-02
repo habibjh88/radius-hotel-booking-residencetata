@@ -126,3 +126,6 @@ Fixed add-on screens not loading when a caching plugin combines or moves JavaScr
 Pro's Attendance feature is switched on by default for the hotel.
 Cash and card at the desk start as dashboard-only payment methods, hidden from guests.
 Express booking greets returning guests by full name; e-mail and ID stay masked.
+Wave shows the hotel's payment link and Orange Money its number 0788154302.
+Payroll menu has a Tax info shortcut in the sidebar.
+Fixed: choosing a pay schedule or work shift in the staff Pay tab blanked the box.

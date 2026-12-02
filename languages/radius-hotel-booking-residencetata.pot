@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-29T06:48:23+00:00\n"
+"POT-Creation-Date: 2026-12-02T05:36:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: radius-hotel-booking-residencetata\n"
@@ -723,15 +723,15 @@ msgstr ""
 msgid "A work shift with this name already exists; it was linked, not changed."
 msgstr ""
 
-#: includes/Import/ImportController.php:61
+#: includes/Import/ImportController.php:65
 msgid "Dry run finished. Nothing was written."
 msgstr ""
 
-#: includes/Import/ImportController.php:77
+#: includes/Import/ImportController.php:81
 msgid "Import finished."
 msgstr ""
 
-#: includes/Import/ImportController.php:96
+#: includes/Import/ImportController.php:100
 msgid "Only an administrator can import data."
 msgstr ""
 
@@ -762,7 +762,7 @@ msgid "Set the legacy import source to the tables starting with %s"
 msgstr ""
 
 #: includes/Import/LegacyImporter.php:115
-#: includes/Plugin.php:253
+#: includes/Plugin.php:270
 msgid "Ran the legacy data import"
 msgstr ""
 
@@ -848,6 +848,33 @@ msgid_plural "%d children"
 msgstr[0] ""
 msgstr[1] ""
 
+#: includes/Payroll/CmuController.php:80
+msgid "Type an amount of 0 or more, or leave it empty for the hotel amount."
+msgstr ""
+
+#: includes/Payroll/CmuController.php:83
+msgid "Type an amount of 0 or more."
+msgstr ""
+
+#: includes/Payroll/CmuController.php:94
+#: src/admin/payroll/CmuPanel.jsx:47
+msgid "CMU saved."
+msgstr ""
+
+#: includes/Payroll/CmuController.php:127
+msgid "This employee does not exist."
+msgstr ""
+
+#: includes/Payroll/CmuController.php:147
+msgid "Hotel amount"
+msgstr ""
+
+#. translators: %s: employee name.
+#: includes/Payroll/CmuController.php:159
+#, php-format
+msgid "Changed the CMU of %s"
+msgstr ""
+
 #: includes/Payroll/IvorianCalculator.php:57
 msgid "Côte d'Ivoire (CNPS, IS, CN, IGR)"
 msgstr ""
@@ -905,19 +932,19 @@ msgstr ""
 
 #: includes/Payroll/StatutoryTable.php:229
 #: src/admin/payroll/IvorianPayrollSection.jsx:154
-#: src/admin/payroll/TaxInfoTab.jsx:281
+#: src/admin/payroll/TaxInfoTab.jsx:285
 msgid "Salary tax (IS)"
 msgstr ""
 
 #: includes/Payroll/StatutoryTable.php:236
 #: src/admin/payroll/IvorianPayrollSection.jsx:178
-#: src/admin/payroll/TaxInfoTab.jsx:317
+#: src/admin/payroll/TaxInfoTab.jsx:321
 msgid "National contribution (CN)"
 msgstr ""
 
 #: includes/Payroll/StatutoryTable.php:243
 #: src/admin/payroll/IvorianPayrollSection.jsx:199
-#: src/admin/payroll/TaxInfoTab.jsx:333
+#: src/admin/payroll/TaxInfoTab.jsx:337
 msgid "General income tax (IGR)"
 msgstr ""
 
@@ -949,11 +976,11 @@ msgstr ""
 msgid "Christmas Day"
 msgstr ""
 
-#: includes/Plugin.php:93
+#: includes/Plugin.php:108
 msgid "Radius Hotel Booking - Residence TATA needs Radius Hotel Booking and Radius Hotel Booking Pro to be installed and active."
 msgstr ""
 
-#: includes/Plugin.php:257
+#: includes/Plugin.php:274
 msgid "Changed the legacy import source"
 msgstr ""
 
@@ -989,23 +1016,33 @@ msgstr ""
 msgid "Set the time zone to Abidjan"
 msgstr ""
 
-#: includes/Settings/LocalDefaults.php:216
-#: includes/Settings/LocalDefaults.php:239
-#: includes/Settings/LocalDefaults.php:251
-msgid "Transaction ID"
-msgstr ""
-
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/LocalDefaults.php:235
+#: includes/Settings/LocalDefaults.php:162
 msgid "Send {amount} by Wave before {deadline}, with {reference} as the message."
 msgstr ""
 
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/LocalDefaults.php:247
+#: includes/Settings/LocalDefaults.php:164
 msgid "Send {amount} by Orange Money before {deadline}, with {reference} as the message."
 msgstr ""
 
-#: radius-hotel-booking-residencetata.php:32
+#. translators: Keep the {…} merge tags as they are.
+#: includes/Settings/LocalDefaults.php:168
+msgid "Pay {amount} with Wave using the link below before {deadline}, with {reference} as the message."
+msgstr ""
+
+#. translators: Keep the {…} merge tags as they are.
+#: includes/Settings/LocalDefaults.php:170
+msgid "Send {amount} by Orange Money to the number below before {deadline}, with {reference} as the message."
+msgstr ""
+
+#: includes/Settings/LocalDefaults.php:313
+#: includes/Settings/LocalDefaults.php:344
+#: includes/Settings/LocalDefaults.php:355
+msgid "Transaction ID"
+msgstr ""
+
+#: radius-hotel-booking-residencetata.php:36
 msgid "Radius Hotel Booking - Residence TATA is missing its vendor folder. Run `composer install` in the plugin directory."
 msgstr ""
 
@@ -1098,7 +1135,7 @@ msgid "The import could not be loaded"
 msgstr ""
 
 #: src/admin/import/ImportScreen.jsx:310
-#: src/admin/payroll/TaxInfoTab.jsx:163
+#: src/admin/payroll/TaxInfoTab.jsx:167
 msgid "Try again"
 msgstr ""
 
@@ -1211,8 +1248,38 @@ msgstr ""
 msgid "Tax info"
 msgstr ""
 
-#: src/admin/index.js:153
+#: src/admin/index.js:167
 msgid "Food Order and Inventory"
+msgstr ""
+
+#. translators: %s: the hotel's CMU amount, e.g. 1 000 CFA.
+#: src/admin/payroll/CmuPanel.jsx:69
+#, js-format
+msgid "Taken from pay each month. Leave it empty to use the hotel amount (%s); type 0 for no CMU."
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:75
+msgid "Taken from pay each month. Leave it empty for no CMU (the hotel has no CMU amount in Settings)."
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:83
+msgid "CMU"
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:84
+msgid "Universal health cover (Couverture Maladie Universelle): this employee’s own amount, for example with a spouse or children covered."
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:102
+msgid "Amount a month"
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:137
+msgid "Use hotel amount"
+msgstr ""
+
+#: src/admin/payroll/CmuPanel.jsx:147
+msgid "Save"
 msgstr ""
 
 #: src/admin/payroll/IvorianPayrollSection.jsx:30
@@ -1249,7 +1316,7 @@ msgid "IS, CN and IGR are worked out on this share of monthly pay, after the emp
 msgstr ""
 
 #: src/admin/payroll/IvorianPayrollSection.jsx:143
-#: src/admin/payroll/TaxInfoTab.jsx:291
+#: src/admin/payroll/TaxInfoTab.jsx:295
 msgid "Taxable share of pay"
 msgstr ""
 
@@ -1274,7 +1341,7 @@ msgid "On a share of what is left of the taxable pay after IS and CN, by monthly
 msgstr ""
 
 #: src/admin/payroll/IvorianPayrollSection.jsx:211
-#: src/admin/payroll/TaxInfoTab.jsx:340
+#: src/admin/payroll/TaxInfoTab.jsx:344
 msgid "IGR base"
 msgstr ""
 
@@ -1283,7 +1350,7 @@ msgid "85 %: taxable pay less IS and CN, times 85 %."
 msgstr ""
 
 #: src/admin/payroll/IvorianPayrollSection.jsx:223
-#: src/admin/payroll/TaxInfoTab.jsx:352
+#: src/admin/payroll/TaxInfoTab.jsx:356
 msgid "Family quotient"
 msgstr ""
 
@@ -1297,123 +1364,123 @@ msgstr ""
 msgid "%s %%"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:34
+#: src/admin/payroll/TaxInfoTab.jsx:38
 msgid "Each slice of the base at its rate"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:38
+#: src/admin/payroll/TaxInfoTab.jsx:42
 msgid "The rate of the bracket the base falls in, on the whole base"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:91
+#: src/admin/payroll/TaxInfoTab.jsx:95
 msgid "Monthly taxable pay"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:99
+#: src/admin/payroll/TaxInfoTab.jsx:103
 msgid "Above"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:115
+#: src/admin/payroll/TaxInfoTab.jsx:119
 msgid "Rate"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:125
+#: src/admin/payroll/TaxInfoTab.jsx:129
 msgid "No brackets set."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:153
+#: src/admin/payroll/TaxInfoTab.jsx:157
 msgid "The tax information could not be loaded."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:172
+#: src/admin/payroll/TaxInfoTab.jsx:176
 msgid "Hotel"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:173
+#: src/admin/payroll/TaxInfoTab.jsx:177
 msgid "Employee"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:178
+#: src/admin/payroll/TaxInfoTab.jsx:182
 msgid "The rates every pay run uses today. Read only: change them in Settings → Payroll (social contributions) and Settings → Côte d’Ivoire payroll (taxes). A past payslip keeps the figures it was worked out with."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:185
-#: src/admin/payroll/TaxInfoTab.jsx:265
+#: src/admin/payroll/TaxInfoTab.jsx:189
+#: src/admin/payroll/TaxInfoTab.jsx:269
 msgid "Social contributions"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:189
+#: src/admin/payroll/TaxInfoTab.jsx:193
 msgid "A percentage of pay up to a monthly ceiling, or a fixed amount per month (CMU). The employee’s share is taken from pay; the hotel’s is added to its cost."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:198
+#: src/admin/payroll/TaxInfoTab.jsx:202
 msgid "Contribution"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:211
+#: src/admin/payroll/TaxInfoTab.jsx:215
 msgid "Paid by"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:219
+#: src/admin/payroll/TaxInfoTab.jsx:223
 msgid "Paid to"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:227
+#: src/admin/payroll/TaxInfoTab.jsx:231
 msgid "Rate or amount"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:241
+#: src/admin/payroll/TaxInfoTab.jsx:245
 msgid "Monthly ceiling"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:248
+#: src/admin/payroll/TaxInfoTab.jsx:252
 msgid "Per month"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:253
+#: src/admin/payroll/TaxInfoTab.jsx:257
 msgid "No ceiling"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:271
+#: src/admin/payroll/TaxInfoTab.jsx:275
 msgid "No social contributions set."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:285
+#: src/admin/payroll/TaxInfoTab.jsx:289
 msgid "Paid to the DGI by the employee."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:295
+#: src/admin/payroll/TaxInfoTab.jsx:299
 msgid "Pay less the employee’s contributions, times this share. IS, CN and IGR are worked out on it."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:303
+#: src/admin/payroll/TaxInfoTab.jsx:307
 msgid "Salary tax rate"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:307
+#: src/admin/payroll/TaxInfoTab.jsx:311
 msgid "Of the taxable pay."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:325
+#: src/admin/payroll/TaxInfoTab.jsx:329
 msgid "National contribution scale"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:344
+#: src/admin/payroll/TaxInfoTab.jsx:348
 msgid "Taxable pay less IS and CN, times this share."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:356
+#: src/admin/payroll/TaxInfoTab.jsx:360
 msgid "The base divided by the employee’s family parts before the scale."
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:362
+#: src/admin/payroll/TaxInfoTab.jsx:366
 msgid "On"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:363
+#: src/admin/payroll/TaxInfoTab.jsx:367
 msgid "Off"
 msgstr ""
 
-#: src/admin/payroll/TaxInfoTab.jsx:368
+#: src/admin/payroll/TaxInfoTab.jsx:372
 msgid "General income tax scale"
 msgstr ""

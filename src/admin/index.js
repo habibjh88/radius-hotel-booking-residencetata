@@ -14,6 +14,20 @@ import { __ } from '@wordpress/i18n';
 import { Banknote, DatabaseZap, UtensilsCrossed } from 'lucide-react';
 
 /*
+ * Screens and panels, made lazy once here: a filter callback may run on every
+ * render (Pro's Pay tab reads its panels each time), and a `lazy()` made
+ * inside it would be a new component each time, so React would load it again
+ * and hide the screen behind its loading state on every keystroke or choice.
+ */
+const ImportScreen = lazy( () => import( './import/ImportScreen' ) );
+const IvorianPayrollSection = lazy( () =>
+	import( './payroll/IvorianPayrollSection' )
+);
+const TaxInfoTab = lazy( () => import( './payroll/TaxInfoTab' ) );
+const CmuPanel = lazy( () => import( './payroll/CmuPanel' ) );
+const RuntimeCheck = lazy( () => import( './dev/RuntimeCheck' ) );
+
+/*
  * "Social security" reads "CNPS" on the dashboard (Settings → General, the
  * staff file), as CnpsLabels does for the PHP strings. Free and Pro keep
  * their generic wording; these filters only rename it here.
@@ -58,7 +72,7 @@ if ( window.rtbp_tata?.can_import ) {
 					'radius-hotel-booking-residencetata'
 				),
 				icon: DatabaseZap,
-				element: lazy( () => import( './import/ImportScreen' ) ),
+				element: ImportScreen,
 			},
 		]
 	);
@@ -87,9 +101,7 @@ if ( window.rtbp_tata?.ivorian_payroll ) {
 				),
 				icon: Banknote,
 				accessKey: 'payroll.tax_settings',
-				Component: lazy( () =>
-					import( './payroll/IvorianPayrollSection' )
-				),
+				Component: IvorianPayrollSection,
 			},
 		]
 	);
@@ -104,9 +116,41 @@ if ( window.rtbp_tata?.ivorian_payroll ) {
 			{
 				key: 'tax-info',
 				label: __( 'Tax info', 'radius-hotel-booking-residencetata' ),
-				Component: lazy( () => import( './payroll/TaxInfoTab' ) ),
+				Component: TaxInfoTab,
 			},
 		]
+	);
+
+	// The sidebar's Payroll item gets a "Tax info" shortcut to that tab, after
+	// Pro's own (filter priority 10 adds the item). Without Pro's Payroll item
+	// nothing changes.
+	addFilter(
+		'rtbp.admin.routes',
+		'radius-hotel-booking-residencetata/tax-info-link',
+		( routes ) =>
+			Array.isArray( routes )
+				? routes.map( ( route ) =>
+						'/payroll' === route?.path
+							? {
+									...route,
+									subnav: [
+										...( Array.isArray( route.subnav )
+											? route.subnav
+											: [] ),
+										{
+											path: '/payroll',
+											search: { tab: 'tax-info' },
+											label: __(
+												'Tax info',
+												'radius-hotel-booking-residencetata'
+											),
+										},
+									],
+							  }
+							: route
+				  )
+				: routes,
+		20
 	);
 
 	// Staff → Pay tab: the employee's own CMU amount (replaces the hotel-wide one).
@@ -118,7 +162,7 @@ if ( window.rtbp_tata?.ivorian_payroll ) {
 			...panels,
 			{
 				key: 'tata-cmu',
-				Component: lazy( () => import( './payroll/CmuPanel' ) ),
+				Component: CmuPanel,
 			},
 		]
 	);
@@ -140,7 +184,7 @@ if ( window.radius_hotel_booking_param?.dev_ui ) {
 				label: 'Residence TATA runtime check',
 				description:
 					'The client add-on, loaded after free and Pro (WP_DEBUG only)',
-				element: lazy( () => import( './dev/RuntimeCheck' ) ),
+				element: RuntimeCheck,
 			},
 		]
 	);

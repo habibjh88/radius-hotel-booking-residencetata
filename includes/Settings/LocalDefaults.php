@@ -52,6 +52,28 @@ final class LocalDefaults {
 	);
 
 	/**
+	 * Set once the hotel's Wave link and Orange Money number were filled into
+	 * saved methods.
+	 */
+	private const ACCOUNTS_DONE = 'rtbp_tata_payment_accounts';
+
+	/**
+	 * Where guests pay, by method key (client, 2026-12-02).
+	 */
+	private const ACCOUNTS = array(
+		'wave'         => 'https://pay.wave.com/m/M_pOyaByeFzk2N/c/ci/',
+		'orange_money' => '0788154302',
+	);
+
+	/**
+	 * The first instructions, before the link and number existed (English).
+	 */
+	private const OLD_INSTRUCTIONS = array(
+		'wave'         => 'Send {amount} by Wave before {deadline}, with {reference} as the message.',
+		'orange_money' => 'Send {amount} by Orange Money before {deadline}, with {reference} as the message.',
+	);
+
+	/**
 	 * Hook in.
 	 *
 	 * @return void
@@ -66,6 +88,7 @@ final class LocalDefaults {
 		// `rtbp_pro_features` is hooked in Plugin's constructor: Pro reads it before this runs.
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
+		add_action( 'init', array( self::class, 'fill_accounts' ), 21 );
 	}
 
 	/**
@@ -121,6 +144,80 @@ final class LocalDefaults {
 			update_option( self::SHORT_NAMES_DONE, 1 );
 		} catch ( \Throwable $e ) {
 			// Tried again on the next admin page; the names can also be typed in Settings → Payments.
+			unset( $e );
+		}
+	}
+
+	/**
+	 * Wave / Orange Money instructions, pointing at the link or number below.
+	 *
+	 * @param string $key Method key.
+	 * @param bool   $old The first wording, before the link and number.
+	 * @return string In the current language.
+	 */
+	private static function instruction( string $key, bool $old = false ): string {
+		if ( $old ) {
+			return 'wave' === $key
+				/* translators: Keep the {…} merge tags as they are. */
+				? __( 'Send {amount} by Wave before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' )
+				/* translators: Keep the {…} merge tags as they are. */
+				: __( 'Send {amount} by Orange Money before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' );
+		}
+		return 'wave' === $key
+			/* translators: Keep the {…} merge tags as they are. */
+			? __( 'Pay {amount} with Wave using the link below before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' )
+			/* translators: Keep the {…} merge tags as they are. */
+			: __( 'Send {amount} by Orange Money to the number below before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' );
+	}
+
+	/**
+	 * Once: give saved Wave and Orange Money methods the hotel's link and
+	 * number. Only an empty account is filled, and only the first wording of
+	 * the instructions is replaced: whatever the hotel typed is kept. A fresh
+	 * install gets them from the defaults.
+	 *
+	 * @return void
+	 */
+	public static function fill_accounts(): void {
+		if ( ! is_user_logged_in() || ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		$free = '\\RadiusTheme\\RadiusHotelBooking\\';
+		if ( get_option( self::ACCOUNTS_DONE ) || ! function_exists( 'rtbp_setting' )
+			|| ! class_exists( $free . 'Core\\Container\\Container' ) || ! class_exists( $free . 'Services\\SettingsService' ) ) {
+			return;
+		}
+		$methods = (array) rtbp_setting( 'payments', 'methods', array() );
+		$changed = false;
+		foreach ( $methods as $index => $method ) {
+			$key = (string) ( $method['key'] ?? '' );
+			if ( ! isset( self::ACCOUNTS[ $key ] ) ) {
+				continue;
+			}
+			if ( '' === trim( (string) ( $method['account'] ?? '' ) ) ) {
+				$methods[ $index ]['account'] = self::ACCOUNTS[ $key ];
+				$changed                      = true;
+			}
+			// Saved in English, or in the language active when first saved.
+			$saved = (string) ( $method['instructions'] ?? '' );
+			if ( self::OLD_INSTRUCTIONS[ $key ] === $saved ) {
+				switch_to_locale( 'en_US' );
+				$methods[ $index ]['instructions'] = self::instruction( $key );
+				restore_previous_locale();
+				$changed = true;
+			} elseif ( self::instruction( $key, true ) === $saved ) {
+				$methods[ $index ]['instructions'] = self::instruction( $key );
+				$changed                           = true;
+			}
+		}
+		try {
+			if ( $changed ) {
+				\RadiusTheme\RadiusHotelBooking\Core\Container\Container::resolve( \RadiusTheme\RadiusHotelBooking\Services\SettingsService::class )
+					->updateSection( 'payments', array( 'methods' => $methods ) );
+			}
+			update_option( self::ACCOUNTS_DONE, 1 );
+		} catch ( \Throwable $e ) {
+			// Tried again on the next admin page; both can also be typed in Settings → Payments.
 			unset( $e );
 		}
 	}
@@ -240,9 +337,8 @@ final class LocalDefaults {
 			array(
 				'key'             => 'wave',
 				'label'           => 'Wave',
-				/* translators: Keep the {…} merge tags as they are. */
-				'instructions'    => __( 'Send {amount} by Wave before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
-				'account'         => '',
+				'instructions'    => self::instruction( 'wave' ),
+				'account'         => self::ACCOUNTS['wave'],
 				// Each mobile money payment carries its transaction number, to check it against the statement (R3-T3).
 				'reference'       => 'required',
 				'reference_label' => __( 'Transaction ID', 'radius-hotel-booking-residencetata' ),
@@ -252,9 +348,8 @@ final class LocalDefaults {
 				'key'             => 'orange_money',
 				'label'           => 'Orange Money',
 				'short'           => 'OM',
-				/* translators: Keep the {…} merge tags as they are. */
-				'instructions'    => __( 'Send {amount} by Orange Money before {deadline}, with {reference} as the message.', 'radius-hotel-booking-residencetata' ),
-				'account'         => '',
+				'instructions'    => self::instruction( 'orange_money' ),
+				'account'         => self::ACCOUNTS['orange_money'],
 				// Each mobile money payment carries its transaction number, to check it against the statement (R3-T3).
 				'reference'       => 'required',
 				'reference_label' => __( 'Transaction ID', 'radius-hotel-booking-residencetata' ),
