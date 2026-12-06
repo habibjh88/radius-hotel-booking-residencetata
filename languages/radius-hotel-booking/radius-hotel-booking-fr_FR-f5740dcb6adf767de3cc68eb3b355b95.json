@@ -1,0 +1,156 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/admin\/routes.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Bookings": [
+                "R\u00e9servations"
+            ],
+            "Guests": [
+                "Clients"
+            ],
+            "Dashboard": [
+                "Tableau de bord"
+            ],
+            "Exports": [
+                "Exports"
+            ],
+            "Settings": [
+                "R\u00e9glages"
+            ],
+            "Payments": [
+                "Paiements"
+            ],
+            "Permissions": [
+                "Autorisations"
+            ],
+            "System": [
+                "Syst\u00e8me"
+            ],
+            "Rooms & floors": [
+                "Chambres et \u00e9tages"
+            ],
+            "Amenities": [
+                "\u00c9quipements"
+            ],
+            "Guest": [
+                "Client"
+            ],
+            "Booking": [
+                "R\u00e9servation"
+            ],
+            "Floors": [
+                "\u00c9tages"
+            ],
+            "Overview": [
+                "Vue d'ensemble"
+            ],
+            "Front desk": [
+                "R\u00e9ception"
+            ],
+            "My account": [
+                "Mon compte"
+            ],
+            "Reports & data": [
+                "Rapports et donn\u00e9es"
+            ],
+            "Staff & access": [
+                "Personnel et acc\u00e8s"
+            ],
+            "Hotel setup": [
+                "Configuration de l'h\u00f4tel"
+            ],
+            "Other dashboards": [
+                "Autres tableaux de bord"
+            ],
+            "phone tab bar: keep it short\u0004Dashboard": [
+                "Accueil"
+            ],
+            "Today at your hotel, at a glance": [
+                "Aujourd'hui dans votre h\u00f4tel, en un coup d'\u0153il"
+            ],
+            "phone tab bar: new booking, keep it short\u0004New": [
+                "Nouvelle"
+            ],
+            "New booking": [
+                "Nouvelle r\u00e9servation"
+            ],
+            "Take a walk-in booking at the front desk": [
+                "Enregistrez un client de passage \u00e0 la r\u00e9ception"
+            ],
+            "phone tab bar: keep it short\u0004Bookings": [
+                "R\u00e9servations"
+            ],
+            "Every booking, arrival and departure": [
+                "Toutes les r\u00e9servations, arriv\u00e9es et d\u00e9parts"
+            ],
+            "phone tab bar: keep it short\u0004Guests": [
+                "Clients"
+            ],
+            "Guest records, documents and stay history": [
+                "Fiches clients, documents et historique des s\u00e9jours"
+            ],
+            "Payments received and bookings to follow up": [
+                "Paiements re\u00e7us et r\u00e9servations \u00e0 relancer"
+            ],
+            "Room types, floors and every physical room": [
+                "Types de chambre, \u00e9tages et chaque chambre physique"
+            ],
+            "Add room type": [
+                "Ajouter un type de chambre"
+            ],
+            "All rooms": [
+                "Toutes les chambres"
+            ],
+            "Every room of the hotel; select rooms to change them together": [
+                "Toutes les chambres de l'h\u00f4tel ; s\u00e9lectionnez des chambres pour les modifier ensemble"
+            ],
+            "The amenities room types pick from": [
+                "Les \u00e9quipements propos\u00e9s pour les types de chambre"
+            ],
+            "Room type": [
+                "Type de chambre"
+            ],
+            "Rate plans": [
+                "Formules tarifaires"
+            ],
+            "Stay windows such as Half Day or Overnight, and their prices": [
+                "Cr\u00e9neaux de s\u00e9jour comme Demi-journ\u00e9e ou Nuit\u00e9e, et leurs prix"
+            ],
+            "Reports": [
+                "Rapports"
+            ],
+            "Sales and other reports": [
+                "Ventes et autres rapports"
+            ],
+            "Export bookings and guests to a spreadsheet": [
+                "Exportez les r\u00e9servations et les clients vers un tableur"
+            ],
+            "Choose what each staff role may open and do": [
+                "Choisissez ce que chaque r\u00f4le du personnel peut ouvrir et faire"
+            ],
+            "Shortcodes": [
+                "Shortcodes"
+            ],
+            "Shortcodes to place the booking pages on your site": [
+                "Shortcodes pour placer les pages de r\u00e9servation sur votre site"
+            ],
+            "Translations": [
+                "Traductions"
+            ],
+            "Room types, rate plans, amenities and floors in each language": [
+                "Types de chambre, formules tarifaires, \u00e9quipements et \u00e9tages dans chaque langue"
+            ],
+            "Hotel details, booking rules and appearance": [
+                "Informations de l'h\u00f4tel, r\u00e8gles de r\u00e9servation et apparence"
+            ]
+        }
+    }
+}

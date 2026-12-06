@@ -1,0 +1,51 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/DatesBar.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Adults": [
+                "Adultes"
+            ],
+            "Children": [
+                "Enfants"
+            ],
+            "The departure cannot be before the arrival.": [
+                "Le d\u00e9part ne peut pas \u00eatre avant l'arriv\u00e9e."
+            ],
+            "Arrival": [
+                "Arriv\u00e9e"
+            ],
+            "Departure": [
+                "D\u00e9part"
+            ],
+            "Fewer %s": [
+                "Diminuer (%s)"
+            ],
+            "More %s": [
+                "Augmenter (%s)"
+            ],
+            "Same day: day stays.": [
+                "M\u00eame jour : s\u00e9jours \u00e0 la journ\u00e9e."
+            ],
+            "The %s stay is counted from this time.": [
+                "Le s\u00e9jour %s est compt\u00e9 \u00e0 partir de cette heure."
+            ],
+            "The flexible stay is counted from this time.": [
+                "Le s\u00e9jour flexible est compt\u00e9 \u00e0 partir de cette heure."
+            ],
+            "%1$s Arrival between %2$s and %3$s.": [
+                "%1$s Arriv\u00e9e entre %2$s et %3$s."
+            ],
+            "Arrival time": [
+                "Heure d'arriv\u00e9e"
+            ]
+        }
+    }
+}

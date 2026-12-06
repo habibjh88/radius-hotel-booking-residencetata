@@ -1,0 +1,78 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Guests\/components\/WebsiteAccount.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Website account linked.": [
+                "Compte du site li\u00e9."
+            ],
+            "Website account unlinked.": [
+                "Compte du site d\u00e9li\u00e9."
+            ],
+            "Change": [
+                "Modifier"
+            ],
+            "Link a website account": [
+                "Lier un compte du site"
+            ],
+            "Signed in with this account, the booking form fills in the details of %s, identity document included. Only link an account you know is theirs.": [
+                "Connect\u00e9 avec ce compte, le formulaire de r\u00e9servation reprend les informations de %s, pi\u00e8ce d'identit\u00e9 comprise. Ne liez qu'un compte dont vous savez qu'il lui appartient."
+            ],
+            "Username, e-mail or name": [
+                "Identifiant, e-mail ou nom"
+            ],
+            "Search accounts": [
+                "Rechercher des comptes"
+            ],
+            "Type at least 2 characters.": [
+                "Saisissez au moins 2 caract\u00e8res."
+            ],
+            "No account found.": [
+                "Aucun compte trouv\u00e9."
+            ],
+            "Linked to %1$s (%2$s)": [
+                "Li\u00e9 \u00e0 %1$s (%2$s)"
+            ],
+            "Linked": [
+                "Li\u00e9"
+            ],
+            "Move here": [
+                "D\u00e9placer ici"
+            ],
+            "Link": [
+                "Lier"
+            ],
+            "Unlink": [
+                "D\u00e9lier"
+            ],
+            "No website account. Link one so this guest books online with their details and document filled in.": [
+                "Aucun compte du site. Liez-en un pour que ce client r\u00e9serve en ligne avec ses informations et sa pi\u00e8ce d'identit\u00e9 d\u00e9j\u00e0 remplies."
+            ],
+            "Link an account": [
+                "Lier un compte"
+            ],
+            "Move this account to this guest?": [
+                "D\u00e9placer ce compte vers ce client ?"
+            ],
+            "%1$s is linked to %2$s. Moving it unlinks %2$s: signed in with it, the booking form will fill in the details of %3$s instead.": [
+                "%1$s est li\u00e9 \u00e0 %2$s. Le d\u00e9placer d\u00e9lie %2$s : connect\u00e9 avec ce compte, le formulaire de r\u00e9servation reprendra d\u00e9sormais les informations de %3$s."
+            ],
+            "Move account": [
+                "D\u00e9placer le compte"
+            ],
+            "Unlink the website account?": [
+                "D\u00e9lier le compte du site ?"
+            ],
+            "Signed in as %1$s, the booking form will no longer fill in the details of %2$s. The account itself is kept.": [
+                "Connect\u00e9 en tant que %1$s, le formulaire de r\u00e9servation ne reprendra plus les informations de %2$s. Le compte lui-m\u00eame est conserv\u00e9."
+            ]
+        }
+    }
+}

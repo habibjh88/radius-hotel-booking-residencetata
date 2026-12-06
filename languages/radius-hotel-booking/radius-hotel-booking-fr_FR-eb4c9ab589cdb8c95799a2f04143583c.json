@@ -1,0 +1,65 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/RoomPicker.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Rooms": [
+                "Chambres"
+            ],
+            "Booked": [
+                "R\u00e9serv\u00e9e"
+            ],
+            "Being booked": [
+                "En cours de r\u00e9servation"
+            ],
+            "Blocked": [
+                "Bloqu\u00e9e"
+            ],
+            "Maintenance": [
+                "Maintenance"
+            ],
+            "Out of service": [
+                "Hors service"
+            ],
+            "Free": [
+                "Libre"
+            ],
+            "Unavailable": [
+                "Indisponible"
+            ],
+            "Cleaning": [
+                "M\u00e9nage"
+            ],
+            "This room type has no rooms yet.": [
+                "Ce type de chambre n'a pas encore de chambres."
+            ],
+            "room state: picked for this booking\u0004Selected": [
+                "S\u00e9lectionn\u00e9e"
+            ],
+            "%d selected": [
+                "%d s\u00e9lectionn\u00e9e",
+                "%d s\u00e9lectionn\u00e9es"
+            ],
+            "%1$d of %2$d free": [
+                "%1$d libre sur %2$d",
+                "%1$d libres sur %2$d"
+            ],
+            "In this booking": [
+                "Dans cette r\u00e9servation"
+            ],
+            "%1$s: %2$s": [
+                "%1$s : %2$s"
+            ],
+            "Room %s, free": [
+                "Chambre %s, libre"
+            ]
+        }
+    }
+}

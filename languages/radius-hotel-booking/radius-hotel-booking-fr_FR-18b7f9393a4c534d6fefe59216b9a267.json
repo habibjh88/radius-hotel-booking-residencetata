@@ -1,0 +1,122 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/GuestBookingSteps.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Room": [
+                "Chambre"
+            ],
+            "%d room": [
+                "%d chambre",
+                "%d chambres"
+            ],
+            "Arrival": [
+                "Arriv\u00e9e"
+            ],
+            "This rate is no longer available.": [
+                "Ce tarif n'est plus disponible."
+            ],
+            "Continue": [
+                "Continuer"
+            ],
+            "Your rooms are no longer held. Remove them and choose again.": [
+                "Vos chambres ne sont plus retenues. Retirez-les et choisissez \u00e0 nouveau."
+            ],
+            "Please choose your arrival and departure dates first, then select your room.": [
+                "Veuillez d'abord choisir vos dates d'arriv\u00e9e et de d\u00e9part, puis s\u00e9lectionner votre chambre."
+            ],
+            "Showing %s only.": [
+                "Affichage de %s uniquement."
+            ],
+            "Showing one room type only.": [
+                "Affichage d'un seul type de chambre."
+            ],
+            "See all rooms": [
+                "Voir toutes les chambres"
+            ],
+            "Choose your room: %1$s, %2$s": [
+                "Choisissez votre chambre : %1$s, %2$s"
+            ],
+            "Your arrival: %1$s, %2$s": [
+                "Votre arriv\u00e9e : %1$s, %2$s"
+            ],
+            "Back to other rates": [
+                "Retour aux autres tarifs"
+            ],
+            "Holding a room for you\u2026": [
+                "Retenue de votre chambre\u2026"
+            ],
+            "Your details": [
+                "Vos informations"
+            ],
+            "Your room": [
+                "Votre chambre",
+                "Vos chambres"
+            ],
+            "A price changed since you chose it; the new total is shown. Confirm again to book at this price.": [
+                "Un prix a chang\u00e9 depuis votre choix ; le nouveau total est affich\u00e9. Confirmez \u00e0 nouveau pour r\u00e9server \u00e0 ce prix."
+            ],
+            "Your room is held while you book. Payment instructions and your invoice are on the next page and in your e-mail.": [
+                "Votre chambre est retenue pendant votre r\u00e9servation. Les instructions de paiement et votre facture figurent sur la page suivante et dans votre e-mail."
+            ],
+            "Booking\u2026": [
+                "R\u00e9servation en cours\u2026"
+            ],
+            "Confirm my booking": [
+                "Confirmer ma r\u00e9servation"
+            ],
+            "Booking steps": [
+                "\u00c9tapes de la r\u00e9servation"
+            ],
+            "Step %1$d of %2$d": [
+                "\u00c9tape %1$d sur %2$d"
+            ],
+            "Done": [
+                "Termin\u00e9"
+            ],
+            "Rates": [
+                "Tarifs"
+            ],
+            "Dates and stay": [
+                "Dates et s\u00e9jour"
+            ],
+            "Pick your rooms": [
+                "Choisissez vos chambres"
+            ],
+            "Choose your time": [
+                "Choisissez votre heure"
+            ],
+            "Name and contact": [
+                "Nom et contact"
+            ],
+            "Review": [
+                "V\u00e9rification"
+            ],
+            "Confirm booking": [
+                "Confirmer la r\u00e9servation"
+            ],
+            "Continue with my booking": [
+                "Poursuivre ma r\u00e9servation"
+            ],
+            "Add another room": [
+                "Ajouter une autre chambre"
+            ],
+            "Change my details": [
+                "Modifier mes informations"
+            ],
+            "Your booking": [
+                "Votre r\u00e9servation"
+            ],
+            "Room %1$s \u00b7 %2$s, %3$s": [
+                "Chambre %1$s \u00b7 %2$s, %3$s"
+            ]
+        }
+    }
+}

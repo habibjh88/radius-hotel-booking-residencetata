@@ -1,0 +1,27 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/HoldChip.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Rooms held for %s": [
+                "Chambres retenues encore %s"
+            ],
+            "%1$d min %2$s s": [
+                "%1$d min %2$s s"
+            ],
+            "%d s": [
+                "%d s"
+            ],
+            "Hold expired: rooms are checked again on confirm": [
+                "D\u00e9lai \u00e9coul\u00e9 : les chambres seront rev\u00e9rifi\u00e9es \u00e0 la confirmation"
+            ]
+        }
+    }
+}

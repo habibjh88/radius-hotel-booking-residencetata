@@ -1,0 +1,24 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/ui\/sidebar.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Sidebar": [
+                "Barre lat\u00e9rale"
+            ],
+            "Displays the mobile sidebar.": [
+                "Affiche la barre lat\u00e9rale mobile."
+            ],
+            "Toggle sidebar": [
+                "Afficher\/masquer la barre lat\u00e9rale"
+            ]
+        }
+    }
+}

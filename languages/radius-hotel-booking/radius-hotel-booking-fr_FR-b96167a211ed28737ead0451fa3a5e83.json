@@ -1,0 +1,110 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/GuestStep.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "First name": [
+                "Pr\u00e9nom"
+            ],
+            "Last name": [
+                "Nom"
+            ],
+            "Phone": [
+                "T\u00e9l\u00e9phone"
+            ],
+            "E-mail": [
+                "E-mail"
+            ],
+            "Identity document": [
+                "Pi\u00e8ce d'identit\u00e9"
+            ],
+            "Document number": [
+                "Num\u00e9ro du document"
+            ],
+            "Last stay": [
+                "Dernier s\u00e9jour"
+            ],
+            "This guest is banned": [
+                "Ce client est banni"
+            ],
+            "A booking cannot be made for them. The guest record says why.": [
+                "Aucune r\u00e9servation n'est possible pour ce client. Sa fiche en indique la raison."
+            ],
+            "%d stay": [
+                "%d s\u00e9jour",
+                "%d s\u00e9jours"
+            ],
+            "First stay": [
+                "Premier s\u00e9jour"
+            ],
+            "Change": [
+                "Modifier"
+            ],
+            "No identity document on file: ask for it at check-in.": [
+                "Aucune pi\u00e8ce d'identit\u00e9 enregistr\u00e9e : demandez-la \u00e0 l'arriv\u00e9e."
+            ],
+            "Paid so far": [
+                "D\u00e9j\u00e0 pay\u00e9"
+            ],
+            "Still owes": [
+                "Reste \u00e0 payer"
+            ],
+            "Staying now: room %1$s (%2$s)": [
+                "S\u00e9journe actuellement : chambre %1$s (%2$s)",
+                "S\u00e9journe actuellement : chambres %1$s (%2$s)"
+            ],
+            "Latest bookings": [
+                "Derni\u00e8res r\u00e9servations"
+            ],
+            "Due %s": [
+                "Reste d\u00fb : %s"
+            ],
+            "Open the guest record": [
+                "Ouvrir la fiche client"
+            ],
+            "For the confirmation. Optional.": [
+                "Pour la confirmation. Facultatif."
+            ],
+            "Not shown": [
+                "Non pr\u00e9cis\u00e9e"
+            ],
+            "If this phone or e-mail is already on file, the booking goes to that guest.": [
+                "Si ce t\u00e9l\u00e9phone ou cet e-mail est d\u00e9j\u00e0 en dossier, la r\u00e9servation est rattach\u00e9e \u00e0 ce client."
+            ],
+            "Find an existing guest instead": [
+                "Rechercher plut\u00f4t un client existant"
+            ],
+            "Find the guest": [
+                "Rechercher le client"
+            ],
+            "Name, phone or e-mail \u2014 at least two characters.": [
+                "Nom, t\u00e9l\u00e9phone ou e-mail \u2014 au moins deux caract\u00e8res."
+            ],
+            "e.g. Maria or 555 0101": [
+                "ex. Maria ou 555 0101"
+            ],
+            "Guests found": [
+                "Clients trouv\u00e9s"
+            ],
+            "Searching\u2026": [
+                "Recherche\u2026"
+            ],
+            "No guest found. Add them as a new guest.": [
+                "Aucun client trouv\u00e9. Ajoutez-le comme nouveau client."
+            ],
+            "guest badge: no stay yet\u0004New": [
+                "Nouveau"
+            ],
+            "New guest": [
+                "Nouveau client"
+            ]
+        }
+    }
+}

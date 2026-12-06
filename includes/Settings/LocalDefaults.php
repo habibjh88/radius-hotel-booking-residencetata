@@ -282,6 +282,21 @@ final class LocalDefaults {
 		if ( isset( $sections['booking']['startedSlotsWebsite'] ) ) {
 			$sections['booking']['startedSlotsWebsite']['default'] = true;
 		}
+		// … overnight slots too: a guest at 22:00 books the 20:00→08:00 night online (client review, Dec 2026).
+		if ( isset( $sections['booking']['startedSlotsWebsiteOvernight'] ) ) {
+			$sections['booking']['startedSlotsWebsiteOvernight']['default'] = true;
+		}
+		// Late in the evening, "Midnight to 8 AM" for today is tonight's (client review, Dec 2026).
+		if ( isset( $sections['booking']['tonightSlots'] ) ) {
+			$sections['booking']['tonightSlots']['default'] = true;
+		}
+		// The old system took same-day bookings until 23:59 (woocommerce_hbfwc_settings).
+		if ( isset( $sections['booking']['sameDayEnabled'] ) ) {
+			$sections['booking']['sameDayEnabled']['default'] = true;
+		}
+		if ( isset( $sections['booking']['sameDayCutoff'] ) ) {
+			$sections['booking']['sameDayCutoff']['default'] = '23:59';
+		}
 		// Pro's cash register (R3-T7): the desk opens it before taking any payment.
 		if ( isset( $sections['pro_cash_register']['requireOpen'] ) ) {
 			$sections['pro_cash_register']['requireOpen']['default'] = true;

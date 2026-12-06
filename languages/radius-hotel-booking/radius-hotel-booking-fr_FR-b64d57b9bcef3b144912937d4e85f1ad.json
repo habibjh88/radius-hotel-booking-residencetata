@@ -1,0 +1,92 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/BookingFlow.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Choose the guest or add a new one.": [
+                "Choisissez le client ou ajoutez-en un nouveau."
+            ],
+            "Enter the %s of this payment.": [
+                "Renseignez le champ \u00ab %s \u00bb de ce paiement."
+            ],
+            "Room %s is held for you while you book.": [
+                "La chambre %s est retenue pour vous pendant votre r\u00e9servation.",
+                "Les chambres %s sont retenues pour vous pendant votre r\u00e9servation."
+            ],
+            "Room %s is held for this booking.": [
+                "La chambre %s est retenue pour cette r\u00e9servation.",
+                "Les chambres %s sont retenues pour cette r\u00e9servation."
+            ],
+            "Room %s was just taken. Choose another room.": [
+                "La chambre %s vient d'\u00eatre prise. Choisissez une autre chambre."
+            ],
+            "The last room at this rate was just taken. Choose another rate.": [
+                "La derni\u00e8re chambre \u00e0 ce tarif vient d'\u00eatre prise. Choisissez un autre tarif."
+            ],
+            "A room was just taken. Choose another room.": [
+                "Une chambre vient d'\u00eatre prise. Choisissez une autre chambre."
+            ],
+            "Choose the customer first, or add a new guest.": [
+                "Choisissez d'abord le client, ou ajoutez un nouveau client."
+            ],
+            "Add a room first.": [
+                "Ajoutez d'abord une chambre."
+            ],
+            "Enter the guest's first name, last name and phone.": [
+                "Saisissez le pr\u00e9nom, le nom et le t\u00e9l\u00e9phone du client."
+            ],
+            "Choose the dates and the number of guests.": [
+                "Choisissez les dates et le nombre de personnes."
+            ],
+            "The rooms could not be loaded.": [
+                "Les chambres n'ont pas pu \u00eatre charg\u00e9es."
+            ],
+            "Try again": [
+                "R\u00e9essayer"
+            ],
+            "Customer": [
+                "Client"
+            ],
+            "Choose the customer first: find them, or add a new guest.": [
+                "Choisissez d'abord le client : recherchez-le ou ajoutez un nouveau client."
+            ],
+            "Use %s": [
+                "Utiliser %s"
+            ],
+            "Order summary": [
+                "R\u00e9capitulatif de la commande"
+            ],
+            "No room yet. Choose a rate, then a room number.": [
+                "Aucune chambre pour l'instant. Choisissez un tarif, puis un num\u00e9ro de chambre."
+            ],
+            "Dates and rate": [
+                "Dates et tarif"
+            ],
+            "Choose the dates and guests, then a rate.": [
+                "Choisissez les dates et le nombre de personnes, puis un tarif."
+            ],
+            "Updating\u2026": [
+                "Mise \u00e0 jour\u2026"
+            ],
+            "Room number": [
+                "Num\u00e9ro de chambre"
+            ],
+            "%1$s \u00b7 %2$s": [
+                "%1$s \u00b7 %2$s"
+            ],
+            "Other rates": [
+                "Autres tarifs"
+            ],
+            "This rate is no longer available.": [
+                "Ce tarif n'est plus disponible."
+            ]
+        }
+    }
+}

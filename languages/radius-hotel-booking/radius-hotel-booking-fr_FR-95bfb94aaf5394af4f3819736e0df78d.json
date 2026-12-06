@@ -1,0 +1,144 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/lib\/status.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Paid": [
+                "Pay\u00e9"
+            ],
+            "Booked": [
+                "R\u00e9serv\u00e9e"
+            ],
+            "Blocked": [
+                "Bloqu\u00e9e"
+            ],
+            "Maintenance": [
+                "Maintenance"
+            ],
+            "Out of service": [
+                "Hors service"
+            ],
+            "Declined": [
+                "Refus\u00e9e"
+            ],
+            "Cancelled": [
+                "Annul\u00e9e"
+            ],
+            "Banned": [
+                "Banni"
+            ],
+            "Normal": [
+                "Normal"
+            ],
+            "Available": [
+                "Disponible"
+            ],
+            "Awaiting approval": [
+                "En attente de validation"
+            ],
+            "Confirmed": [
+                "Confirm\u00e9e"
+            ],
+            "No-show": [
+                "Absent"
+            ],
+            "Unpaid": [
+                "Non pay\u00e9"
+            ],
+            "Refunded": [
+                "Rembours\u00e9"
+            ],
+            "Free": [
+                "Libre"
+            ],
+            "Held": [
+                "En cours de r\u00e9servation"
+            ],
+            "Voided": [
+                "Annul\u00e9"
+            ],
+            "Note": [
+                "Note"
+            ],
+            "Caution": [
+                "Attention"
+            ],
+            "Warning": [
+                "Avertissement"
+            ],
+            "stay status badge\u0004Checked in": [
+                "En s\u00e9jour"
+            ],
+            "stay status badge\u0004Checked out": [
+                "Parti"
+            ],
+            "On hold": [
+                "En attente"
+            ],
+            "payment status badge\u0004Partially paid": [
+                "Pay\u00e9 en partie"
+            ],
+            "Overdue": [
+                "En retard"
+            ],
+            "Ready to sell": [
+                "Pr\u00eat \u00e0 la vente"
+            ],
+            "No rooms to sell": [
+                "Aucune chambre \u00e0 vendre"
+            ],
+            "Hidden from sale": [
+                "Masqu\u00e9 de la vente"
+            ],
+            "Closed": [
+                "Ferm\u00e9e"
+            ],
+            "Active": [
+                "Actif"
+            ],
+            "Inactive": [
+                "Inactif"
+            ],
+            "Ended": [
+                "Termin\u00e9"
+            ],
+            "Draft": [
+                "Brouillon"
+            ],
+            "Finalised": [
+                "Finalis\u00e9"
+            ],
+            "Settled": [
+                "R\u00e9gl\u00e9"
+            ],
+            "request status: one request, as decided\u0004Approved": [
+                "Approuv\u00e9e"
+            ],
+            "request status: one request, as decided\u0004Declined": [
+                "Refus\u00e9e"
+            ],
+            "request status: one request, as decided\u0004Cancelled": [
+                "Annul\u00e9e"
+            ],
+            "Up to date": [
+                "\u00c0 jour"
+            ],
+            "Check bookings": [
+                "V\u00e9rifier les r\u00e9servations"
+            ],
+            "Could not read": [
+                "Lecture impossible"
+            ],
+            "Not read yet": [
+                "Pas encore lu"
+            ]
+        }
+    }
+}

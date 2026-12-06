@@ -1,0 +1,136 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Bookings\/index.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Bookings": [
+                "R\u00e9servations"
+            ],
+            "Status": [
+                "Statut"
+            ],
+            "Check-in": [
+                "Arriv\u00e9e"
+            ],
+            "Check-out": [
+                "D\u00e9part"
+            ],
+            "Guest": [
+                "Client"
+            ],
+            "Booking": [
+                "R\u00e9servation"
+            ],
+            "Payment": [
+                "Paiement"
+            ],
+            "Invoice": [
+                "Facture"
+            ],
+            "Room": [
+                "Chambre"
+            ],
+            "%d room": [
+                "%d chambre",
+                "%d chambres"
+            ],
+            "Calendar sync": [
+                "Synchro calendrier"
+            ],
+            "New booking": [
+                "Nouvelle r\u00e9servation"
+            ],
+            "%1$s \u00b7 %2$s": [
+                "%1$s \u00b7 %2$s"
+            ],
+            "Reason": [
+                "Motif"
+            ],
+            "All": [
+                "Toutes"
+            ],
+            "Overdue": [
+                "En retard"
+            ],
+            "Edit": [
+                "Modifier"
+            ],
+            "Record payment": [
+                "Enregistrer un paiement"
+            ],
+            "At the desk": [
+                "\u00c0 la r\u00e9ception"
+            ],
+            "Imported": [
+                "Import\u00e9e"
+            ],
+            "This room is free again at once and no longer counts towards the total.": [
+                "Cette chambre est imm\u00e9diatement lib\u00e9r\u00e9e et n'est plus compt\u00e9e dans le total."
+            ],
+            "For a check-in made by mistake: the room waits for its guest again, from the booked start time. The reason is kept in the history.": [
+                "Pour une arriv\u00e9e enregistr\u00e9e par erreur : la chambre attend de nouveau son client, \u00e0 partir de l'heure de d\u00e9but r\u00e9serv\u00e9e. Le motif est conserv\u00e9 dans l'historique."
+            ],
+            "%s is still due on this booking. Check out anyway?": [
+                "%s reste d\u00fb sur cette r\u00e9servation. Enregistrer le d\u00e9part quand m\u00eame ?"
+            ],
+            "The room is free again once the guest has left.": [
+                "La chambre est lib\u00e9r\u00e9e d\u00e8s que le client est parti."
+            ],
+            "Pending": [
+                "En attente"
+            ],
+            "Arrivals": [
+                "Arriv\u00e9es"
+            ],
+            "Departures": [
+                "D\u00e9parts"
+            ],
+            "In house": [
+                "En s\u00e9jour"
+            ],
+            "At the desk \u00b7 %s": [
+                "\u00c0 la r\u00e9ception \u00b7 %s"
+            ],
+            "Online": [
+                "En ligne"
+            ],
+            "New": [
+                "Nouvelle"
+            ],
+            "View booking": [
+                "Voir la r\u00e9servation"
+            ],
+            "Reference, guest, phone or room": [
+                "R\u00e9f., client, t\u00e9l. ou chambre"
+            ],
+            "Booking list": [
+                "Liste des r\u00e9servations"
+            ],
+            "No booking matches": [
+                "Aucune r\u00e9servation ne correspond"
+            ],
+            "No bookings yet": [
+                "Aucune r\u00e9servation pour le moment"
+            ],
+            "Try another tab, date range or search.": [
+                "Essayez un autre onglet, une autre p\u00e9riode ou une autre recherche."
+            ],
+            "Bookings taken at the desk or on the website appear here.": [
+                "Les r\u00e9servations prises \u00e0 la r\u00e9ception ou sur le site web apparaissent ici."
+            ],
+            "Decline room": [
+                "Refuser la chambre"
+            ],
+            "Cancel room": [
+                "Annuler la chambre"
+            ]
+        }
+    }
+}

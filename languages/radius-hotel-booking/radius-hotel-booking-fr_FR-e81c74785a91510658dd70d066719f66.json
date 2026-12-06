@@ -1,0 +1,234 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/admin\/proCatalog.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Availability": [
+                "Disponibilit\u00e9s"
+            ],
+            "Rooms report": [
+                "Rapport des chambres"
+            ],
+            "Blocked dates": [
+                "Dates bloqu\u00e9es"
+            ],
+            "Staff": [
+                "Personnel"
+            ],
+            "Close the hotel, a floor, a room type or a room for a while": [
+                "Fermer l'h\u00f4tel, un \u00e9tage, un type de chambre ou une chambre pour une p\u00e9riode donn\u00e9e"
+            ],
+            "Close the whole hotel, a floor, a room type or one room for any dates": [
+                "Fermer tout l'h\u00f4tel, un \u00e9tage, un type de chambre ou une chambre, aux dates de votre choix"
+            ],
+            "Imported calendar blocks from Booking.com or Airbnb listed in one place": [
+                "Les blocages import\u00e9s de Booking.com ou Airbnb, r\u00e9unis au m\u00eame endroit"
+            ],
+            "Floors": [
+                "\u00c9tages"
+            ],
+            "Name the floors of the hotel and group its rooms by floor": [
+                "Nommez les \u00e9tages de l'h\u00f4tel et regroupez les chambres par \u00e9tage"
+            ],
+            "Add, rename and order floors; rooms are listed floor by floor": [
+                "Ajoutez, renommez et ordonnez les \u00e9tages ; les chambres sont list\u00e9es \u00e9tage par \u00e9tage"
+            ],
+            "Block a whole floor for works or an event": [
+                "Bloquer un \u00e9tage entier pour des travaux ou un \u00e9v\u00e9nement"
+            ],
+            "Open, close and price your rooms by date": [
+                "Ouvrez, fermez et tarifez vos chambres par date"
+            ],
+            "A month calendar per room type: price, open or close each date": [
+                "Un calendrier mensuel par type de chambre : prix, ouverture ou fermeture de chaque date"
+            ],
+            "Change a whole season at once with the bulk editor": [
+                "Modifiez toute une saison d'un coup avec l'\u00e9diteur group\u00e9"
+            ],
+            "Room availability": [
+                "Disponibilit\u00e9 des chambres"
+            ],
+            "Which rooms are free for each stay window": [
+                "Les chambres libres pour chaque cr\u00e9neau de s\u00e9jour"
+            ],
+            "Every room by type and floor: free, booked, held or blocked": [
+                "Chaque chambre par type et par \u00e9tage : libre, r\u00e9serv\u00e9e, retenue ou bloqu\u00e9e"
+            ],
+            "Pick any window, or see right now, and export it": [
+                "Choisissez une p\u00e9riode, ou l'instant pr\u00e9sent, et exportez-la"
+            ],
+            "Rented and empty rooms in a period, by floor": [
+                "Chambres occup\u00e9es et libres sur une p\u00e9riode, par \u00e9tage"
+            ],
+            "Rented, empty, maintenance and out-of-service rooms for any period": [
+                "Chambres lou\u00e9es, vides, en maintenance et hors service, sur toute p\u00e9riode"
+            ],
+            "Booked rooms floor by floor, with every booking listed": [
+                "Les chambres r\u00e9serv\u00e9es, \u00e9tage par \u00e9tage, avec chaque r\u00e9servation"
+            ],
+            "Calendar sync": [
+                "Synchro calendrier"
+            ],
+            "Share and read room calendars with channels": [
+                "Partagez et lisez les calendriers des chambres avec les plateformes"
+            ],
+            "Export each room type as an iCal feed for Booking.com, Airbnb or Expedia": [
+                "Exportez chaque type de chambre en flux iCal pour Booking.com, Airbnb ou Expedia"
+            ],
+            "Import their bookings so rooms are never double-booked": [
+                "Importez leurs r\u00e9servations pour ne jamais r\u00e9server une chambre deux fois"
+            ],
+            "Cash register": [
+                "Caisse"
+            ],
+            "Open and close your register; what came in per payment method": [
+                "Ouvrez et fermez votre caisse ; les encaissements par moyen de paiement"
+            ],
+            "Open and close the register for each shift": [
+                "Ouvrir et fermer la caisse \u00e0 chaque service"
+            ],
+            "Totals per payment method, and the difference at closing": [
+                "Totaux par moyen de paiement, et l'\u00e9cart \u00e0 la fermeture"
+            ],
+            "Activity log": [
+                "Journal d'activit\u00e9"
+            ],
+            "Who did what, when and from which device": [
+                "Qui a fait quoi, quand et depuis quel appareil"
+            ],
+            "Every booking, payment and setting change, with the person and the time": [
+                "Chaque r\u00e9servation, paiement et changement de r\u00e9glage, avec l'auteur et l'heure"
+            ],
+            "Filter by person, action or date, and archive old entries": [
+                "Filtrez par personne, action ou date, et archivez les anciennes entr\u00e9es"
+            ],
+            "Pricing rules": [
+                "R\u00e8gles tarifaires"
+            ],
+            "Seasonal, occupancy and booking-window prices": [
+                "Prix par saison, par taux d'occupation et selon le d\u00e9lai de r\u00e9servation"
+            ],
+            "Higher prices for busy seasons and weekends": [
+                "Des prix plus \u00e9lev\u00e9s en haute saison et le week-end"
+            ],
+            "Early-booking and last-minute prices, and long-stay discounts": [
+                "Prix de r\u00e9servation anticip\u00e9e et de derni\u00e8re minute, et remises longue dur\u00e9e"
+            ],
+            "Staff files, contracts and documents": [
+                "Dossiers, contrats et documents du personnel"
+            ],
+            "A file for each employee: contract, documents and shifts": [
+                "Un dossier par employ\u00e9 : contrat, documents et horaires"
+            ],
+            "Staff see their own profile and payslips": [
+                "Chaque employ\u00e9 voit son profil et ses bulletins de paie"
+            ],
+            "Payroll": [
+                "Paie"
+            ],
+            "Pay runs, payslips, taxes and contributions, and time off": [
+                "Paies mensuelles, bulletins, imp\u00f4ts et cotisations, et cong\u00e9s"
+            ],
+            "Monthly pay runs with payslips": [
+                "Paies mensuelles avec bulletins de paie"
+            ],
+            "Deductions, contributions and time off": [
+                "Retenues, cotisations et cong\u00e9s"
+            ],
+            "Access roles": [
+                "R\u00f4les d'acc\u00e8s"
+            ],
+            "Named roles such as Receptionist, with their permissions": [
+                "Des r\u00f4les nomm\u00e9s, comme R\u00e9ceptionniste, avec leurs autorisations"
+            ],
+            "Create your own roles and choose what each may do": [
+                "Cr\u00e9ez vos propres r\u00f4les et choisissez ce que chacun peut faire"
+            ],
+            "Ask for a PIN before sensitive actions": [
+                "Demander un code PIN avant les actions sensibles"
+            ],
+            "Staff access": [
+                "Acc\u00e8s du personnel"
+            ],
+            "Each person\u2019s access role, PIN and personal overrides": [
+                "Le r\u00f4le d'acc\u00e8s, le code PIN et les exceptions de chaque personne"
+            ],
+            "Give each person a role and a personal PIN": [
+                "Attribuez \u00e0 chacun un r\u00f4le et un code PIN personnel"
+            ],
+            "Allow or block single actions for one person": [
+                "Autorisez ou bloquez des actions pr\u00e9cises pour une personne"
+            ],
+            "Add a room": [
+                "Ajouter une chambre"
+            ],
+            "Add another room to a booking already made, from its booking screen.": [
+                "Ajoutez une chambre \u00e0 une r\u00e9servation existante, depuis l'\u00e9cran de la r\u00e9servation."
+            ],
+            "Only rooms free for the stay are offered": [
+                "Seules les chambres libres pour le s\u00e9jour sont propos\u00e9es"
+            ],
+            "The booking total and the invoice are updated": [
+                "Le total de la r\u00e9servation et la facture sont mis \u00e0 jour"
+            ],
+            "Extend stay": [
+                "Prolonger le s\u00e9jour"
+            ],
+            "Let a guest in the room stay on for another slot, in the same room.": [
+                "Permettez \u00e0 un client de rester pour un cr\u00e9neau de plus, dans la m\u00eame chambre."
+            ],
+            "Only the slots the room is free for are offered": [
+                "Seuls les cr\u00e9neaux o\u00f9 la chambre est libre sont propos\u00e9s"
+            ],
+            "The price is added to the booking and the invoice": [
+                "Le prix est ajout\u00e9 \u00e0 la r\u00e9servation et \u00e0 la facture"
+            ],
+            "Move to another room": [
+                "Changer de chambre"
+            ],
+            "Move a checked-in guest to another room of the same type during the stay.": [
+                "D\u00e9placez un client arriv\u00e9 vers une autre chambre du m\u00eame type pendant son s\u00e9jour."
+            ],
+            "The stay is split at the move; the booking total stays the same": [
+                "Le s\u00e9jour est scind\u00e9 au changement ; le total de la r\u00e9servation ne change pas"
+            ],
+            "Put the room left in maintenance, with the reason": [
+                "Mettre la chambre quitt\u00e9e en maintenance, avec le motif"
+            ],
+            "Lists the bookings still to come in that room": [
+                "Liste les r\u00e9servations \u00e0 venir dans cette chambre"
+            ],
+            "Departments and job titles": [
+                "Services et postes"
+            ],
+            "Taxes and contributions, and the vacation quota": [
+                "Imp\u00f4ts et cotisations, et le quota de cong\u00e9s"
+            ],
+            "Passcodes": [
+                "Codes PIN"
+            ],
+            "PIN confirmation, the fallback PIN and the locked message": [
+                "Confirmation par code PIN, le code de secours et le message de blocage"
+            ],
+            "Whether payments need an open register": [
+                "Exiger ou non une caisse ouverte pour encaisser"
+            ],
+            "Automatic release": [
+                "Lib\u00e9ration automatique"
+            ],
+            "Free the room when a booking stays unpaid past its deadline": [
+                "Lib\u00e9rer la chambre quand une r\u00e9servation reste impay\u00e9e apr\u00e8s l'\u00e9ch\u00e9ance"
+            ],
+            "Archiving, removing archived entries and page views": [
+                "Archivage, suppression des entr\u00e9es archiv\u00e9es et pages consult\u00e9es"
+            ]
+        }
+    }
+}

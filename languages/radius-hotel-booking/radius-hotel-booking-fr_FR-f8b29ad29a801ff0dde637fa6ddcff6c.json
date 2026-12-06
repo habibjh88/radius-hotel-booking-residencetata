@@ -1,0 +1,117 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Settings\/sections\/Accounts.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Sign in": [
+                "Se connecter"
+            ],
+            "Express booking": [
+                "R\u00e9servation express"
+            ],
+            "Create an account": [
+                "Cr\u00e9er un compte"
+            ],
+            "Phone number": [
+                "Num\u00e9ro de t\u00e9l\u00e9phone"
+            ],
+            "Signing in and creating an account": [
+                "Connexion et cr\u00e9ation de compte"
+            ],
+            "Guests sign in, or create an account, in a popup on the booking form without leaving the page. Their details are filled in for them, and their account is linked to their guest record the first time they book.": [
+                "Les clients se connectent, ou cr\u00e9ent un compte, dans une fen\u00eatre sur le formulaire de r\u00e9servation sans quitter la page. Leurs informations sont remplies pour eux, et leur compte est li\u00e9 \u00e0 leur fiche client lors de leur premi\u00e8re r\u00e9servation."
+            ],
+            "Buttons above the rooms": [
+                "Boutons au-dessus des chambres"
+            ],
+            "The line at the top of the booking form, for guests who are not signed in. Turn off all three to hide it. Guests can still book without an account.": [
+                "La ligne en haut du formulaire de r\u00e9servation, pour les clients non connect\u00e9s. D\u00e9sactivez les trois pour la masquer. Les clients peuvent toujours r\u00e9server sans compte."
+            ],
+            "Shows only while express booking is on (below).": [
+                "Affich\u00e9 uniquement si la r\u00e9servation express est activ\u00e9e (ci-dessous)."
+            ],
+            "Returning guests enter their phone number before choosing rooms; their details are then ready at checkout.": [
+                "Les clients habituels saisissent leur num\u00e9ro de t\u00e9l\u00e9phone avant de choisir les chambres ; leurs informations sont alors pr\u00eates \u00e0 la r\u00e9servation."
+            ],
+            "Guests with an account sign in in a popup and their details are filled in.": [
+                "Les clients ayant un compte se connectent dans une fen\u00eatre et leurs informations sont remplies."
+            ],
+            "New guests create an account in the same popup. Shows only while new accounts are allowed: \"Create an account for new guests\" (below) or WordPress's \"Anyone can register\".": [
+                "Les nouveaux clients cr\u00e9ent un compte dans la m\u00eame fen\u00eatre. Affich\u00e9 uniquement si les nouveaux comptes sont autoris\u00e9s : \u00ab Cr\u00e9er un compte pour les nouveaux clients \u00bb (ci-dessous) ou \u00ab Tout le monde peut s'enregistrer \u00bb de WordPress."
+            ],
+            "Require sign-in to book": [
+                "Exiger la connexion pour r\u00e9server"
+            ],
+            "Only signed-in guests can book on the website; others are asked to sign in first. Turn this on only when every guest can sign in: accounts without a real e-mail address cannot reset a forgotten password.": [
+                "Seuls les clients connect\u00e9s peuvent r\u00e9server sur le site ; les autres sont invit\u00e9s \u00e0 se connecter d\u2019abord. Activez cette option uniquement si tous les clients peuvent se connecter : les comptes sans v\u00e9ritable adresse e-mail ne peuvent pas r\u00e9initialiser un mot de passe oubli\u00e9."
+            ],
+            "Lets returning guests fill in their details without signing in.": [
+                "Permet aux clients connus de remplir leurs informations sans se connecter."
+            ],
+            "Offer express booking on the booking form": [
+                "Proposer la r\u00e9servation express sur le formulaire de r\u00e9servation"
+            ],
+            "The guest enters their phone number. If the hotel knows it, their details are used for the booking. A new number only fills in the phone.": [
+                "Le client saisit son num\u00e9ro de t\u00e9l\u00e9phone. Si l\u2019h\u00f4tel le conna\u00eet, ses informations sont utilis\u00e9es pour la r\u00e9servation. Un nouveau num\u00e9ro ne renseigne que le t\u00e9l\u00e9phone."
+            ],
+            "Verify the phone with a code": [
+                "V\u00e9rifier le t\u00e9l\u00e9phone avec un code"
+            ],
+            "A 6-digit code is sent to the guest's e-mail on file, and entering it fills in their details. Guests without an e-mail address need an SMS add-on to receive a code.": [
+                "Un code \u00e0 6 chiffres est envoy\u00e9 \u00e0 l\u2019adresse e-mail enregistr\u00e9e du client, et sa saisie remplit ses informations. Les clients sans adresse e-mail ont besoin d\u2019un module SMS pour recevoir un code."
+            ],
+            "No code: a known number shows only a masked name, e-mail and document, and the booking uses the details on file, identity document included. The booking is not linked to their account.": [
+                "Sans code : un num\u00e9ro connu n\u2019affiche qu\u2019un nom, une adresse e-mail et un document masqu\u00e9s, et la r\u00e9servation utilise les informations enregistr\u00e9es, pi\u00e8ce d\u2019identit\u00e9 comprise. La r\u00e9servation n\u2019est pas li\u00e9e \u00e0 leur compte."
+            ],
+            "Without a code, fill in the details on file": [
+                "Sans code, remplir les coordonn\u00e9es enregistr\u00e9es"
+            ],
+            "A known phone number is enough: the booking uses the details on file and is added to that guest. Anyone who knows the number can book in that guest\u2019s name, so keep \u201cMask guest details on public pages\u201d on.": [
+                "Un num\u00e9ro connu suffit : la r\u00e9servation reprend les coordonn\u00e9es enregistr\u00e9es et est ajout\u00e9e \u00e0 ce client. Toute personne connaissant le num\u00e9ro peut r\u00e9server au nom de ce client ; gardez donc \u00ab Masquer les coordonn\u00e9es des clients sur les pages publiques \u00bb activ\u00e9."
+            ],
+            "A known number is recognised, but the visitor types every detail and nothing is taken from the record. Safer; returning guests type a little more.": [
+                "Un num\u00e9ro connu est reconnu, mais le visiteur saisit toutes ses informations et rien n\u2019est repris de la fiche. Plus s\u00fbr ; les clients habituels saisissent un peu plus."
+            ],
+            "Mask guest details on public pages": [
+                "Masquer les coordonn\u00e9es des clients sur les pages publiques"
+            ],
+            "The guest\u2019s invoice and receipt links show \u201cAlice D.\u201d, \u201ca\u2022\u2022\u2022@gmail.com\u201d and \u201c\u2022\u2022\u2022\u2022 56\u201d. Those pages open with a link only, so this keeps a guest\u2019s details private if someone else books with their phone number or the link is shared. The confirmation page shows the full name and never the phone or e-mail. Staff screens and e-mails always show everything.": [
+                "Les liens de facture et de re\u00e7u du client affichent \u00ab Alice D. \u00bb, \u00ab a\u2022\u2022\u2022@gmail.com \u00bb et \u00ab \u2022\u2022\u2022\u2022 56 \u00bb. Ces pages s\u2019ouvrent uniquement par un lien : cela prot\u00e8ge les coordonn\u00e9es d\u2019un client si quelqu\u2019un d\u2019autre r\u00e9serve avec son num\u00e9ro ou si le lien est partag\u00e9. La page de confirmation affiche le nom complet, jamais le t\u00e9l\u00e9phone ni l\u2019e-mail. Les \u00e9crans du personnel et les e-mails affichent toujours tout."
+            ],
+            "New accounts": [
+                "Nouveaux comptes"
+            ],
+            "How guests without an account get one.": [
+                "Comment les clients sans compte en obtiennent un."
+            ],
+            "Create an account for new guests": [
+                "Cr\u00e9er un compte pour les nouveaux clients"
+            ],
+            "Guests can create their own account in the sign-in popup, with their name, phone, e-mail and a password. And when a booking comes from a phone number and e-mail address the website does not know, an account is created and the guest receives an e-mail to set their password. A guest without an e-mail address gets no account. Nobody is ever signed in to an existing account automatically.": [
+                "Les clients peuvent cr\u00e9er leur propre compte dans la fen\u00eatre de connexion, avec leur nom, t\u00e9l\u00e9phone, e-mail et un mot de passe. Et quand une r\u00e9servation vient d'un num\u00e9ro de t\u00e9l\u00e9phone et d'une adresse e-mail que le site ne conna\u00eet pas, un compte est cr\u00e9\u00e9 et le client re\u00e7oit un e-mail pour choisir son mot de passe. Un client sans adresse e-mail n'a pas de compte. Personne n'est jamais connect\u00e9 automatiquement \u00e0 un compte existant."
+            ],
+            "Username": [
+                "Nom d\u2019utilisateur"
+            ],
+            "What guests type to sign in.": [
+                "Ce que les clients saisissent pour se connecter."
+            ],
+            "E-mail address": [
+                "Adresse e-mail"
+            ],
+            "Role for new accounts": [
+                "R\u00f4le des nouveaux comptes"
+            ],
+            "Only roles without access to manage the website are offered.": [
+                "Seuls les r\u00f4les sans acc\u00e8s \u00e0 la gestion du site sont propos\u00e9s."
+            ]
+        }
+    }
+}

@@ -1,0 +1,205 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Bookings\/Detail.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Bookings": [
+                "R\u00e9servations"
+            ],
+            "Rooms": [
+                "Chambres"
+            ],
+            "Notes": [
+                "Notes"
+            ],
+            "Guest": [
+                "Client"
+            ],
+            "%d child": [
+                "%d enfant",
+                "%d enfants"
+            ],
+            "Invoice": [
+                "Facture"
+            ],
+            "Room %s": [
+                "Chambre %s"
+            ],
+            "%d adult": [
+                "%d adulte",
+                "%d adultes"
+            ],
+            "%d room": [
+                "%d chambre",
+                "%d chambres"
+            ],
+            "Add a room": [
+                "Ajouter une chambre"
+            ],
+            "Try again": [
+                "R\u00e9essayer"
+            ],
+            "Reason": [
+                "Motif"
+            ],
+            "Edit": [
+                "Modifier"
+            ],
+            "At the desk": [
+                "\u00c0 la r\u00e9ception"
+            ],
+            "On the website": [
+                "Sur le site web"
+            ],
+            "Imported": [
+                "Import\u00e9e"
+            ],
+            "From a calendar feed": [
+                "Depuis un flux de calendrier"
+            ],
+            "Moved to room %s": [
+                "D\u00e9plac\u00e9 en chambre %s"
+            ],
+            "From room %s": [
+                "Depuis la chambre %s"
+            ],
+            "(room since removed)": [
+                "(chambre supprim\u00e9e depuis)"
+            ],
+            "Price details": [
+                "D\u00e9tail du prix"
+            ],
+            "Moved in %1$s by %2$s": [
+                "Entr\u00e9 %1$s par %2$s"
+            ],
+            "In %1$s by %2$s": [
+                "Arriv\u00e9e %1$s par %2$s"
+            ],
+            "Moved out %1$s by %2$s": [
+                "Sorti %1$s par %2$s"
+            ],
+            "Out %1$s by %2$s": [
+                "D\u00e9part %1$s par %2$s"
+            ],
+            "Extended with %s": [
+                "Prolong\u00e9 avec %s"
+            ],
+            "Added %1$s by %2$s": [
+                "Ajout\u00e9 le %1$s par %2$s"
+            ],
+            "More for room %s": [
+                "Plus d'actions pour la chambre %s"
+            ],
+            "Cancel this room": [
+                "Annuler cette chambre"
+            ],
+            "Decline this room": [
+                "Refuser cette chambre"
+            ],
+            "Approve this room": [
+                "Approuver cette chambre"
+            ],
+            "Change room, rate or dates": [
+                "Modifier la chambre, le tarif ou les dates"
+            ],
+            "Remove this room": [
+                "Retirer cette chambre"
+            ],
+            "Guest notes": [
+                "Notes du client"
+            ],
+            "This booking does not exist": [
+                "Cette r\u00e9servation n'existe pas"
+            ],
+            "The booking could not be loaded": [
+                "La r\u00e9servation n'a pas pu \u00eatre charg\u00e9e"
+            ],
+            "Made %s": [
+                "Faite le %s"
+            ],
+            "by %s": [
+                "par %s"
+            ],
+            "Reason: %s": [
+                "Motif : %s"
+            ],
+            "Approve": [
+                "Approuver"
+            ],
+            "Decline": [
+                "Refuser"
+            ],
+            "Cancel booking": [
+                "Annuler la r\u00e9servation"
+            ],
+            "Remind": [
+                "Relancer"
+            ],
+            "Release": [
+                "Lib\u00e9rer"
+            ],
+            "Stays and history (%d stay)": [
+                "S\u00e9jours et historique (%d s\u00e9jour)",
+                "S\u00e9jours et historique (%d s\u00e9jours)"
+            ],
+            "None given": [
+                "Aucun motif indiqu\u00e9"
+            ],
+            "No guest on this booking.": [
+                "Aucun client sur cette r\u00e9servation."
+            ],
+            "Note from booking": [
+                "Note de la r\u00e9servation"
+            ],
+            "Release this unpaid booking?": [
+                "Lib\u00e9rer cette r\u00e9servation impay\u00e9e ?"
+            ],
+            "Its rooms are free again at once, and the guest is told by e-mail that the booking was released for non-payment.": [
+                "Ses chambres sont imm\u00e9diatement remises en vente, et le client est inform\u00e9 par e-mail que sa r\u00e9servation est annul\u00e9e faute de paiement."
+            ],
+            "Release booking": [
+                "Lib\u00e9rer la r\u00e9servation"
+            ],
+            "Remove room %s from the booking?": [
+                "Retirer la chambre %s de la r\u00e9servation ?"
+            ],
+            "For a room booked by mistake: it is taken off the booking, free again at once, and no longer counts towards the total. The history keeps it.": [
+                "Pour une chambre r\u00e9serv\u00e9e par erreur : elle est retir\u00e9e de la r\u00e9servation, imm\u00e9diatement lib\u00e9r\u00e9e, et n'est plus compt\u00e9e dans le total. L'historique la conserve."
+            ],
+            "Remove room": [
+                "Retirer la chambre"
+            ],
+            "Decline this booking?": [
+                "Refuser cette r\u00e9servation ?"
+            ],
+            "Cancel this booking?": [
+                "Annuler cette r\u00e9servation ?"
+            ],
+            "This room is free again at once and no longer counts towards the total.": [
+                "Cette chambre est imm\u00e9diatement lib\u00e9r\u00e9e et n'est plus compt\u00e9e dans le total."
+            ],
+            "The rooms are free again at once. A guest with an e-mail address is sent the reason.": [
+                "Les chambres sont imm\u00e9diatement lib\u00e9r\u00e9es. Un client ayant une adresse e-mail re\u00e7oit le motif."
+            ],
+            "For a check-in made by mistake: the room waits for its guest again, from the booked start time. The reason is kept in the history.": [
+                "Pour une arriv\u00e9e enregistr\u00e9e par erreur : la chambre attend de nouveau son client, \u00e0 partir de l'heure de d\u00e9but r\u00e9serv\u00e9e. Le motif est conserv\u00e9 dans l'historique."
+            ],
+            "The guest did not come. The room is free again from now.": [
+                "Le client ne s'est pas pr\u00e9sent\u00e9. La chambre est lib\u00e9r\u00e9e d\u00e8s maintenant."
+            ],
+            "%s is still due on this booking. Check out anyway?": [
+                "%s reste d\u00fb sur cette r\u00e9servation. Enregistrer le d\u00e9part quand m\u00eame ?"
+            ],
+            "The room is free again once the guest has left.": [
+                "La chambre est lib\u00e9r\u00e9e d\u00e8s que le client est parti."
+            ]
+        }
+    }
+}

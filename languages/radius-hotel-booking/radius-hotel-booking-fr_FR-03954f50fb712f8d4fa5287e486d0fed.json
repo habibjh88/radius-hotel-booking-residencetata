@@ -1,0 +1,30 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/admin\/App.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "This page does not exist": [
+                "Cette page n'existe pas"
+            ],
+            "The link may be old, or the screen may belong to a feature that is switched off.": [
+                "Le lien est peut-\u00eatre ancien, ou l'\u00e9cran appartient \u00e0 une fonctionnalit\u00e9 d\u00e9sactiv\u00e9e."
+            ],
+            "Go to the dashboard": [
+                "Aller au tableau de bord"
+            ],
+            "You do not have access to this page": [
+                "Vous n'avez pas acc\u00e8s \u00e0 cette page"
+            ],
+            "Ask a manager if you need it.": [
+                "Demandez \u00e0 un g\u00e9rant si vous en avez besoin."
+            ]
+        }
+    }
+}

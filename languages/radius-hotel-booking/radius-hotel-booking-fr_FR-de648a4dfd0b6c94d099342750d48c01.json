@@ -1,0 +1,120 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/ContentTranslations\/index.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Translations saved.": [
+                "Traductions enregistr\u00e9es."
+            ],
+            "Show": [
+                "Afficher"
+            ],
+            "Amenities": [
+                "\u00c9quipements"
+            ],
+            "Translations": [
+                "Traductions"
+            ],
+            "Try again": [
+                "R\u00e9essayer"
+            ],
+            "Language": [
+                "Langue"
+            ],
+            "Saving\u2026": [
+                "Enregistrement\u2026"
+            ],
+            "All": [
+                "Toutes"
+            ],
+            "Room type names": [
+                "Noms des types de chambre"
+            ],
+            "Room type short descriptions": [
+                "Descriptions courtes des types de chambre"
+            ],
+            "Room type descriptions": [
+                "Descriptions des types de chambre"
+            ],
+            "Basic HTML is allowed.": [
+                "Le HTML de base est autoris\u00e9."
+            ],
+            "Rate plan names": [
+                "Noms des formules tarifaires"
+            ],
+            "Rate plan tags": [
+                "\u00c9tiquettes des formules tarifaires"
+            ],
+            "Rate plan policies": [
+                "Conditions des formules tarifaires"
+            ],
+            "Basic formatting is allowed. Start a line with * or - for a bullet point.": [
+                "La mise en forme de base est autoris\u00e9e. Commencez une ligne par * ou - pour une puce."
+            ],
+            "Rate plan check-in and check-out rules": [
+                "R\u00e8gles d\u2019arriv\u00e9e et de d\u00e9part des formules tarifaires"
+            ],
+            "One rule per line.": [
+                "Une r\u00e8gle par ligne."
+            ],
+            "Amenity sections": [
+                "Sections d\u2019\u00e9quipements"
+            ],
+            "Floor names": [
+                "Noms des \u00e9tages"
+            ],
+            "The translations could not be saved.": [
+                "Les traductions n\u2019ont pas pu \u00eatre enregistr\u00e9es."
+            ],
+            "The translations could not be loaded.": [
+                "Les traductions n\u2019ont pas pu \u00eatre charg\u00e9es."
+            ],
+            "Nothing to translate yet": [
+                "Rien \u00e0 traduire pour l\u2019instant"
+            ],
+            "Room types, rate plans, amenities and floors appear here once they are added.": [
+                "Les types de chambre, formules tarifaires, \u00e9quipements et \u00e9tages apparaissent ici une fois ajout\u00e9s."
+            ],
+            "No other language to translate into": [
+                "Aucune autre langue vers laquelle traduire"
+            ],
+            "Install another language on the site to translate your content.": [
+                "Installez une autre langue sur le site pour traduire votre contenu."
+            ],
+            "Each text shows filled in under the language it is typed in. Translate it under the other languages. Guests see their language on the room page, the rooms list and the booking form; text left empty shows as typed.": [
+                "Chaque texte appara\u00eet rempli sous la langue dans laquelle il est saisi. Traduisez-le sous les autres langues. Les clients voient leur langue sur la page de la chambre, la liste des chambres et le formulaire de r\u00e9servation ; un texte laiss\u00e9 vide s\u2019affiche tel qu\u2019il a \u00e9t\u00e9 saisi."
+            ],
+            "Not translated (%d)": [
+                "Non traduits (%d)"
+            ],
+            "Search the text": [
+                "Rechercher dans le texte"
+            ],
+            "No text matches your search": [
+                "Aucun texte ne correspond \u00e0 votre recherche"
+            ],
+            "Everything is translated": [
+                "Tout est traduit"
+            ],
+            "Typed in": [
+                "Saisi en"
+            ],
+            "Original text": [
+                "Texte d\u2019origine"
+            ],
+            "Discard changes": [
+                "Annuler les modifications"
+            ],
+            "Save translations": [
+                "Enregistrer les traductions"
+            ]
+        }
+    }
+}

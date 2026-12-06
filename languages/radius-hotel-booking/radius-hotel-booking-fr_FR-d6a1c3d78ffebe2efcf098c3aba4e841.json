@@ -1,0 +1,78 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/components\/booking\/AccountBar.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Sign in": [
+                "Se connecter"
+            ],
+            "Signed in as %s. Your details are filled in for you.": [
+                "Connect\u00e9 en tant que %s. Vos informations sont pr\u00e9remplies."
+            ],
+            "Sign out": [
+                "Se d\u00e9connecter"
+            ],
+            "Welcome back, %s! Your details are ready for checkout. Now choose your room.": [
+                "Bon retour, %s ! Vos informations sont pr\u00eates pour la r\u00e9servation. Choisissez maintenant votre chambre."
+            ],
+            "Welcome back! Your details are ready for checkout. Now choose your room.": [
+                "Bon retour ! Vos informations sont pr\u00eates pour la r\u00e9servation. Choisissez maintenant votre chambre."
+            ],
+            "Not you?": [
+                "Ce n'est pas vous ?"
+            ],
+            "Booked with us before? Sign in and we will fill in your details.": [
+                "D\u00e9j\u00e0 venu chez nous ? Connectez-vous et nous remplirons vos informations."
+            ],
+            "Sign in and we will fill in your details, or create an account to book faster next time.": [
+                "Connectez-vous et nous remplirons vos informations, ou cr\u00e9ez un compte pour r\u00e9server plus vite la prochaine fois."
+            ],
+            "Create an account to book faster next time.": [
+                "Cr\u00e9ez un compte pour r\u00e9server plus vite la prochaine fois."
+            ],
+            "Express booking": [
+                "R\u00e9servation express"
+            ],
+            "Create an account": [
+                "Cr\u00e9er un compte"
+            ],
+            "Click \u201cExpress booking\u201d.": [
+                "Cliquez sur \u00ab R\u00e9servation express \u00bb."
+            ],
+            "Enter your phone number.": [
+                "Saisissez votre num\u00e9ro de t\u00e9l\u00e9phone."
+            ],
+            "Your details are filled in for you. Then choose your room.": [
+                "Vos informations sont remplies pour vous. Choisissez ensuite votre chambre."
+            ],
+            "Your details are filled in for you. Then your room is chosen automatically for you.": [
+                "Vos informations sont remplies pour vous. Ensuite, votre chambre est choisie automatiquement."
+            ],
+            "Booked with us before? Book in a few seconds.": [
+                "D\u00e9j\u00e0 venu chez nous ? R\u00e9servez en quelques secondes."
+            ],
+            "First time here? Just choose your dates and room below.": [
+                "Premi\u00e8re visite ? Choisissez simplement vos dates et votre chambre ci-dessous."
+            ],
+            "You can also:": [
+                "Vous pouvez aussi :"
+            ],
+            "We do not know this number yet. Choose your room, then enter your details at checkout.": [
+                "Nous ne connaissons pas encore ce num\u00e9ro. Choisissez votre chambre, puis saisissez vos informations \u00e0 la r\u00e9servation."
+            ],
+            "Sign in to book": [
+                "Se connecter pour r\u00e9server"
+            ],
+            "Please sign in to your account to book a room. Your details are then filled in for you.": [
+                "Veuillez vous connecter \u00e0 votre compte pour r\u00e9server une chambre. Vos informations seront alors pr\u00e9remplies."
+            ]
+        }
+    }
+}

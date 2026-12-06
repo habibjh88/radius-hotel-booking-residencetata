@@ -93,6 +93,7 @@ French: the mobile money reference field now reads "N° de transaction".
 Activity log: payroll and import entries show in the reader's language too.
 Seniority bonus line says "1 year" for one year, and is translated into French.
 Tax info: contribution names and rates show in the reader's language and number format.
+Express booking keeps working without a code: known phones fill the guest's details.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.
@@ -129,3 +130,6 @@ Express booking greets returning guests by full name; e-mail and ID stay masked.
 Wave shows the hotel's payment link and Orange Money its number 0788154302.
 Payroll menu has a Tax info shortcut in the sidebar.
 Fixed: choosing a pay schedule or work shift in the staff Pay tab blanked the box.
+Late-evening bookings online: overnight and tonight's midnight slots stay bookable; same-day until 23:59.
+Seniority bonus names are translated through the free plugin's shared lookup for saved text.
+The French for Radius Hotel Booking now ships with this add-on.

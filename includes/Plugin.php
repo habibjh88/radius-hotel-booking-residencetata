@@ -83,8 +83,16 @@ final class Plugin {
 		// The hotel's choice: express booking greets a guest found by phone with their full
 		// name (e-mail and ID stay masked). Free fires it from 1.0.0.1; older never asks.
 		add_filter( 'rtbp_express_show_name', '__return_true' );
+		// The hotel's choice: many guests have no e-mail to receive a code, so express booking
+		// recognises a known phone without one and fills the details on file (Free asks for the
+		// code by default). Older free versions read the same choice from their settings.
+		add_filter( 'rtbp_express_require_code', '__return_false' );
+		add_filter( 'rtbp_express_unverified_autofill', '__return_true' );
 		add_action( 'plugins_loaded', array( $this, 'check_dependencies' ), 100 );
 		add_action( 'init', array( $this, 'load_textdomain' ) );
+		// The free plugin's French ships here (wordpress.org does not take bundled translations).
+		add_filter( 'rtbp_translation_dirs', array( $this, 'free_translation_dirs' ), 10, 2 );
+		add_action( 'init', array( $this, 'load_free_translations' ), 1 );
 	}
 
 	/**
@@ -283,5 +291,35 @@ final class Plugin {
 	 */
 	public function load_textdomain(): void {
 		load_plugin_textdomain( 'radius-hotel-booking-residencetata', false, dirname( plugin_basename( RADIUS_HOTEL_BOOKING_TATA_FILE ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- not on wordpress.org; loads its bundled translations.
+	}
+
+	/**
+	 * `rtbp_translation_dirs`: the free plugin also reads its translations
+	 * (PHP .mo and the React screens' JSON) from this add-on's
+	 * languages/radius-hotel-booking folder. Older free versions without the
+	 * filter keep reading their own bundled files.
+	 *
+	 * @param mixed $dirs   Folders so far.
+	 * @param mixed $domain Text domain.
+	 * @return array
+	 */
+	public function free_translation_dirs( $dirs, $domain ): array {
+		$dirs = (array) $dirs;
+		if ( 'radius-hotel-booking' === $domain ) {
+			$dirs[] = untrailingslashit( RADIUS_HOTEL_BOOKING_TATA_DIR ) . '/languages/radius-hotel-booking';
+		}
+		return $dirs;
+	}
+
+	/**
+	 * Load the free plugin's French from this add-on, and register the folder
+	 * so a language switch (a staff member's own language) reloads it. Runs
+	 * after the free plugin's own loader (init, priority 0); a newer file in
+	 * wp-content/languages still wins.
+	 *
+	 * @return void
+	 */
+	public function load_free_translations(): void {
+		load_plugin_textdomain( 'radius-hotel-booking', false, dirname( plugin_basename( RADIUS_HOTEL_BOOKING_TATA_FILE ) ) . '/languages/radius-hotel-booking' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound, WordPress.WP.I18n.TextDomainMismatch -- not on wordpress.org; ships the free plugin's French for this client.
 	}
 }

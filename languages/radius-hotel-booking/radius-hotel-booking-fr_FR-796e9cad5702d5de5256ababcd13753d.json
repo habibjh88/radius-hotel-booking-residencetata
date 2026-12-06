@@ -1,0 +1,204 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Settings\/sections\/Website.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "First name": [
+                "Pr\u00e9nom"
+            ],
+            "Last name": [
+                "Nom"
+            ],
+            "Phone": [
+                "T\u00e9l\u00e9phone"
+            ],
+            "E-mail": [
+                "E-mail"
+            ],
+            "Identity document": [
+                "Pi\u00e8ce d'identit\u00e9"
+            ],
+            "Document number": [
+                "Num\u00e9ro du document"
+            ],
+            "Special requests": [
+                "Demandes particuli\u00e8res"
+            ],
+            "House rules": [
+                "R\u00e8glement int\u00e9rieur"
+            ],
+            "Choose\u2026": [
+                "Choisir\u2026"
+            ],
+            "(opens in a new tab)": [
+                "(s'ouvre dans un nouvel onglet)"
+            ],
+            "Remove %s": [
+                "Retirer %s"
+            ],
+            "None": [
+                "Aucun"
+            ],
+            "Move up": [
+                "Monter"
+            ],
+            "Move down": [
+                "Descendre"
+            ],
+            "Optional": [
+                "Facultatif"
+            ],
+            "Required": [
+                "Obligatoire"
+            ],
+            "Express booking needs it: hiding it turns Express booking off.": [
+                "Requis par la r\u00e9servation express : le masquer d\u00e9sactive la r\u00e9servation express."
+            ],
+            "Needed for the confirmation e-mail. The phone or the e-mail must be required.": [
+                "N\u00e9cessaire pour l\u2019e-mail de confirmation. Le t\u00e9l\u00e9phone ou l\u2019e-mail doit \u00eatre obligatoire."
+            ],
+            "The type and the number. When it is not required, a returning guest who leaves it empty is recognised by their phone or e-mail.": [
+                "Le type et le num\u00e9ro. S\u2019il n\u2019est pas obligatoire, un client connu qui le laisse vide est reconnu par son t\u00e9l\u00e9phone ou son e-mail."
+            ],
+            "Document type": [
+                "Type de document"
+            ],
+            "Label": [
+                "Libell\u00e9"
+            ],
+            "Placeholder": [
+                "Texte indicatif"
+            ],
+            "Document types": [
+                "Types de document"
+            ],
+            "The documents guests choose from. Guests already on file keep the one they gave.": [
+                "Les documents parmi lesquels les clients choisissent. Les clients d\u00e9j\u00e0 enregistr\u00e9s conservent celui qu\u2019ils ont donn\u00e9."
+            ],
+            "Document name": [
+                "Nom du document"
+            ],
+            "Document type %d": [
+                "Type de document %d"
+            ],
+            "this row": [
+                "cette ligne"
+            ],
+            "Add document type": [
+                "Ajouter un type de document"
+            ],
+            "Rules": [
+                "R\u00e8gles"
+            ],
+            "One rule per line, short and clear. Pick an icon to make each one easy to spot.": [
+                "Une r\u00e8gle par ligne, courte et claire. Choisissez une ic\u00f4ne pour que chacune se rep\u00e8re facilement."
+            ],
+            "House rule": [
+                "R\u00e8gle de l\u2019\u00e9tablissement"
+            ],
+            "e.g. No pets allowed": [
+                "ex. Animaux non admis"
+            ],
+            "Rule %d": [
+                "R\u00e8gle %d"
+            ],
+            "No rules yet.": [
+                "Aucune r\u00e8gle pour l\u2019instant."
+            ],
+            "Add rule": [
+                "Ajouter une r\u00e8gle"
+            ],
+            "Search and results": [
+                "Recherche et r\u00e9sultats"
+            ],
+            "The search bar sends guests to the booking page, which shows the rooms free for their dates.": [
+                "La barre de recherche envoie les clients vers la page de r\u00e9servation, qui affiche les chambres libres pour leurs dates."
+            ],
+            "Booking page": [
+                "Page de r\u00e9servation"
+            ],
+            "The page with the [rtbp_booking] shortcode or the Booking block.": [
+                "La page contenant le shortcode [rtbp_booking] ou le bloc R\u00e9servation."
+            ],
+            "Not chosen yet": [
+                "Pas encore choisie"
+            ],
+            "Create the booking page": [
+                "Cr\u00e9er la page de r\u00e9servation"
+            ],
+            "View page": [
+                "Voir la page"
+            ],
+            "Adults preselected": [
+                "Adultes pr\u00e9s\u00e9lectionn\u00e9s"
+            ],
+            "adults": [
+                "adultes"
+            ],
+            "Ask how many rooms": [
+                "Demander le nombre de chambres"
+            ],
+            "Adds a rooms field to the search bar, for guests booking for a group.": [
+                "Ajoute un champ de chambres \u00e0 la barre de recherche, pour les clients qui r\u00e9servent pour un groupe."
+            ],
+            "Ask for children": [
+                "Demander les enfants"
+            ],
+            "Adds a children field to the search bars. Turn it off when children are not accepted: guests then book for adults only.": [
+                "Ajoute un champ enfants aux barres de recherche. D\u00e9sactivez-le si les enfants ne sont pas accept\u00e9s : les clients r\u00e9servent alors pour des adultes uniquement."
+            ],
+            "Booking form": [
+                "Formulaire de r\u00e9servation"
+            ],
+            "What guests choose and agree to before they book.": [
+                "Ce que les clients choisissent et acceptent avant de r\u00e9server."
+            ],
+            "Guests choose their room": [
+                "Les clients choisissent leur chambre"
+            ],
+            "Guests pick the room number. When off, the first free room is given to them.": [
+                "Les clients choisissent le num\u00e9ro de chambre. D\u00e9sactiv\u00e9, la premi\u00e8re chambre libre leur est attribu\u00e9e."
+            ],
+            "Ask guests to accept the privacy policy": [
+                "Demander aux clients d\u2019accepter la politique de confidentialit\u00e9"
+            ],
+            "A checkbox linking to your privacy policy page.": [
+                "Une case \u00e0 cocher avec un lien vers votre page de politique de confidentialit\u00e9."
+            ],
+            "A checkbox before booking. Set your privacy policy page in Settings \u2192 Privacy (WordPress) so the box can link to it.": [
+                "Une case \u00e0 cocher avant la r\u00e9servation. D\u00e9finissez votre page de politique de confidentialit\u00e9 dans R\u00e9glages \u2192 Confidentialit\u00e9 (WordPress) pour que la case puisse y renvoyer."
+            ],
+            "Rules guests must know before they come (pets, outside food, age\u2026). Shown on the booking page before the guest confirms, and in the booking e-mail.": [
+                "Les r\u00e8gles que les clients doivent conna\u00eetre avant de venir (animaux, nourriture ext\u00e9rieure, \u00e2ge\u2026). Affich\u00e9es sur la page de r\u00e9servation avant que le client confirme, et dans l\u2019e-mail de r\u00e9servation."
+            ],
+            "Show house rules": [
+                "Afficher le r\u00e8glement int\u00e9rieur"
+            ],
+            "Heading": [
+                "Titre"
+            ],
+            "Guests must accept the house rules": [
+                "Les clients doivent accepter le r\u00e8glement int\u00e9rieur"
+            ],
+            "A checkbox \"I have read and accept the house rules\" that must be ticked to book.": [
+                "Une case \u00ab J\u2019ai lu et j\u2019accepte le r\u00e8glement int\u00e9rieur \u00bb \u00e0 cocher pour r\u00e9server."
+            ],
+            "Guest details": [
+                "Informations du client"
+            ],
+            "Which fields the booking form asks for, and which ones guests must fill in. The first name is always required.": [
+                "Les champs demand\u00e9s par le formulaire de r\u00e9servation, et ceux que les clients doivent remplir. Le pr\u00e9nom est toujours obligatoire."
+            ],
+            "Hidden": [
+                "Masqu\u00e9"
+            ]
+        }
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Payments\/index.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Guest": [
+                "Client"
+            ],
+            "Booking": [
+                "R\u00e9servation"
+            ],
+            "Arrival": [
+                "Arriv\u00e9e"
+            ],
+            "Remind": [
+                "Relancer"
+            ],
+            "Release": [
+                "Lib\u00e9rer"
+            ],
+            "Its rooms are free again at once, and the guest is told by e-mail that the booking was released for non-payment.": [
+                "Ses chambres sont imm\u00e9diatement remises en vente, et le client est inform\u00e9 par e-mail que sa r\u00e9servation est annul\u00e9e faute de paiement."
+            ],
+            "Release booking": [
+                "Lib\u00e9rer la r\u00e9servation"
+            ],
+            "Still due": [
+                "Reste d\u00fb"
+            ],
+            "Deadline": [
+                "\u00c9ch\u00e9ance"
+            ],
+            "Payments to follow up": [
+                "Paiements \u00e0 relancer"
+            ],
+            "Bookings past their payment deadline. Remind the guest, or release the booking to free its rooms.": [
+                "R\u00e9servations dont le d\u00e9lai de paiement est d\u00e9pass\u00e9. Relancez le client, ou lib\u00e9rez la r\u00e9servation pour remettre ses chambres en vente."
+            ],
+            "Nothing to follow up": [
+                "Rien \u00e0 relancer"
+            ],
+            "No unpaid booking is past its payment deadline.": [
+                "Aucune r\u00e9servation impay\u00e9e n'a d\u00e9pass\u00e9 son d\u00e9lai de paiement."
+            ],
+            "Release booking %s?": [
+                "Lib\u00e9rer la r\u00e9servation %s ?"
+            ]
+        }
+    }
+}

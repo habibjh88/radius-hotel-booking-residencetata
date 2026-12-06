@@ -1,0 +1,94 @@
+{
+    "translation-revision-date": "2026-11-22T10:38:58+00:00",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Reports\/tabs\/Availability.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Bookings": [
+                "R\u00e9servations"
+            ],
+            "Rooms": [
+                "Chambres"
+            ],
+            "Room %s": [
+                "Chambre %s"
+            ],
+            "Available": [
+                "Disponible"
+            ],
+            "Whole days": [
+                "Journ\u00e9es enti\u00e8res"
+            ],
+            "%d free": [
+                "%d libre(s)"
+            ],
+            "No rooms yet": [
+                "Aucune chambre pour le moment"
+            ],
+            "Name": [
+                "Nom"
+            ],
+            "Time of day": [
+                "Heure"
+            ],
+            "Optional. Leave empty to look at whole days, or use Right now for this minute.": [
+                "Facultatif. Laissez vide pour voir des journ\u00e9es enti\u00e8res, ou utilisez Maintenant pour cette minute."
+            ],
+            "From time": [
+                "Heure de d\u00e9but"
+            ],
+            "To time": [
+                "Heure de fin"
+            ],
+            "Right now": [
+                "Maintenant"
+            ],
+            "Every room of the hotel": [
+                "Toutes les chambres de l'h\u00f4tel"
+            ],
+            "Occupied": [
+                "Occup\u00e9e"
+            ],
+            "A stay at some moment of the window": [
+                "Un s\u00e9jour \u00e0 un moment de la p\u00e9riode"
+            ],
+            "Free for the whole window": [
+                "Libre pendant toute la p\u00e9riode"
+            ],
+            "Booked rooms taken in the window": [
+                "Chambres r\u00e9serv\u00e9es prises pendant la p\u00e9riode"
+            ],
+            "Booked rooms staying in the window": [
+                "Chambres r\u00e9serv\u00e9es en s\u00e9jour pendant la p\u00e9riode"
+            ],
+            "This room type has no rooms.": [
+                "Ce type de chambre n'a aucune chambre."
+            ],
+            "Add room types and rooms in Rooms & floors.": [
+                "Ajoutez des types de chambre et des chambres dans Chambres et \u00e9tages."
+            ],
+            "%d booked": [
+                "%d r\u00e9serv\u00e9es"
+            ],
+            "booked %d time": [
+                "r\u00e9serv\u00e9e %d fois",
+                "r\u00e9serv\u00e9e %d fois"
+            ],
+            "not booked": [
+                "non r\u00e9serv\u00e9e"
+            ],
+            "Room %1$s: %2$s, %3$s": [
+                "Chambre %1$s : %2$s, %3$s"
+            ],
+            "No booking for this room in the window.": [
+                "Aucune r\u00e9servation pour cette chambre sur la p\u00e9riode."
+            ]
+        }
+    }
+}

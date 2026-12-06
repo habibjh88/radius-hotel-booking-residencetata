@@ -1,0 +1,219 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Settings\/sections\/Booking.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "Guests": [
+                "Clients"
+            ],
+            "Booking reference": [
+                "R\u00e9f\u00e9rence de r\u00e9servation"
+            ],
+            "On the website": [
+                "Sur le site web"
+            ],
+            "Prefix": [
+                "Pr\u00e9fixe"
+            ],
+            "minutes": [
+                "minutes"
+            ],
+            "Online bookings": [
+                "R\u00e9servations en ligne"
+            ],
+            "What guests can book on your website. Staff at the front desk are not limited by these rules.": [
+                "Ce que les clients peuvent r\u00e9server sur votre site. Le personnel de la r\u00e9ception n\u2019est pas limit\u00e9 par ces r\u00e8gles."
+            ],
+            "Booking window": [
+                "D\u00e9lai de r\u00e9servation"
+            ],
+            "How many days ahead guests can book. 0 means no limit.": [
+                "Combien de jours \u00e0 l\u2019avance les clients peuvent r\u00e9server. 0 signifie aucune limite."
+            ],
+            "days": [
+                "jours"
+            ],
+            "Same-day bookings": [
+                "R\u00e9servations le jour m\u00eame"
+            ],
+            "Let guests book a stay that starts today.": [
+                "Permettre aux clients de r\u00e9server un s\u00e9jour qui commence aujourd\u2019hui."
+            ],
+            "Cut-off time": [
+                "Heure limite"
+            ],
+            "The last time of day guests can book a stay that starts today on the website. After it, only slots that have already started stay on sale, when Slots that have already started allows it (below), until their own stop time. Staff can always book today at the desk.": [
+                "L\u2019heure limite \u00e0 laquelle les clients peuvent r\u00e9server sur le site un s\u00e9jour commen\u00e7ant aujourd\u2019hui. Ensuite, seuls les cr\u00e9neaux d\u00e9j\u00e0 commenc\u00e9s restent en vente, si \u00ab Cr\u00e9neaux d\u00e9j\u00e0 commenc\u00e9s \u00bb (ci-dessous) l\u2019autorise, jusqu\u2019\u00e0 leur propre heure d\u2019arr\u00eat. Le personnel peut toujours r\u00e9server pour aujourd\u2019hui \u00e0 la r\u00e9ception."
+            ],
+            "Approve bookings manually": [
+                "Valider les r\u00e9servations manuellement"
+            ],
+            "New bookings stay pending until a staff member approves them. The room is held meanwhile.": [
+                "Les nouvelles r\u00e9servations restent en attente jusqu\u2019\u00e0 validation par un membre du personnel. La chambre est retenue entre-temps."
+            ],
+            "Unavailable rooms in search results": [
+                "Chambres indisponibles dans les r\u00e9sultats"
+            ],
+            "Hide them": [
+                "Les masquer"
+            ],
+            "Show as unavailable": [
+                "Afficher comme indisponibles"
+            ],
+            "How guests are counted when a room\u2019s capacity is checked.": [
+                "Comment les clients sont compt\u00e9s lors de la v\u00e9rification de la capacit\u00e9 d\u2019une chambre."
+            ],
+            "Maximum child age": [
+                "\u00c2ge maximum d\u2019un enfant"
+            ],
+            "Guests up to this age count as children; older guests count as adults.": [
+                "Les clients jusqu\u2019\u00e0 cet \u00e2ge sont compt\u00e9s comme enfants ; les plus \u00e2g\u00e9s comme adultes."
+            ],
+            "years": [
+                "ans"
+            ],
+            "Rooms between stays": [
+                "Chambres entre deux s\u00e9jours"
+            ],
+            "Holding a room while a booking is filled in, and cleaning time after a stay.": [
+                "Retenir une chambre pendant le remplissage d\u2019une r\u00e9servation, et temps de nettoyage apr\u00e8s un s\u00e9jour."
+            ],
+            "Hold a selected room for": [
+                "Retenir une chambre s\u00e9lectionn\u00e9e pendant"
+            ],
+            "While a booking is being filled in, nobody else can take the room. The hold ends after this time.": [
+                "Pendant qu\u2019une r\u00e9servation est remplie, personne d\u2019autre ne peut prendre la chambre. La retenue prend fin apr\u00e8s ce d\u00e9lai."
+            ],
+            "Cleaning time after a stay": [
+                "Temps de nettoyage apr\u00e8s un s\u00e9jour"
+            ],
+            "The room can be sold again only this long after the previous guest leaves. A room type can override it.": [
+                "La chambre ne peut \u00eatre revendue qu\u2019apr\u00e8s ce d\u00e9lai suivant le d\u00e9part du client pr\u00e9c\u00e9dent. Un type de chambre peut le remplacer."
+            ],
+            "Slots that have already started": [
+                "Cr\u00e9neaux d\u00e9j\u00e0 commenc\u00e9s"
+            ],
+            "A slot that has already started is sold at the full price while a room is free from now until the slot ends, up to the stop time below.": [
+                "Un cr\u00e9neau d\u00e9j\u00e0 commenc\u00e9 est vendu au prix plein tant qu\u2019une chambre est libre de maintenant jusqu\u2019\u00e0 la fin du cr\u00e9neau, jusqu\u2019\u00e0 l\u2019heure d\u2019arr\u00eat ci-dessous."
+            ],
+            "Sell them at the front desk": [
+                "Les vendre \u00e0 la r\u00e9ception"
+            ],
+            "Any slot, overnight too: a walk-in at 15:00 can take a Half Day 08:30\u201317:00, one at 22:00 an Overnight 20:00\u201308:00. Off: only within 30 minutes of the start.": [
+                "Tout cr\u00e9neau, nuit\u00e9e comprise : un client de passage \u00e0 15:00 peut prendre une Demi-journ\u00e9e 08:30\u201317:00, un autre \u00e0 22:00 une Nuit\u00e9e 20:00\u201308:00. D\u00e9sactiv\u00e9 : seulement dans les 30 minutes suivant le d\u00e9but."
+            ],
+            "Sell them on the website": [
+                "Les vendre sur le site web"
+            ],
+            "Same-day slots only, such as Half Day: overnight and multi-day stays are never sold online after they start. Same-day bookings (above) must be on; its cut-off time does not apply to started slots.": [
+                "Uniquement les cr\u00e9neaux du jour, comme la Demi-journ\u00e9e : les nuit\u00e9es et s\u00e9jours de plusieurs jours ne sont jamais vendus en ligne une fois commenc\u00e9s. \u00ab R\u00e9servations le jour m\u00eame \u00bb (ci-dessus) doit \u00eatre activ\u00e9 ; son heure limite ne s\u2019applique pas aux cr\u00e9neaux commenc\u00e9s."
+            ],
+            "Stop selling before the slot ends": [
+                "Arr\u00eater la vente avant la fin du cr\u00e9neau"
+            ],
+            "With 30 minutes, a Half Day ending at 17:00 can be booked until 16:30.": [
+                "Avec 30 minutes, une Demi-journ\u00e9e finissant \u00e0 17:00 peut \u00eatre r\u00e9serv\u00e9e jusqu\u2019\u00e0 16:30."
+            ],
+            "At the front desk": [
+                "\u00c0 la r\u00e9ception"
+            ],
+            "How the New booking screen works for staff.": [
+                "Le fonctionnement de l'\u00e9cran Nouvelle r\u00e9servation pour le personnel."
+            ],
+            "New booking layout (front desk)": [
+                "Disposition de Nouvelle r\u00e9servation (r\u00e9ception)"
+            ],
+            "How room types and their rates are laid out on the staff New booking screen. Reload the page after saving to see it.": [
+                "La disposition des types de chambre et de leurs tarifs sur l\u2019\u00e9cran Nouvelle r\u00e9servation du personnel. Rechargez la page apr\u00e8s l\u2019enregistrement pour la voir."
+            ],
+            "Room types side by side": [
+                "Types de chambre c\u00f4te \u00e0 c\u00f4te"
+            ],
+            "One room type per row": [
+                "Un type de chambre par ligne"
+            ],
+            "Rooms per booking": [
+                "Chambres par r\u00e9servation"
+            ],
+            "The most rooms one booking can take, for groups. Rooms can be ticked and held together.": [
+                "Le nombre maximum de chambres pour une r\u00e9servation, pour les groupes. Les chambres peuvent \u00eatre coch\u00e9es et retenues ensemble."
+            ],
+            "rooms": [
+                "chambres"
+            ],
+            "Also the most rooms one visitor can hold at once.": [
+                "C\u2019est aussi le nombre maximum de chambres qu\u2019un visiteur peut retenir en m\u00eame temps."
+            ],
+            "Nightly stays": [
+                "S\u00e9jours \u00e0 la nuit"
+            ],
+            "Default times for rate plans sold by the night. A rate plan with its own times uses those instead.": [
+                "Horaires par d\u00e9faut des formules tarifaires vendues \u00e0 la nuit. Une formule ayant ses propres horaires utilise ceux-ci \u00e0 la place."
+            ],
+            "Check-in from": [
+                "Arriv\u00e9e \u00e0 partir de"
+            ],
+            "Check-out by": [
+                "D\u00e9part avant"
+            ],
+            "Payment deadline": [
+                "\u00c9ch\u00e9ance de paiement"
+            ],
+            "When an unpaid booking must be paid: so many hours after it is made, but no later than so many hours before arrival. Guests see the deadline counted down.": [
+                "Quand une r\u00e9servation impay\u00e9e doit \u00eatre r\u00e9gl\u00e9e : un certain nombre d\u2019heures apr\u00e8s sa cr\u00e9ation, mais au plus tard un certain nombre d\u2019heures avant l\u2019arriv\u00e9e. Les clients voient le compte \u00e0 rebours de l\u2019\u00e9ch\u00e9ance."
+            ],
+            "Due after booking": [
+                "\u00c0 r\u00e9gler apr\u00e8s la r\u00e9servation"
+            ],
+            "0 means no deadline.": [
+                "0 signifie aucune \u00e9ch\u00e9ance."
+            ],
+            "hours": [
+                "heures"
+            ],
+            "At the latest, before arrival": [
+                "Au plus tard, avant l\u2019arriv\u00e9e"
+            ],
+            "How booking numbers look. Existing bookings keep theirs unless you renumber them below.": [
+                "Format des num\u00e9ros de r\u00e9servation. Les r\u00e9servations existantes gardent le leur, sauf si vous les renum\u00e9rotez ci-dessous."
+            ],
+            "Letters, digits and - \/ _ . only.": [
+                "Lettres, chiffres et - \/ _ . uniquement."
+            ],
+            "Minimum digits": [
+                "Nombre minimal de chiffres"
+            ],
+            "Shorter numbers are padded with zeros.": [
+                "Les num\u00e9ros plus courts sont compl\u00e9t\u00e9s par des z\u00e9ros."
+            ],
+            "Year": [
+                "Ann\u00e9e"
+            ],
+            "Full year": [
+                "Ann\u00e9e compl\u00e8te"
+            ],
+            "Two digits": [
+                "Deux chiffres"
+            ],
+            "No year": [
+                "Sans ann\u00e9e"
+            ],
+            "The number keeps counting up and never restarts.": [
+                "Le num\u00e9ro continue d'augmenter et ne repart jamais \u00e0 z\u00e9ro."
+            ],
+            "The number restarts at 1 each year.": [
+                "Le num\u00e9ro repart \u00e0 1 chaque ann\u00e9e."
+            ],
+            "Example: %s": [
+                "Exemple : %s"
+            ]
+        }
+    }
+}

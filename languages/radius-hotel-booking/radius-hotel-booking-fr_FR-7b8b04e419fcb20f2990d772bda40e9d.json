@@ -1,0 +1,87 @@
+{
+    "translation-revision-date": "2026-11-29 07:57+0000",
+    "generator": "WP-CLI\/2.12.0",
+    "source": "src\/modules\/Settings\/sections\/Notifications.jsx",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n > 1);"
+            },
+            "minutes": [
+                "minutes"
+            ],
+            "The browser blocked the sound. Click on the page and try again.": [
+                "Le navigateur a bloqu\u00e9 le son. Cliquez sur la page et r\u00e9essayez."
+            ],
+            "New bookings": [
+                "Nouvelles r\u00e9servations"
+            ],
+            "How staff are told about a new booking while a dashboard screen is open.": [
+                "Comment le personnel est inform\u00e9 d\u2019une nouvelle r\u00e9servation lorsqu\u2019un \u00e9cran du tableau de bord est ouvert."
+            ],
+            "Alert on new bookings": [
+                "Alerte de nouvelle r\u00e9servation"
+            ],
+            "Show an alert on every staff screen when a booking arrives.": [
+                "Afficher une alerte sur chaque \u00e9cran du personnel \u00e0 l\u2019arriv\u00e9e d\u2019une r\u00e9servation."
+            ],
+            "Play a sound": [
+                "Jouer un son"
+            ],
+            "Browsers play sound only after someone has clicked on the page.": [
+                "Les navigateurs ne jouent un son qu\u2019apr\u00e8s un clic sur la page."
+            ],
+            "Sound": [
+                "Son"
+            ],
+            "Built-in chime": [
+                "Sonnerie int\u00e9gr\u00e9e"
+            ],
+            "Your own sound": [
+                "Votre propre son"
+            ],
+            "Sound file": [
+                "Fichier son"
+            ],
+            "An MP3, WAV, OGG or M4A file from the media library. Keep it short.": [
+                "Un fichier MP3, WAV, OGG ou M4A de la m\u00e9diath\u00e8que. Gardez-le court."
+            ],
+            "Choose a notification sound": [
+                "Choisir un son de notification"
+            ],
+            "Play preview": [
+                "\u00c9couter l\u2019aper\u00e7u"
+            ],
+            "Check for new bookings every": [
+                "V\u00e9rifier les nouvelles r\u00e9servations toutes les"
+            ],
+            "Shorter is quicker to notice, longer puts less load on the server.": [
+                "Plus court, c\u2019est plus rapide \u00e0 remarquer ; plus long, cela charge moins le serveur."
+            ],
+            "seconds": [
+                "secondes"
+            ],
+            "Check-in and check-out reminders": [
+                "Rappels d'arriv\u00e9e et de d\u00e9part"
+            ],
+            "For rooms the desk forgot: a guest who should be checked in, or a guest still in house after the stay ended.": [
+                "Pour les chambres oubli\u00e9es par la r\u00e9ception : un client qui devrait \u00eatre arriv\u00e9, ou un client encore en s\u00e9jour apr\u00e8s la fin du s\u00e9jour."
+            ],
+            "Remind staff of late check-ins and check-outs": [
+                "Rappeler au personnel les arriv\u00e9es et d\u00e9parts en retard"
+            ],
+            "The bell lists them on every staff screen, and an alert shows when a room becomes late, again every 30 minutes until it is done.": [
+                "La cloche les liste sur chaque \u00e9cran du personnel, et une alerte s'affiche quand une chambre passe en retard, puis toutes les 30 minutes jusqu'\u00e0 traitement."
+            ],
+            "Remind after": [
+                "Rappeler apr\u00e8s"
+            ],
+            "How long after the stay starts (not checked in) or ends (not checked out).": [
+                "D\u00e9lai apr\u00e8s le d\u00e9but du s\u00e9jour (arriv\u00e9e non enregistr\u00e9e) ou sa fin (d\u00e9part non enregistr\u00e9)."
+            ]
+        }
+    }
+}

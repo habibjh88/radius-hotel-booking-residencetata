@@ -171,8 +171,11 @@ final class SeniorityBonus {
 		if ( ! is_string( $saved ) || ! preg_match( '/^(.+) \((\d{1,3}) %, (\d{1,3}) years?\)$/u', $saved, $m ) ) {
 			return (string) $shown;
 		}
-		// phpcs:ignore WordPress.WP.I18n -- re-translating the saved English rule name.
-		return self::label( translate( $m[1], 'radius-hotel-booking-residencetata' ), (int) $m[2], (int) $m[3] );
+		// The saved English rule name in the reader's language (Free's Support\StoredText); as saved without it.
+		$name = class_exists( '\RadiusTheme\RadiusHotelBooking\Support\StoredText' )
+			? \RadiusTheme\RadiusHotelBooking\Support\StoredText::translate( $m[1], 'radius-hotel-booking-residencetata' )
+			: $m[1];
+		return self::label( $name, (int) $m[2], (int) $m[3] );
 	}
 
 	/**
