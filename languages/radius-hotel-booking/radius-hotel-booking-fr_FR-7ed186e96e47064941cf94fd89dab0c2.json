@@ -112,8 +112,20 @@
             "Sell them on the website": [
                 "Les vendre sur le site web"
             ],
-            "Same-day slots only, such as Half Day: overnight and multi-day stays are never sold online after they start. Same-day bookings (above) must be on; its cut-off time does not apply to started slots.": [
-                "Uniquement les cr\u00e9neaux du jour, comme la Demi-journ\u00e9e : les nuit\u00e9es et s\u00e9jours de plusieurs jours ne sont jamais vendus en ligne une fois commenc\u00e9s. \u00ab R\u00e9servations le jour m\u00eame \u00bb (ci-dessus) doit \u00eatre activ\u00e9 ; son heure limite ne s\u2019applique pas aux cr\u00e9neaux commenc\u00e9s."
+            "Same-day slots such as Half Day. Same-day bookings (above) must be on; its cut-off time does not apply to started slots.": [
+                "Cr\u00e9neaux du jour comme la Demi-journ\u00e9e. Les r\u00e9servations le jour m\u00eame (ci-dessus) doivent \u00eatre activ\u00e9es ; leur heure limite ne s'applique pas aux cr\u00e9neaux commenc\u00e9s."
+            ],
+            "Overnight slots too, on the website": [
+                "Nuit\u00e9es aussi, sur le site"
+            ],
+            "As at the front desk: a guest at 22:00 can book an Overnight 20:00\u201308:00. Off: overnight and multi-day stays are not sold online once they start.": [
+                "Comme \u00e0 la r\u00e9ception : un client \u00e0 22h00 peut r\u00e9server une Nuit\u00e9e 20h00\u201308h00. D\u00e9sactiv\u00e9 : les nuit\u00e9es et s\u00e9jours de plusieurs jours ne sont plus vendus en ligne une fois commenc\u00e9s."
+            ],
+            "Offer tonight's midnight slots for today": [
+                "Proposer pour aujourd'hui les cr\u00e9neaux de minuit de ce soir"
+            ],
+            "At the front desk and on the website: once today's slot starting at midnight has passed, booking it for today gives tonight's (00:00\u201308:00 the next morning), shown as Tonight.": [
+                "\u00c0 la r\u00e9ception et sur le site : une fois pass\u00e9 le cr\u00e9neau de minuit d'aujourd'hui, le r\u00e9server pour aujourd'hui donne celui de ce soir (00h00\u201308h00 le lendemain matin), affich\u00e9 \u00ab Ce soir \u00bb."
             ],
             "Stop selling before the slot ends": [
                 "Arr\u00eater la vente avant la fin du cr\u00e9neau"

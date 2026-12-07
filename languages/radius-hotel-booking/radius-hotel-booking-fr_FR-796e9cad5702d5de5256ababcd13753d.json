@@ -142,6 +142,12 @@
             "adults": [
                 "adultes"
             ],
+            "Ask the arrival date only": [
+                "Demander uniquement la date d'arriv\u00e9e"
+            ],
+            "The search shows only the arrival date, with every stay for that day. A stay that can last more than one day (24 hours, several nights) asks its check-in and check-out when chosen.": [
+                "La recherche n'affiche que la date d'arriv\u00e9e, avec tous les s\u00e9jours de ce jour. Un s\u00e9jour pouvant durer plus d'un jour (24 heures, plusieurs nuits) demande son arriv\u00e9e et son d\u00e9part lorsqu'il est choisi."
+            ],
             "Ask how many rooms": [
                 "Demander le nombre de chambres"
             ],

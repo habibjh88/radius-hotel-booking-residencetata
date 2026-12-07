@@ -10,11 +10,60 @@
                 "lang": "fr_FR",
                 "plural-forms": "nplurals=2; plural=(n > 1);"
             },
+            "Guests": [
+                "Clients"
+            ],
             "Rooms": [
                 "Chambres"
             ],
+            "Adults": [
+                "Adultes"
+            ],
+            "Children": [
+                "Enfants"
+            ],
+            "Check-in": [
+                "Arriv\u00e9e"
+            ],
+            "Check-out": [
+                "D\u00e9part"
+            ],
+            "%d child": [
+                "%d enfant",
+                "%d enfants"
+            ],
+            "%d adult": [
+                "%d adulte",
+                "%d adultes"
+            ],
+            "%d room": [
+                "%d chambre",
+                "%d chambres"
+            ],
             "Find a room": [
                 "Trouver une chambre"
+            ],
+            "Fewer %s": [
+                "Diminuer (%s)"
+            ],
+            "More %s": [
+                "Augmenter (%s)"
+            ],
+            "Done": [
+                "Termin\u00e9"
+            ],
+            "%d night": [
+                "%d nuit",
+                "%d nuits"
+            ],
+            "Day stay": [
+                "S\u00e9jour \u00e0 la journ\u00e9e"
+            ],
+            "The check-out cannot be before the check-in.": [
+                "La date de d\u00e9part ne peut pas pr\u00e9c\u00e9der la date d'arriv\u00e9e."
+            ],
+            "Add date": [
+                "Ajouter une date"
             ]
         }
     }

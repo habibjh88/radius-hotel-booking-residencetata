@@ -37,6 +37,9 @@
             "Rooms & floors": [
                 "Chambres et \u00e9tages"
             ],
+            "Rate plans": [
+                "Formules tarifaires"
+            ],
             "Amenities": [
                 "\u00c9quipements"
             ],
@@ -117,9 +120,6 @@
             ],
             "Room type": [
                 "Type de chambre"
-            ],
-            "Rate plans": [
-                "Formules tarifaires"
             ],
             "Stay windows such as Half Day or Overnight, and their prices": [
                 "Cr\u00e9neaux de s\u00e9jour comme Demi-journ\u00e9e ou Nuit\u00e9e, et leurs prix"

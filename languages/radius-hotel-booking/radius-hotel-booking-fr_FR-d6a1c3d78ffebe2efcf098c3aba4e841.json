@@ -10,6 +10,9 @@
                 "lang": "fr_FR",
                 "plural-forms": "nplurals=2; plural=(n > 1);"
             },
+            "Express booking": [
+                "R\u00e9servation express"
+            ],
             "Sign in": [
                 "Se connecter"
             ],
@@ -36,9 +39,6 @@
             ],
             "Create an account to book faster next time.": [
                 "Cr\u00e9ez un compte pour r\u00e9server plus vite la prochaine fois."
-            ],
-            "Express booking": [
-                "R\u00e9servation express"
             ],
             "Create an account": [
                 "Cr\u00e9er un compte"

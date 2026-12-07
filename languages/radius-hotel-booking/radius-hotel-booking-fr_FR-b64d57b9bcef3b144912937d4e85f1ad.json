@@ -16,6 +16,13 @@
             "Enter the %s of this payment.": [
                 "Renseignez le champ \u00ab %s \u00bb de ce paiement."
             ],
+            "This stay is not available for these dates. Please choose other dates.": [
+                "Ce s\u00e9jour n'est pas disponible \u00e0 ces dates. Veuillez choisir d'autres dates."
+            ],
+            "Only %d room is free for these dates.": [
+                "Seulement %d chambre est libre \u00e0 ces dates.",
+                "Seulement %d chambres sont libres \u00e0 ces dates."
+            ],
             "Room %s is held for you while you book.": [
                 "La chambre %s est retenue pour vous pendant votre r\u00e9servation.",
                 "Les chambres %s sont retenues pour vous pendant votre r\u00e9servation."

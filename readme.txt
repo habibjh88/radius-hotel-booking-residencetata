@@ -133,3 +133,6 @@ Fixed: choosing a pay schedule or work shift in the staff Pay tab blanked the bo
 Late-evening bookings online: overnight and tonight's midnight slots stay bookable; same-day until 23:59.
 Seniority bonus names are translated through the free plugin's shared lookup for saved text.
 The French for Radius Hotel Booking now ships with this add-on.
+Booking search asks the arrival date only; 24-hour stays ask check-in and check-out.
+Like the old form: today's passed Midnight to 8 AM now shows Unavailable, not tonight's.
+French added for the new booking popup, stay options embed and booking settings texts.

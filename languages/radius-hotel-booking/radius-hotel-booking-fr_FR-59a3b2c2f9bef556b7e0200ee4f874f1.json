@@ -10,6 +10,12 @@
                 "lang": "fr_FR",
                 "plural-forms": "nplurals=2; plural=(n > 1);"
             },
+            "Rooms": [
+                "Chambres"
+            ],
+            "Time": [
+                "Heure"
+            ],
             "Number of rooms": [
                 "Nombre de chambres"
             ],
@@ -41,6 +47,9 @@
             ],
             "Close": [
                 "Fermer"
+            ],
+            "Continue": [
+                "Continuer"
             ],
             "Holding a room for you\u2026": [
                 "Retenue de votre chambre\u2026"
@@ -88,6 +97,9 @@
             "Book %d room": [
                 "R\u00e9server %d chambre",
                 "R\u00e9server %d chambres"
+            ],
+            "Check-out: %1$s at %2$s": [
+                "D\u00e9part : %1$s \u00e0 %2$s"
             ]
         }
     }

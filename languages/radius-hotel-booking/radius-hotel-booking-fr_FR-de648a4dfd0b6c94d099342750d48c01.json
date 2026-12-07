@@ -70,6 +70,9 @@
             "Floor names": [
                 "Noms des \u00e9tages"
             ],
+            "Copy the original text": [
+                "Copier le texte d'origine"
+            ],
             "The translations could not be saved.": [
                 "Les traductions n\u2019ont pas pu \u00eatre enregistr\u00e9es."
             ],
@@ -103,8 +106,8 @@
             "Everything is translated": [
                 "Tout est traduit"
             ],
-            "Typed in": [
-                "Saisi en"
+            "Typed in %s": [
+                "Saisi en %s"
             ],
             "Original text": [
                 "Texte d\u2019origine"

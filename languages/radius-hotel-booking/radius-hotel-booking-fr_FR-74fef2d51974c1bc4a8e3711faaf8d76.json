@@ -20,10 +20,16 @@
             "This rate is no longer available.": [
                 "Ce tarif n'est plus disponible."
             ],
+            "Step %d:": [
+                "\u00c9tape %d :"
+            ],
             "Your rooms are no longer held. Remove them and choose again.": [
                 "Vos chambres ne sont plus retenues. Retirez-les et choisissez \u00e0 nouveau."
             ],
-            "Please choose your arrival and departure dates first, then select your room.": [
+            "Please choose your check-in date first, then select your room.": [
+                "Veuillez d'abord choisir votre date d'arriv\u00e9e, puis s\u00e9lectionner votre chambre."
+            ],
+            "Please choose your check-in and check-out dates first, then select your room.": [
                 "Veuillez d'abord choisir vos dates d'arriv\u00e9e et de d\u00e9part, puis s\u00e9lectionner votre chambre."
             ],
             "Choose your room": [

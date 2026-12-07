@@ -10,11 +10,11 @@
                 "lang": "fr_FR",
                 "plural-forms": "nplurals=2; plural=(n > 1);"
             },
-            "Sign in": [
-                "Se connecter"
-            ],
             "Express booking": [
                 "R\u00e9servation express"
+            ],
+            "Sign in": [
+                "Se connecter"
             ],
             "Create an account": [
                 "Cr\u00e9er un compte"
@@ -58,26 +58,8 @@
             "Offer express booking on the booking form": [
                 "Proposer la r\u00e9servation express sur le formulaire de r\u00e9servation"
             ],
-            "The guest enters their phone number. If the hotel knows it, their details are used for the booking. A new number only fills in the phone.": [
-                "Le client saisit son num\u00e9ro de t\u00e9l\u00e9phone. Si l\u2019h\u00f4tel le conna\u00eet, ses informations sont utilis\u00e9es pour la r\u00e9servation. Un nouveau num\u00e9ro ne renseigne que le t\u00e9l\u00e9phone."
-            ],
-            "Verify the phone with a code": [
-                "V\u00e9rifier le t\u00e9l\u00e9phone avec un code"
-            ],
-            "A 6-digit code is sent to the guest's e-mail on file, and entering it fills in their details. Guests without an e-mail address need an SMS add-on to receive a code.": [
-                "Un code \u00e0 6 chiffres est envoy\u00e9 \u00e0 l\u2019adresse e-mail enregistr\u00e9e du client, et sa saisie remplit ses informations. Les clients sans adresse e-mail ont besoin d\u2019un module SMS pour recevoir un code."
-            ],
-            "No code: a known number shows only a masked name, e-mail and document, and the booking uses the details on file, identity document included. The booking is not linked to their account.": [
-                "Sans code : un num\u00e9ro connu n\u2019affiche qu\u2019un nom, une adresse e-mail et un document masqu\u00e9s, et la r\u00e9servation utilise les informations enregistr\u00e9es, pi\u00e8ce d\u2019identit\u00e9 comprise. La r\u00e9servation n\u2019est pas li\u00e9e \u00e0 leur compte."
-            ],
-            "Without a code, fill in the details on file": [
-                "Sans code, remplir les coordonn\u00e9es enregistr\u00e9es"
-            ],
-            "A known phone number is enough: the booking uses the details on file and is added to that guest. Anyone who knows the number can book in that guest\u2019s name, so keep \u201cMask guest details on public pages\u201d on.": [
-                "Un num\u00e9ro connu suffit : la r\u00e9servation reprend les coordonn\u00e9es enregistr\u00e9es et est ajout\u00e9e \u00e0 ce client. Toute personne connaissant le num\u00e9ro peut r\u00e9server au nom de ce client ; gardez donc \u00ab Masquer les coordonn\u00e9es des clients sur les pages publiques \u00bb activ\u00e9."
-            ],
-            "A known number is recognised, but the visitor types every detail and nothing is taken from the record. Safer; returning guests type a little more.": [
-                "Un num\u00e9ro connu est reconnu, mais le visiteur saisit toutes ses informations et rien n\u2019est repris de la fiche. Plus s\u00fbr ; les clients habituels saisissent un peu plus."
+            "The guest enters their phone number. If the hotel knows it, a 6-digit code is sent to the guest's e-mail on file, and entering the code fills in their details. A new number only fills in the phone. Guests without an e-mail address need an SMS add-on to receive a code.": [
+                "Le client saisit son num\u00e9ro de t\u00e9l\u00e9phone. Si l'h\u00f4tel le conna\u00eet, un code \u00e0 6 chiffres est envoy\u00e9 \u00e0 l'e-mail enregistr\u00e9 du client, et la saisie du code remplit ses coordonn\u00e9es. Un nouveau num\u00e9ro ne remplit que le t\u00e9l\u00e9phone. Les clients sans adresse e-mail ont besoin d'un module SMS pour recevoir un code."
             ],
             "Mask guest details on public pages": [
                 "Masquer les coordonn\u00e9es des clients sur les pages publiques"

@@ -247,6 +247,10 @@ final class LocalDefaults {
 				$sections['general'][ $key ]['default'] = $value;
 			}
 		}
+		// The old booking form: the arrival date only; a 24 h stay asks check-in and check-out when chosen.
+		if ( isset( $sections['website']['searchDates'] ) ) {
+			$sections['website']['searchDates']['default'] = 'arrival';
+		}
 		if ( isset( $sections['payments']['methods'] ) ) {
 			$sections['payments']['methods']['default'] = array( self::class, 'payment_methods' );
 		}
@@ -286,9 +290,9 @@ final class LocalDefaults {
 		if ( isset( $sections['booking']['startedSlotsWebsiteOvernight'] ) ) {
 			$sections['booking']['startedSlotsWebsiteOvernight']['default'] = true;
 		}
-		// Late in the evening, "Midnight to 8 AM" for today is tonight's (client review, Dec 2026).
+		// Off like the old booking form: today's passed "Midnight to 8 AM" shows Unavailable (client video, 7 Dec 2026).
 		if ( isset( $sections['booking']['tonightSlots'] ) ) {
-			$sections['booking']['tonightSlots']['default'] = true;
+			$sections['booking']['tonightSlots']['default'] = false;
 		}
 		// The old system took same-day bookings until 23:59 (woocommerce_hbfwc_settings).
 		if ( isset( $sections['booking']['sameDayEnabled'] ) ) {

@@ -58,6 +58,21 @@
             "How many rooms are available on each room type's photo and free under each price.": [
                 "Le nombre de chambres disponibles sur la photo de chaque type de chambre, et libres sous chaque prix."
             ],
+            "Express booking": [
+                "R\u00e9servation express"
+            ],
+            "Returning guests type their phone and their details fill in. Show or hide it on this form, whatever Settings \u2192 Guest accounts says.": [
+                "Les clients habitu\u00e9s saisissent leur t\u00e9l\u00e9phone et leurs coordonn\u00e9es se remplissent. L'afficher ou le masquer sur ce formulaire, quel que soit le r\u00e9glage de R\u00e9glages \u2192 Comptes clients."
+            ],
+            "As in Settings": [
+                "Comme dans les R\u00e9glages"
+            ],
+            "Show on this form": [
+                "Afficher sur ce formulaire"
+            ],
+            "Hide on this form": [
+                "Masquer sur ce formulaire"
+            ],
             "Steps (one step at a time)": [
                 "\u00c9tapes (une \u00e9tape \u00e0 la fois)"
             ],

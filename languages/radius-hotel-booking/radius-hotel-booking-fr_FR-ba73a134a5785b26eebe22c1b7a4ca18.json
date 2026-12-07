@@ -19,8 +19,11 @@
             "Children": [
                 "Enfants"
             ],
-            "The departure cannot be before the arrival.": [
-                "Le d\u00e9part ne peut pas \u00eatre avant l'arriv\u00e9e."
+            "Check-in": [
+                "Arriv\u00e9e"
+            ],
+            "Check-out": [
+                "D\u00e9part"
             ],
             "%d child": [
                 "%d enfant",
@@ -29,12 +32,6 @@
             "%d adult": [
                 "%d adulte",
                 "%d adultes"
-            ],
-            "Arrival": [
-                "Arriv\u00e9e"
-            ],
-            "Departure": [
-                "D\u00e9part"
             ],
             "Fewer %s": [
                 "Diminuer (%s)"
@@ -55,8 +52,11 @@
             "Day stay": [
                 "S\u00e9jour \u00e0 la journ\u00e9e"
             ],
-            "Choose your arrival date.": [
+            "Choose your check-in date.": [
                 "Choisissez votre date d'arriv\u00e9e."
+            ],
+            "The check-out cannot be before the check-in.": [
+                "La date de d\u00e9part ne peut pas pr\u00e9c\u00e9der la date d'arriv\u00e9e."
             ],
             "Check-in time": [
                 "Heure d'arriv\u00e9e"
