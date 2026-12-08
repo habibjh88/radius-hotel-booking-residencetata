@@ -135,4 +135,5 @@ Seniority bonus names are translated through the free plugin's shared lookup for
 The French for Radius Hotel Booking now ships with this add-on.
 Booking search asks the arrival date only; 24-hour stays ask check-in and check-out.
 Like the old form: today's passed Midnight to 8 AM now shows Unavailable, not tonight's.
+A same-day cut-off saved at 14:00 becomes 23:59 once, so evening stays stay bookable.
 French added for the new booking popup, stay options embed and booking settings texts.

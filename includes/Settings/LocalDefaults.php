@@ -58,6 +58,11 @@ final class LocalDefaults {
 	private const ACCOUNTS_DONE = 'rtbp_tata_payment_accounts';
 
 	/**
+	 * Option set once the saved same-day cut-off was moved off the old 14:00.
+	 */
+	private const CUTOFF_DONE = 'rtbp_tata_same_day_cutoff';
+
+	/**
 	 * Where guests pay, by method key (client, 2026-12-02).
 	 */
 	private const ACCOUNTS = array(
@@ -89,6 +94,35 @@ final class LocalDefaults {
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
 		add_action( 'init', array( self::class, 'fill_accounts' ), 21 );
+		add_action( 'init', array( self::class, 'fix_cutoff' ), 22 );
+	}
+
+	/**
+	 * Once: a same-day cut-off saved at the free plugin's old 14:00 becomes
+	 * 23:59, like the old system (after 14:00 it hid every stay starting later
+	 * today). Any other time the hotel chose is kept.
+	 *
+	 * @return void
+	 */
+	public static function fix_cutoff(): void {
+		if ( ! is_user_logged_in() || ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		$free = '\\RadiusTheme\\RadiusHotelBooking\\';
+		if ( get_option( self::CUTOFF_DONE ) || ! function_exists( 'rtbp_setting' )
+			|| ! class_exists( $free . 'Core\\Container\\Container' ) || ! class_exists( $free . 'Services\\SettingsService' ) ) {
+			return;
+		}
+		try {
+			if ( '14:00' === (string) rtbp_setting( 'booking', 'sameDayCutoff', '' ) ) {
+				\RadiusTheme\RadiusHotelBooking\Core\Container\Container::resolve( \RadiusTheme\RadiusHotelBooking\Services\SettingsService::class )
+					->updateSection( 'booking', array( 'sameDayCutoff' => '23:59' ) );
+			}
+			update_option( self::CUTOFF_DONE, 1 );
+		} catch ( \Throwable $e ) {
+			// Tried again on the next admin page; the time can also be set in Settings → Booking rules.
+			unset( $e );
+		}
 	}
 
 	/**
