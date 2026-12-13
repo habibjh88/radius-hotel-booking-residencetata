@@ -90,6 +90,8 @@ final class LocalDefaults {
 		add_filter( 'rtbp_payment_default_texts', array( self::class, 'payment_texts' ) );
 		// Free 1.0.0.1 UNRELEASE: our activity sentences show in the reader's language too.
 		add_filter( 'rtbp_activity_text_domains', array( self::class, 'activity_domains' ) );
+		// Free 1.0.0.1 UNRELEASE: our Wave / Orange Money instructions show in the guest's language.
+		add_filter( 'rtbp_payment_text_domains', array( self::class, 'activity_domains' ) );
 		// `rtbp_pro_features` is hooked in Plugin's constructor: Pro reads it before this runs.
 		// On any page an administrator opens (the hotel works in the front-end dashboard).
 		add_action( 'init', array( self::class, 'fill_short_names' ), 20 );
@@ -343,7 +345,8 @@ final class LocalDefaults {
 	}
 
 	/**
-	 * `rtbp_activity_text_domains`: this add-on's text domain.
+	 * `rtbp_activity_text_domains` and `rtbp_payment_text_domains`: this
+	 * add-on's text domain, where its saved English defaults are looked up.
 	 *
 	 * @param mixed $domains Text domains.
 	 * @return array
