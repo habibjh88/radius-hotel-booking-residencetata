@@ -94,6 +94,8 @@ Activity log: payroll and import entries show in the reader's language too.
 Seniority bonus line says "1 year" for one year, and is translated into French.
 Tax info: contribution names and rates show in the reader's language and number format.
 Express booking keeps working without a code: known phones fill the guest's details.
+French translations for the new booking connection and server error messages.
+The Pro Expenses feature is switched on by default for the hotel.
 
 The hotel's existing customers sign in and book with their saved ID and phone.
 Old customers are found by phone in every form, including old 8-digit numbers.

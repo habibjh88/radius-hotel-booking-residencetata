@@ -144,6 +144,10 @@ final class LocalDefaults {
 		if ( isset( $features['final_settlement'] ) && is_array( $features['final_settlement'] ) ) {
 			$features['final_settlement']['default'] = true;
 		}
+		// M20: hotel expenses with receipt photos.
+		if ( isset( $features['expenses'] ) && is_array( $features['expenses'] ) ) {
+			$features['expenses']['default'] = true;
+		}
 		return $features;
 	}
 

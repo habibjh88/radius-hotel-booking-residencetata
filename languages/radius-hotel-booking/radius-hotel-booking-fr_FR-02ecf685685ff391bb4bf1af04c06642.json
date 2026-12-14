@@ -10,11 +10,11 @@
                 "lang": "fr_FR",
                 "plural-forms": "nplurals=2; plural=(n > 1);"
             },
-            "Sign out": [
-                "Se d\u00e9connecter"
-            ],
             "Language": [
                 "Langue"
+            ],
+            "Sign out": [
+                "Se d\u00e9connecter"
             ],
             "Account menu": [
                 "Menu du compte"

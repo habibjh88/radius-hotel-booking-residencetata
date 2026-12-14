@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: radius-hotel-booking\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/radius-hotel-"
 "booking\n"
-"POT-Creation-Date: 2026-12-07T09:12:52+00:00\n"
+"POT-Creation-Date: 2026-12-13T11:15:32+00:00\n"
 "PO-Revision-Date: 2026-11-29 07:57+0000\n"
 "Last-Translator: Habib Jewel\n"
 "Language-Team: French (France)\n"
@@ -138,7 +138,7 @@ msgid "Exports"
 msgstr "Exports"
 
 #: includes/Access/AccessRegistry.php:219 includes/Admin/Menu.php:68
-#: radius-hotel-booking.php:457 src/admin/routes.js:336
+#: radius-hotel-booking.php:459 src/admin/routes.js:336
 msgid "Settings"
 msgstr "Réglages"
 
@@ -852,7 +852,7 @@ msgid "Sign-in"
 msgstr "Connexion"
 
 #: includes/ActivityLog/ActionCatalog.php:239
-#: templates/booking/confirmation.php:112 src/admin/routes.js:183
+#: templates/booking/confirmation.php:127 src/admin/routes.js:183
 #: src/modules/Bookings/components/PaymentsPanel.jsx:375
 #: src/modules/Settings/sections/index.js:114
 msgid "Payments"
@@ -1203,7 +1203,7 @@ msgid "Payment taken off hold."
 msgstr "Paiement remis en cours."
 
 #: includes/Controllers/PricingController.php:57
-#: includes/Services/Booking/BookingService.php:501
+#: includes/Services/Booking/BookingService.php:504
 msgid "Choose the arrival date."
 msgstr "Choisissez la date d'arrivée."
 
@@ -1420,7 +1420,7 @@ msgid "Manage Settings"
 msgstr "Gérer les réglages"
 
 #: includes/Core/Permissions/Capabilities.php:147
-#: includes/Frontend/RoomTypePage.php:358
+#: includes/Frontend/RoomTypePage.php:363
 #: includes/Services/Inventory/AmenityService.php:936
 #: includes/Services/Inventory/AmenityService.php:944
 #: src/modules/Rooms/components/AmenityPicker.jsx:134
@@ -1476,21 +1476,21 @@ msgstr "24 heures flexibles"
 msgid "Flexible check-in"
 msgstr "Arrivée flexible"
 
-#: includes/Documents/DocumentEndpoint.php:65
-#: includes/Documents/DocumentEndpoint.php:74
-#: includes/Documents/DocumentEndpoint.php:111
+#: includes/Documents/DocumentEndpoint.php:68
+#: includes/Documents/DocumentEndpoint.php:77
+#: includes/Documents/DocumentEndpoint.php:114
 msgid "This document does not exist."
 msgstr "Ce document n'existe pas."
 
-#: includes/Documents/DocumentEndpoint.php:105
+#: includes/Documents/DocumentEndpoint.php:108
 msgid "This link has expired. Open the document again from the booking."
 msgstr "Ce lien a expiré. Rouvrez le document depuis la réservation."
 
-#: includes/Documents/DocumentEndpoint.php:108
+#: includes/Documents/DocumentEndpoint.php:111
 msgid "You do not have permission to see this document."
 msgstr "Vous n'avez pas l'autorisation de voir ce document."
 
-#: includes/Documents/DocumentEndpoint.php:157
+#: includes/Documents/DocumentEndpoint.php:160
 msgid "Document"
 msgstr "Document"
 
@@ -1501,7 +1501,7 @@ msgstr "Ce format de document n'est pas disponible."
 #: includes/Documents/DocumentService.php:106
 #: includes/Services/Booking/BookingLineService.php:499
 #: includes/Services/Booking/BookingQuery.php:38
-#: includes/Services/Booking/BookingService.php:349
+#: includes/Services/Booking/BookingService.php:352
 #: includes/Services/Booking/BookingStatusService.php:581
 #: includes/Services/Booking/BookingStatusService.php:778
 #: includes/Services/Payments/PaymentService.php:762
@@ -1522,32 +1522,32 @@ msgstr "Ce paiement n'existe pas."
 msgid "Only payments have a receipt."
 msgstr "Seuls les paiements ont un reçu."
 
-#: includes/Elementor/Widgets/BookingWidget.php:35
-#: includes/Frontend/Embeds.php:132 includes/Frontend/Embeds.php:392
+#: includes/Elementor/Widgets/BookingWidget.php:36
+#: includes/Frontend/Embeds.php:133 includes/Frontend/Embeds.php:393
 #: src/blocks/booking/index.js:20 src/blocks/booking/index.js:266
 msgid "Hotel booking"
 msgstr "Réservation d'hôtel"
 
-#: includes/Elementor/Widgets/BookingWidget.php:75
-#: includes/Elementor/Widgets/BookingWidget.php:81
-#: includes/Elementor/Widgets/RoomsWidget.php:74
-#: includes/Elementor/Widgets/RoomsWidget.php:80
-#: includes/Elementor/Widgets/StaysWidget.php:74
-#: includes/Frontend/Embeds.php:142 includes/Frontend/Embeds.php:243
+#: includes/Elementor/Widgets/BookingWidget.php:96
+#: includes/Elementor/Widgets/BookingWidget.php:102
+#: includes/Elementor/Widgets/RoomsWidget.php:85
+#: includes/Elementor/Widgets/RoomsWidget.php:91
+#: includes/Elementor/Widgets/StaysWidget.php:85
+#: includes/Frontend/Embeds.php:143 includes/Frontend/Embeds.php:244
 #: src/blocks/booking/index.js:57 src/blocks/booking/index.js:59
 #: src/blocks/rooms/index.js:39 src/blocks/rooms/index.js:41
 #: src/blocks/stays/index.js:36
 msgid "Layout"
 msgstr "Disposition"
 
-#: includes/Elementor/Widgets/BookingWidget.php:90
-#: includes/Frontend/Embeds.php:149 src/blocks/booking/index.js:82
+#: includes/Elementor/Widgets/BookingWidget.php:111
+#: includes/Frontend/Embeds.php:150 src/blocks/booking/index.js:82
 #: src/modules/Settings/sections/index.js:202
 msgid "Display"
 msgstr "Affichage"
 
-#: includes/Elementor/Widgets/BookingWidget.php:91
-#: includes/Frontend/Embeds.php:153 src/blocks/booking/index.js:83
+#: includes/Elementor/Widgets/BookingWidget.php:112
+#: includes/Frontend/Embeds.php:154 src/blocks/booking/index.js:83
 msgid ""
 "In a popup, a button opens the form. Any link to #rtbp-booking on the page "
 "opens it too."
@@ -1555,49 +1555,49 @@ msgstr ""
 "Dans une fenêtre contextuelle, un bouton ouvre le formulaire. Tout lien vers "
 "#rtbp-booking sur la page l'ouvre aussi."
 
-#: includes/Elementor/Widgets/BookingWidget.php:100
-#: includes/Frontend/Embeds.php:157 src/blocks/booking/index.js:110
+#: includes/Elementor/Widgets/BookingWidget.php:121
+#: includes/Frontend/Embeds.php:158 src/blocks/booking/index.js:110
 msgid "Button text"
 msgstr "Texte du bouton"
 
-#: includes/Elementor/Widgets/BookingWidget.php:103
-#: includes/Frontend/Embeds.php:572 templates/embeds/booking.php:38
+#: includes/Elementor/Widgets/BookingWidget.php:124
+#: includes/Frontend/Embeds.php:595 templates/embeds/booking.php:38
 #: templates/embeds/rooms.php:150 templates/embeds/stays.php:73
 #: src/blocks/booking/index.js:114 src/site/App.jsx:101
 msgid "Book now"
 msgstr "Réserver"
 
-#: includes/Elementor/Widgets/BookingWidget.php:110
-#: includes/Frontend/Embeds.php:165 src/blocks/booking/index.js:125
+#: includes/Elementor/Widgets/BookingWidget.php:131
+#: includes/Frontend/Embeds.php:166 src/blocks/booking/index.js:125
 #: src/components/booking/RoomCardParts.jsx:478
 #: src/components/booking/RoomCardParts.jsx:492
 msgid "Room details"
 msgstr "Détails de la chambre"
 
-#: includes/Elementor/Widgets/BookingWidget.php:111
-#: includes/Frontend/Embeds.php:169 src/blocks/booking/index.js:129
+#: includes/Elementor/Widgets/BookingWidget.php:132
+#: includes/Frontend/Embeds.php:170 src/blocks/booking/index.js:129
 msgid "What \"Room details\" on each room type opens."
 msgstr "Ce qu'ouvre « Détails de la chambre » sur chaque type de chambre."
 
-#: includes/Elementor/Widgets/BookingWidget.php:120
-#: includes/Frontend/Embeds.php:173 src/blocks/booking/index.js:155
+#: includes/Elementor/Widgets/BookingWidget.php:141
+#: includes/Frontend/Embeds.php:174 src/blocks/booking/index.js:155
 msgid "Room type design"
 msgstr "Présentation des types de chambre"
 
-#: includes/Elementor/Widgets/BookingWidget.php:121
-#: includes/Frontend/Embeds.php:177 src/blocks/booking/index.js:159
+#: includes/Elementor/Widgets/BookingWidget.php:142
+#: includes/Frontend/Embeds.php:178 src/blocks/booking/index.js:159
 msgid "How each room type and its rates are laid out in the results."
 msgstr ""
 "Comment chaque type de chambre et ses tarifs sont présentés dans les "
 "résultats."
 
-#: includes/Elementor/Widgets/BookingWidget.php:130
-#: includes/Frontend/Embeds.php:181 src/blocks/booking/index.js:185
+#: includes/Elementor/Widgets/BookingWidget.php:151
+#: includes/Frontend/Embeds.php:182 src/blocks/booking/index.js:185
 msgid "Rates shown first"
 msgstr "Tarifs affichés d'abord"
 
-#: includes/Elementor/Widgets/BookingWidget.php:131
-#: includes/Frontend/Embeds.php:186 src/blocks/booking/index.js:189
+#: includes/Elementor/Widgets/BookingWidget.php:152
+#: includes/Frontend/Embeds.php:187 src/blocks/booking/index.js:189
 msgid ""
 "Rates per room type before \"Show more rates\". 0 shows them all, without "
 "the button."
@@ -1605,14 +1605,14 @@ msgstr ""
 "Tarifs par type de chambre avant « Afficher plus de tarifs ». 0 les affiche "
 "tous, sans le bouton."
 
-#: includes/Elementor/Widgets/BookingWidget.php:141
-#: includes/Frontend/Embeds.php:190 src/blocks/booking/index.js:201
+#: includes/Elementor/Widgets/BookingWidget.php:162
+#: includes/Frontend/Embeds.php:191 src/blocks/booking/index.js:201
 #: src/components/booking/RoomCardParts.jsx:204
 #: src/components/booking/RoomCardParts.jsx:218
 msgid "Price breakdown"
 msgstr "Détail du prix"
 
-#: includes/Elementor/Widgets/BookingWidget.php:142
+#: includes/Elementor/Widgets/BookingWidget.php:163
 #: src/blocks/booking/index.js:205
 msgid ""
 "An info icon next to each price opens how it is made: the stay, any discount "
@@ -1621,13 +1621,13 @@ msgstr ""
 "Une icône d'information à côté de chaque prix en détaille le calcul : le "
 "séjour, la remise éventuelle et le total."
 
-#: includes/Elementor/Widgets/BookingWidget.php:151
-#: includes/Frontend/Embeds.php:207 src/blocks/booking/index.js:215
+#: includes/Elementor/Widgets/BookingWidget.php:172
+#: includes/Frontend/Embeds.php:208 src/blocks/booking/index.js:215
 msgid "Rooms left"
 msgstr "Chambres restantes"
 
-#: includes/Elementor/Widgets/BookingWidget.php:152
-#: includes/Frontend/Embeds.php:220 src/blocks/booking/index.js:216
+#: includes/Elementor/Widgets/BookingWidget.php:173
+#: includes/Frontend/Embeds.php:221 src/blocks/booking/index.js:216
 msgid ""
 "How many rooms are available on each room type's photo and free under each "
 "price."
@@ -1635,8 +1635,8 @@ msgstr ""
 "Le nombre de chambres disponibles sur la photo de chaque type de chambre, et "
 "libres sous chaque prix."
 
-#: includes/Elementor/Widgets/BookingWidget.php:161
-#: includes/Frontend/Embeds.php:224 src/blocks/booking/index.js:226
+#: includes/Elementor/Widgets/BookingWidget.php:182
+#: includes/Frontend/Embeds.php:225 src/blocks/booking/index.js:226
 #: src/components/booking/AccountBar.jsx:273
 #: src/components/booking/AccountBar.jsx:374
 #: src/components/booking/ExpressCheckout.jsx:175
@@ -1645,8 +1645,8 @@ msgstr ""
 msgid "Express booking"
 msgstr "Réservation express"
 
-#: includes/Elementor/Widgets/BookingWidget.php:162
-#: includes/Frontend/Embeds.php:228 src/blocks/booking/index.js:230
+#: includes/Elementor/Widgets/BookingWidget.php:183
+#: includes/Frontend/Embeds.php:229 src/blocks/booking/index.js:230
 msgid ""
 "Returning guests type their phone and their details fill in. Show or hide it "
 "on this form, whatever Settings → Guest accounts says."
@@ -1655,66 +1655,66 @@ msgstr ""
 "remplissent. L'afficher ou le masquer sur ce formulaire, quel que soit le "
 "réglage de Réglages → Comptes clients."
 
-#: includes/Elementor/Widgets/RoomsWidget.php:35
-#: includes/Frontend/Embeds.php:451 src/blocks/rooms/index.js:19
+#: includes/Elementor/Widgets/RoomsWidget.php:36
+#: includes/Frontend/Embeds.php:452 src/blocks/rooms/index.js:19
 #: src/blocks/rooms/index.js:98
 msgid "Hotel room types"
 msgstr "Types de chambre de l'hôtel"
 
-#: includes/Elementor/Widgets/RoomsWidget.php:84
-#: includes/Frontend/Embeds.php:249 src/blocks/rooms/index.js:45
+#: includes/Elementor/Widgets/RoomsWidget.php:95
+#: includes/Frontend/Embeds.php:250 src/blocks/rooms/index.js:45
 msgid "Grid"
 msgstr "Grille"
 
-#: includes/Elementor/Widgets/RoomsWidget.php:85
-#: includes/Frontend/Embeds.php:253 src/blocks/rooms/index.js:49
+#: includes/Elementor/Widgets/RoomsWidget.php:96
+#: includes/Frontend/Embeds.php:254 src/blocks/rooms/index.js:49
 msgid "List"
 msgstr "Liste"
 
-#: includes/Elementor/Widgets/RoomsWidget.php:92
-#: includes/Elementor/Widgets/StaysWidget.php:80
-#: includes/Frontend/Embeds.php:259 includes/Frontend/Embeds.php:324
+#: includes/Elementor/Widgets/RoomsWidget.php:103
+#: includes/Elementor/Widgets/StaysWidget.php:91
+#: includes/Frontend/Embeds.php:260 includes/Frontend/Embeds.php:325
 #: src/blocks/rooms/index.js:59 src/blocks/stays/index.js:38
 msgid "Columns"
 msgstr "Colonnes"
 
-#: includes/Elementor/Widgets/RoomsWidget.php:106
-#: includes/Frontend/Embeds.php:274 src/blocks/rooms/index.js:72
+#: includes/Elementor/Widgets/RoomsWidget.php:117
+#: includes/Frontend/Embeds.php:275 src/blocks/rooms/index.js:72
 msgid "Limit"
 msgstr "Limite"
 
-#: includes/Elementor/Widgets/RoomsWidget.php:107
-#: includes/Frontend/Embeds.php:279 src/blocks/rooms/index.js:73
+#: includes/Elementor/Widgets/RoomsWidget.php:118
+#: includes/Frontend/Embeds.php:280 src/blocks/rooms/index.js:73
 msgid "How many room types to show. 0 shows them all."
 msgstr "Nombre de types de chambre à afficher. 0 les affiche tous."
 
-#: includes/Elementor/Widgets/RoomsWidget.php:116 src/blocks/rooms/index.js:85
+#: includes/Elementor/Widgets/RoomsWidget.php:127 src/blocks/rooms/index.js:85
 msgid "Show the number of rooms"
 msgstr "Afficher le nombre de chambres"
 
-#: includes/Elementor/Widgets/SearchWidget.php:35
-#: includes/Frontend/Embeds.php:123 includes/Frontend/Embeds.php:383
+#: includes/Elementor/Widgets/SearchWidget.php:36
+#: includes/Frontend/Embeds.php:124 includes/Frontend/Embeds.php:384
 #: src/blocks/search/index.js:13 src/blocks/search/index.js:27
 msgid "Hotel search bar"
 msgstr "Barre de recherche de l'hôtel"
 
-#: includes/Elementor/Widgets/StaysWidget.php:35
-#: includes/Frontend/Embeds.php:485 src/blocks/stays/index.js:18
+#: includes/Elementor/Widgets/StaysWidget.php:36
+#: includes/Frontend/Embeds.php:486 src/blocks/stays/index.js:18
 #: src/blocks/stays/index.js:60
 msgid "Hotel stay options"
 msgstr "Formules de séjour de l'hôtel"
 
-#: includes/Elementor/Widgets/StaysWidget.php:93
+#: includes/Elementor/Widgets/StaysWidget.php:104
 msgid "Stay types"
 msgstr "Types de séjour"
 
-#: includes/Elementor/Widgets/StaysWidget.php:98
+#: includes/Elementor/Widgets/StaysWidget.php:109
 msgid "None chosen shows every rate plan that a room type sells."
 msgstr ""
 "Si aucune n'est choisie, toutes les formules vendues par un type de chambre "
 "s'affichent."
 
-#: includes/Elementor/Widgets/StaysWidget.php:104 src/blocks/stays/index.js:47
+#: includes/Elementor/Widgets/StaysWidget.php:115 src/blocks/stays/index.js:47
 msgid "Show the \"from\" price"
 msgstr "Afficher le prix « à partir de »"
 
@@ -1974,7 +1974,7 @@ msgstr "Année en cours"
 msgid "&copy; %1$s %2$s. All rights reserved."
 msgstr "&copy; %1$s %2$s. Tous droits réservés."
 
-#: includes/Frontend/BookingConfirmationPage.php:56
+#: includes/Frontend/BookingConfirmationPage.php:59
 msgid ""
 "We could not find this booking. Check the link in your e-mail, or contact "
 "the hotel."
@@ -1982,24 +1982,24 @@ msgstr ""
 "Nous n'avons pas trouvé cette réservation. Vérifiez le lien dans votre e-"
 "mail ou contactez l'hôtel."
 
-#: includes/Frontend/BookingConfirmationPage.php:57
+#: includes/Frontend/BookingConfirmationPage.php:60
 msgid "Booking not found"
 msgstr "Réservation introuvable"
 
 #. translators: 1: days, 2: hours.
-#: includes/Frontend/BookingConfirmationPage.php:85
+#: includes/Frontend/BookingConfirmationPage.php:96
 #, php-format
 msgid "(%1$d d %2$d h left)"
 msgstr "(%1$d j %2$d h restantes)"
 
 #. translators: 1: hours, 2: minutes.
-#: includes/Frontend/BookingConfirmationPage.php:87
+#: includes/Frontend/BookingConfirmationPage.php:98
 #, php-format
 msgid "(%1$d h %2$d min left)"
 msgstr "(%1$d h %2$d min restantes)"
 
 #. translators: %d: minutes.
-#: includes/Frontend/BookingConfirmationPage.php:89
+#: includes/Frontend/BookingConfirmationPage.php:100
 #, php-format
 msgid "(%d min left)"
 msgstr "(%d min restantes)"
@@ -2017,7 +2017,7 @@ msgstr ""
 "personnel travaille sans wp-admin. Les visiteurs non connectés voient un "
 "formulaire de connexion ; seul le personnel peut entrer."
 
-#: includes/Frontend/Embeds.php:124
+#: includes/Frontend/Embeds.php:125
 msgid ""
 "Arrival, departure and guests in one bar. Guests search here and land on the "
 "booking page with their dates. Place it on the home page or any page."
@@ -2026,15 +2026,15 @@ msgstr ""
 "et arrivent sur la page de réservation avec leurs dates. Placez-la sur la "
 "page d'accueil ou sur n'importe quelle page."
 
-#: includes/Frontend/Embeds.php:126
+#: includes/Frontend/Embeds.php:127
 msgid "Block: Hotel search bar"
 msgstr "Bloc : Barre de recherche de l'hôtel"
 
-#: includes/Frontend/Embeds.php:127
+#: includes/Frontend/Embeds.php:128
 msgid "Elementor widget: Hotel search bar"
 msgstr "Widget Elementor : Barre de recherche de l'hôtel"
 
-#: includes/Frontend/Embeds.php:133
+#: includes/Frontend/Embeds.php:134
 msgid ""
 "The full guest booking flow: rates, room choice, guest details and "
 "confirmation. Put it on one page and choose that page under Settings → "
@@ -2044,27 +2044,27 @@ msgstr ""
 "coordonnées et confirmation. Placez-le sur une page et choisissez cette page "
 "dans Réglages → Réservation en ligne."
 
-#: includes/Frontend/Embeds.php:135
+#: includes/Frontend/Embeds.php:136
 msgid "Block: Hotel booking"
 msgstr "Bloc : Réservation d'hôtel"
 
-#: includes/Frontend/Embeds.php:136
+#: includes/Frontend/Embeds.php:137
 msgid "Elementor widget: Hotel booking"
 msgstr "Widget Elementor : Réservation d'hôtel"
 
-#: includes/Frontend/Embeds.php:160
+#: includes/Frontend/Embeds.php:161
 msgid "Empty shows \"Book now\"."
 msgstr "Vide : affiche « Réserver »."
 
-#: includes/Frontend/Embeds.php:196
+#: includes/Frontend/Embeds.php:197
 msgid "Hide (price only)"
 msgstr "Masquer (prix seul)"
 
-#: includes/Frontend/Embeds.php:200
+#: includes/Frontend/Embeds.php:201
 msgid "Show an info icon next to the price"
 msgstr "Afficher une icône d'information à côté du prix"
 
-#: includes/Frontend/Embeds.php:203
+#: includes/Frontend/Embeds.php:204
 msgid ""
 "The icon opens how each rate's price is made: the stay, any discount and the "
 "total."
@@ -2072,13 +2072,13 @@ msgstr ""
 "L'icône détaille le calcul du prix de chaque tarif : le séjour, la remise "
 "éventuelle et le total."
 
-#: includes/Frontend/Embeds.php:213 includes/Frontend/Embeds.php:289
-#: includes/Frontend/Embeds.php:348
+#: includes/Frontend/Embeds.php:214 includes/Frontend/Embeds.php:290
+#: includes/Frontend/Embeds.php:349
 #: src/modules/Guests/components/IdDocument.jsx:90
 msgid "Hide"
 msgstr "Masquer"
 
-#: includes/Frontend/Embeds.php:217 includes/Frontend/Embeds.php:344
+#: includes/Frontend/Embeds.php:218 includes/Frontend/Embeds.php:345
 #: src/modules/ContentTranslations/index.jsx:278
 #: src/modules/Dashboard/components/TodayPanel.jsx:149
 #: src/modules/Guests/components/EditGuestDialog.jsx:339
@@ -2086,13 +2086,13 @@ msgstr "Masquer"
 msgid "Show"
 msgstr "Afficher"
 
-#: includes/Frontend/Embeds.php:233 includes/Frontend/Embeds.php:299
+#: includes/Frontend/Embeds.php:234 includes/Frontend/Embeds.php:300
 #: includes/Services/Inventory/RoomTypeService.php:220
 #: src/modules/Rooms/AllRooms.jsx:97 src/modules/Rooms/Amenities.jsx:202
 msgid "Room types"
 msgstr "Types de chambre"
 
-#: includes/Frontend/Embeds.php:234
+#: includes/Frontend/Embeds.php:235
 msgid ""
 "Your room types as cards with photo, guests, beds and \"from\" price, "
 "linking to each room page and to booking."
@@ -2101,36 +2101,36 @@ msgstr ""
 "lits et prix « à partir de », avec un lien vers chaque page de chambre et "
 "vers la réservation."
 
-#: includes/Frontend/Embeds.php:236
+#: includes/Frontend/Embeds.php:237
 msgid "Block: Hotel room types"
 msgstr "Bloc : Types de chambre de l'hôtel"
 
-#: includes/Frontend/Embeds.php:237
+#: includes/Frontend/Embeds.php:238
 msgid "Elementor widget: Hotel room types"
 msgstr "Widget Elementor : Types de chambre de l'hôtel"
 
-#: includes/Frontend/Embeds.php:269 includes/Frontend/Embeds.php:334
+#: includes/Frontend/Embeds.php:270 includes/Frontend/Embeds.php:335
 msgid "On phones the cards stack in one column."
 msgstr "Sur téléphone, les cartes s'empilent sur une seule colonne."
 
-#: includes/Frontend/Embeds.php:283 src/components/booking/GuestParts.jsx:455
+#: includes/Frontend/Embeds.php:284 src/components/booking/GuestParts.jsx:455
 #: src/components/booking/GuestParts.jsx:755
 msgid "Number of rooms"
 msgstr "Nombre de chambres"
 
-#: includes/Frontend/Embeds.php:293
+#: includes/Frontend/Embeds.php:294
 msgid "Show on the photo"
 msgstr "Afficher sur la photo"
 
-#: includes/Frontend/Embeds.php:309
+#: includes/Frontend/Embeds.php:310
 msgid "None ticked shows every active room type."
 msgstr "Si rien n'est coché, tous les types de chambre actifs sont affichés."
 
-#: includes/Frontend/Embeds.php:314
+#: includes/Frontend/Embeds.php:315
 msgid "Stay options"
 msgstr "Formules de séjour"
 
-#: includes/Frontend/Embeds.php:315
+#: includes/Frontend/Embeds.php:316
 msgid ""
 "Your rate plans as cards: each stay's times, what it includes and its "
 "\"from\" price, with a button to the booking page."
@@ -2138,73 +2138,73 @@ msgstr ""
 "Vos formules en cartes : les horaires de chaque séjour, ce qu'il comprend et "
 "son prix « à partir de », avec un bouton vers la page de réservation."
 
-#: includes/Frontend/Embeds.php:317
+#: includes/Frontend/Embeds.php:318
 msgid "Block: Hotel stay options"
 msgstr "Bloc : Formules de séjour de l'hôtel"
 
-#: includes/Frontend/Embeds.php:318
+#: includes/Frontend/Embeds.php:319
 msgid "Elementor widget: Hotel stay options"
 msgstr "Widget Elementor : Formules de séjour de l'hôtel"
 
-#: includes/Frontend/Embeds.php:338
+#: includes/Frontend/Embeds.php:339
 msgid "\"From\" price"
 msgstr "Prix « à partir de »"
 
-#: includes/Frontend/Embeds.php:351
+#: includes/Frontend/Embeds.php:352
 msgid "The lowest price of the stay across your room types."
 msgstr "Le prix le plus bas du séjour parmi vos types de chambres."
 
-#: includes/Frontend/Embeds.php:355 src/admin/routes.js:260
+#: includes/Frontend/Embeds.php:356 src/admin/routes.js:260
 msgid "Rate plans"
 msgstr "Formules tarifaires"
 
-#: includes/Frontend/Embeds.php:365
+#: includes/Frontend/Embeds.php:366
 msgid "None ticked shows every rate plan that a room type sells."
 msgstr ""
 "Si aucune n'est cochée, toutes les formules vendues par un type de chambre "
 "s'affichent."
 
-#: includes/Frontend/Embeds.php:614 src/blocks/booking/index.js:238
+#: includes/Frontend/Embeds.php:637 src/blocks/booking/index.js:238
 msgid "As in Settings"
 msgstr "Comme dans les Réglages"
 
-#: includes/Frontend/Embeds.php:618 src/blocks/booking/index.js:245
+#: includes/Frontend/Embeds.php:641 src/blocks/booking/index.js:245
 msgid "Show on this form"
 msgstr "Afficher sur ce formulaire"
 
-#: includes/Frontend/Embeds.php:622 src/blocks/booking/index.js:252
+#: includes/Frontend/Embeds.php:645 src/blocks/booking/index.js:252
 msgid "Hide on this form"
 msgstr "Masquer sur ce formulaire"
 
-#: includes/Frontend/Embeds.php:636 src/blocks/booking/index.js:63
+#: includes/Frontend/Embeds.php:659 src/blocks/booking/index.js:63
 msgid "Steps (one step at a time)"
 msgstr "Étapes (une étape à la fois)"
 
-#: includes/Frontend/Embeds.php:640 src/blocks/booking/index.js:70
+#: includes/Frontend/Embeds.php:663 src/blocks/booking/index.js:70
 msgid "One page (everything on one page)"
 msgstr "Une seule page (tout sur une page)"
 
-#: includes/Frontend/Embeds.php:654 src/blocks/booking/index.js:166
+#: includes/Frontend/Embeds.php:677 src/blocks/booking/index.js:166
 msgid "Classic (rates in rows under the room)"
 msgstr "Classique (tarifs en lignes sous la chambre)"
 
-#: includes/Frontend/Embeds.php:658 src/blocks/booking/index.js:173
+#: includes/Frontend/Embeds.php:681 src/blocks/booking/index.js:173
 msgid "Split (room on the left, rate cards on the right)"
 msgstr "Divisé (chambre à gauche, cartes de tarifs à droite)"
 
-#: includes/Frontend/Embeds.php:672 src/blocks/booking/index.js:136
+#: includes/Frontend/Embeds.php:695 src/blocks/booking/index.js:136
 msgid "Its own page"
 msgstr "Sa propre page"
 
-#: includes/Frontend/Embeds.php:676 src/blocks/booking/index.js:143
+#: includes/Frontend/Embeds.php:699 src/blocks/booking/index.js:143
 msgid "A popup, without leaving the form"
 msgstr "Une fenêtre contextuelle, sans quitter le formulaire"
 
-#: includes/Frontend/Embeds.php:690 src/blocks/booking/index.js:90
+#: includes/Frontend/Embeds.php:713 src/blocks/booking/index.js:90
 msgid "On the page"
 msgstr "Sur la page"
 
-#: includes/Frontend/Embeds.php:694 src/blocks/booking/index.js:97
+#: includes/Frontend/Embeds.php:717 src/blocks/booking/index.js:97
 msgid "In a popup, opened by a button"
 msgstr "Dans une fenêtre contextuelle, ouverte par un bouton"
 
@@ -2272,7 +2272,7 @@ msgstr ""
 "ignorer cet e-mail : personne ne peut voir vos informations sans ce code."
 
 #: includes/Frontend/ExpressCheckout.php:518
-#: includes/Services/Booking/BookingService.php:407
+#: includes/Services/Booking/BookingService.php:410
 msgid "e-mail"
 msgstr "e-mail"
 
@@ -2394,7 +2394,7 @@ msgid "The phone number, e-mail or password is incorrect."
 msgstr "Le numéro de téléphone, l'e-mail ou le mot de passe est incorrect."
 
 #. translators: %d: number of hours.
-#: includes/Frontend/RoomTypePage.php:464
+#: includes/Frontend/RoomTypePage.php:469
 #, php-format
 msgid "%d hour, from the time you choose"
 msgid_plural "%d hours, from the time you choose"
@@ -2402,7 +2402,7 @@ msgstr[0] "%d heure, à partir de l'heure choisie"
 msgstr[1] "%d heures, à partir de l'heure choisie"
 
 #. translators: 1: start time, 2: end time.
-#: includes/Frontend/RoomTypePage.php:467
+#: includes/Frontend/RoomTypePage.php:472
 #: src/components/booking/RoomCardParts.jsx:190
 #, php-format
 msgid "%1$s – %2$s"
@@ -2538,7 +2538,7 @@ msgstr "Adultes"
 msgid "Children"
 msgstr "Enfants"
 
-#: includes/Privacy/GuestPrivacy.php:144 templates/booking/confirmation.php:100
+#: includes/Privacy/GuestPrivacy.php:144 templates/booking/confirmation.php:115
 #: templates/documents/invoice.php:167
 #: templates/emails/guest-booking-received.php:45
 #: templates/emails/guest-booking-status.php:48
@@ -2552,7 +2552,7 @@ msgstr "Total"
 
 #: includes/Privacy/GuestPrivacy.php:145
 #: includes/Services/Reports/ReportService.php:346
-#: templates/booking/confirmation.php:102
+#: templates/booking/confirmation.php:117
 #: templates/emails/guest-booking-received.php:50 src/lib/status.js:72
 #: src/modules/Bookings/components/PaymentsPanel.jsx:97
 msgid "Paid"
@@ -2812,7 +2812,7 @@ msgstr "Saisissez l'heure d'arrivée au format HH:MM."
 
 #: includes/Services/Availability/HoldService.php:151
 #: includes/Services/Booking/BookingLineService.php:137
-#: includes/Services/Booking/BookingService.php:504
+#: includes/Services/Booking/BookingService.php:507
 #: includes/Services/Booking/BookingWriter.php:123
 msgid "Choose a room."
 msgstr "Choisissez une chambre."
@@ -2820,7 +2820,7 @@ msgstr "Choisissez une chambre."
 #. translators: %d: most rooms per booking.
 #: includes/Services/Availability/HoldService.php:214
 #: includes/Services/Booking/BookingLineService.php:167
-#: includes/Services/Booking/BookingService.php:684
+#: includes/Services/Booking/BookingService.php:687
 #, php-format
 msgid "A booking can take at most %d rooms."
 msgstr "Une réservation peut comporter au maximum %d chambres."
@@ -2835,7 +2835,7 @@ msgstr[1] "Chambres %1$s retenues pour %2$s à partir de %3$s"
 
 #: includes/Services/Availability/HoldService.php:319
 #: includes/Services/Availability/HoldService.php:454
-#: includes/Services/Booking/BookingService.php:151
+#: includes/Services/Booking/BookingService.php:152
 msgid ""
 "The room is no longer held. Check that it is still free and choose it again."
 msgstr ""
@@ -2988,7 +2988,7 @@ msgstr ""
 "confirmée le peut."
 
 #. translators: 1: booking reference, 2: guest name, 3: number of rooms.
-#: includes/Services/Booking/BookingService.php:294
+#: includes/Services/Booking/BookingService.php:297
 #, php-format
 msgid "Created booking %1$s for %2$s (%3$d room)"
 msgid_plural "Created booking %1$s for %2$s (%3$d rooms)"
@@ -2996,7 +2996,7 @@ msgstr[0] "Réservation %1$s créée pour %2$s (%3$d chambre)"
 msgstr[1] "Réservation %1$s créée pour %2$s (%3$d chambres)"
 
 #. translators: 1: 'phone' or 'e-mail', 2: guest name, 3: guest reference.
-#: includes/Services/Booking/BookingService.php:406
+#: includes/Services/Booking/BookingService.php:409
 #, php-format
 msgid ""
 "This %1$s is already on file for %2$s (%3$s). Use that guest, or correct the "
@@ -3005,64 +3005,64 @@ msgstr ""
 "Ce %1$s est déjà enregistré pour %2$s (%3$s). Utilisez ce client ou corrigez "
 "les informations."
 
-#: includes/Services/Booking/BookingService.php:407
+#: includes/Services/Booking/BookingService.php:410
 msgid "phone"
 msgstr "téléphone"
 
-#: includes/Services/Booking/BookingService.php:441
+#: includes/Services/Booking/BookingService.php:444
 msgid ""
 "This booking does not match the rooms held for you. Choose the rooms again."
 msgstr ""
 "Cette réservation ne correspond pas aux chambres retenues pour vous. "
 "Choisissez à nouveau les chambres."
 
-#: includes/Services/Booking/BookingService.php:468
+#: includes/Services/Booking/BookingService.php:471
 #: includes/Services/Payments/PaymentService.php:793
 msgid "You do not have permission to do this."
 msgstr "Vous n'avez pas l'autorisation d'effectuer cette action."
 
-#: includes/Services/Booking/BookingService.php:482
+#: includes/Services/Booking/BookingService.php:485
 msgid "This guest is banned. A booking cannot be made for them."
 msgstr "Ce client est banni. Aucune réservation ne peut être faite pour lui."
 
-#: includes/Services/Booking/BookingService.php:507
+#: includes/Services/Booking/BookingService.php:510
 msgid "Choose a rate."
 msgstr "Choisissez un tarif."
 
-#: includes/Services/Booking/BookingService.php:510
+#: includes/Services/Booking/BookingService.php:513
 msgid "Enter the number of guests."
 msgstr "Saisissez le nombre de personnes."
 
-#: includes/Services/Booking/BookingService.php:547
-#: includes/Services/Booking/BookingService.php:700
+#: includes/Services/Booking/BookingService.php:550
+#: includes/Services/Booking/BookingService.php:703
 #: includes/Services/Payments/PaymentService.php:600
 msgid "Choose from the list."
 msgstr "Choisissez dans la liste."
 
-#: includes/Services/Booking/BookingService.php:551
-#: includes/Services/Booking/BookingService.php:555
+#: includes/Services/Booking/BookingService.php:554
+#: includes/Services/Booking/BookingService.php:558
 msgid "Enter a valid date and time."
 msgstr "Saisissez une date et une heure valides."
 
-#: includes/Services/Booking/BookingService.php:559
+#: includes/Services/Booking/BookingService.php:562
 msgid "Enter a valid order ID."
 msgstr "Saisissez un ID de commande valide."
 
-#: includes/Services/Booking/BookingService.php:563
-#: includes/Services/Booking/BookingService.php:570
+#: includes/Services/Booking/BookingService.php:566
+#: includes/Services/Booking/BookingService.php:573
 msgid "Enter an amount of 0 or more."
 msgstr "Saisissez un montant supérieur ou égal à 0."
 
-#: includes/Services/Booking/BookingService.php:681
+#: includes/Services/Booking/BookingService.php:684
 msgid "Add at least one room."
 msgstr "Ajoutez au moins une chambre."
 
-#: includes/Services/Booking/BookingService.php:695
+#: includes/Services/Booking/BookingService.php:698
 #: src/components/booking/BookingFlow.jsx:720
 msgid "Choose the guest or add a new one."
 msgstr "Choisissez le client ou ajoutez-en un nouveau."
 
-#: includes/Services/Booking/BookingService.php:704
+#: includes/Services/Booking/BookingService.php:707
 #: includes/Services/Payments/PaymentService.php:613
 #: includes/Services/Payments/PaymentService.php:624
 msgid "This is too long."
@@ -4213,7 +4213,7 @@ msgstr "Choisissez une icône dans la bibliothèque d'icônes."
 msgid "Give the amenity a name of up to 60 characters."
 msgstr "Donnez à l'équipement un nom de 60 caractères au maximum."
 
-#: includes/Services/Inventory/FloorService.php:71
+#: includes/Services/Inventory/FloorService.php:74
 msgid "This floor does not exist."
 msgstr "Cet étage n'existe pas."
 
@@ -4533,7 +4533,7 @@ msgstr "Entre 0 et 20 enfants."
 #: includes/Settings/CoreSettings.php:460
 #: includes/Settings/CoreSettings.php:481
 #: includes/Settings/CoreSettings.php:517
-#: includes/Settings/PaymentSettings.php:163
+#: includes/Settings/PaymentSettings.php:164
 #: includes/Settings/PhoneSettings.php:105
 #: includes/Settings/PhoneSettings.php:126
 #: includes/Settings/SettingsValidator.php:287
@@ -4590,7 +4590,7 @@ msgstr "Note modifiée sur %s"
 msgid "Removed a note on %s"
 msgstr "Note supprimée sur %s"
 
-#: includes/Services/Payments/GuestBookingView.php:108
+#: includes/Services/Payments/GuestBookingView.php:120
 msgid "your arrival"
 msgstr "votre arrivée"
 
@@ -4749,7 +4749,7 @@ msgstr "Choisissez le mode de paiement utilisé."
 
 #. translators: %s: name of the reference, e.g. "Transaction ID".
 #: includes/Services/Payments/PaymentService.php:619
-#: src/components/booking/BookingFlow.jsx:847
+#: src/components/booking/BookingFlow.jsx:863
 #: src/modules/Bookings/components/RecordPaymentDialog.jsx:141
 #, php-format
 msgid "Enter the %s of this payment."
@@ -5191,47 +5191,47 @@ msgstr ""
 msgid "Use %d characters or fewer."
 msgstr "Utilisez %d caractères au maximum."
 
-#: includes/Settings/PaymentSettings.php:120
-#: includes/Settings/PaymentSettings.php:301
+#: includes/Settings/PaymentSettings.php:121
+#: includes/Settings/PaymentSettings.php:304
 msgid "Cash at the desk"
 msgstr "Espèces à la réception"
 
-#: includes/Settings/PaymentSettings.php:121
-#: includes/Settings/PaymentSettings.php:302
+#: includes/Settings/PaymentSettings.php:122
+#: includes/Settings/PaymentSettings.php:305
 msgid "Cash"
 msgstr "Espèces"
 
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/PaymentSettings.php:123
+#: includes/Settings/PaymentSettings.php:124
 msgid "Pay {amount} in cash at reception, quoting booking {reference}."
 msgstr ""
 "Payez {amount} en espèces à la réception, en indiquant la réservation "
 "{reference}."
 
-#: includes/Settings/PaymentSettings.php:132
-#: includes/Settings/PaymentSettings.php:303
+#: includes/Settings/PaymentSettings.php:133
+#: includes/Settings/PaymentSettings.php:306
 msgid "Card at the desk"
 msgstr "Carte à la réception"
 
-#: includes/Settings/PaymentSettings.php:133
-#: includes/Settings/PaymentSettings.php:304
+#: includes/Settings/PaymentSettings.php:134
+#: includes/Settings/PaymentSettings.php:307
 msgid "Card"
 msgstr "Carte"
 
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/PaymentSettings.php:135
+#: includes/Settings/PaymentSettings.php:136
 msgid "Pay {amount} by card at reception, quoting booking {reference}."
 msgstr ""
 "Payez {amount} par carte à la réception, en indiquant la réservation "
 "{reference}."
 
-#: includes/Settings/PaymentSettings.php:143
-#: includes/Settings/PaymentSettings.php:305
+#: includes/Settings/PaymentSettings.php:144
+#: includes/Settings/PaymentSettings.php:308
 msgid "Bank transfer"
 msgstr "Virement bancaire"
 
 #. translators: Keep the {…} merge tags as they are.
-#: includes/Settings/PaymentSettings.php:145
+#: includes/Settings/PaymentSettings.php:146
 msgid ""
 "Transfer {amount} to the account below before {deadline}, with {reference} "
 "as the transfer reference."
@@ -5240,31 +5240,31 @@ msgstr ""
 "{reference} comme référence du virement."
 
 #. translators: %d: most payment methods.
-#: includes/Settings/PaymentSettings.php:167
+#: includes/Settings/PaymentSettings.php:168
 #, php-format
 msgid "List at most %d payment methods."
 msgstr "Indiquez %d modes de paiement au maximum."
 
 #. translators: %d: position of the method in the list.
-#: includes/Settings/PaymentSettings.php:178
+#: includes/Settings/PaymentSettings.php:179
 #, php-format
 msgid "Method %d needs a name of at most 60 characters."
 msgstr "Le mode %d doit avoir un nom de 60 caractères maximum."
 
 #. translators: %s: payment method name.
-#: includes/Settings/PaymentSettings.php:191
+#: includes/Settings/PaymentSettings.php:192
 #, php-format
 msgid "\"%s\" is listed twice."
 msgstr "« %s » apparaît deux fois."
 
-#: includes/Settings/PaymentSettings.php:257
+#: includes/Settings/PaymentSettings.php:258
 msgid "Use up to 20 letters, digits and - / _ . only."
 msgstr ""
 "Utilisez jusqu'à 20 lettres, chiffres et les caractères - / _ . uniquement."
 
-#: includes/Settings/PaymentSettings.php:306
-#: includes/Settings/PaymentSettings.php:328
-#: includes/Settings/PaymentSettings.php:334
+#: includes/Settings/PaymentSettings.php:309
+#: includes/Settings/PaymentSettings.php:361
+#: includes/Settings/PaymentSettings.php:367
 #: templates/documents/receipt.php:103
 #: templates/emails/guest-payment-received.php:42
 #: src/components/booking/SummaryStep.jsx:141
@@ -5703,53 +5703,60 @@ msgstr ""
 "installée sur ce serveur. Demandez à votre hébergeur de l'activer ; "
 "l'extension reste inactive d'ici là."
 
-#: templates/booking/confirmation.php:24
+#: templates/booking/confirmation.php:26
 msgid "We have received your booking. The hotel will confirm it shortly."
 msgstr "Nous avons reçu votre réservation. L'hôtel la confirmera sous peu."
 
-#: templates/booking/confirmation.php:25
+#: templates/booking/confirmation.php:27
 msgid "Your booking is confirmed."
 msgstr "Votre réservation est confirmée."
 
-#: templates/booking/confirmation.php:26
+#: templates/booking/confirmation.php:28
 msgid "Welcome! Enjoy your stay."
 msgstr "Bienvenue ! Bon séjour."
 
-#: templates/booking/confirmation.php:27
+#: templates/booking/confirmation.php:29
 msgid "Thank you for staying with us."
 msgstr "Merci de votre séjour chez nous."
 
-#: templates/booking/confirmation.php:28
+#: templates/booking/confirmation.php:30
 msgid "This booking was cancelled."
 msgstr "Cette réservation a été annulée."
 
-#: templates/booking/confirmation.php:29
+#: templates/booking/confirmation.php:31
 msgid "The hotel could not accept this booking."
 msgstr "L'hôtel n'a pas pu accepter cette réservation."
 
-#: templates/booking/confirmation.php:30
+#: templates/booking/confirmation.php:32
 msgid "This booking is closed."
 msgstr "Cette réservation est clôturée."
 
 #. translators: 1: booking reference, 2: hotel name.
-#: templates/booking/confirmation.php:43
+#: templates/booking/confirmation.php:45
 #, php-format
 msgid "Booking %1$s · %2$s"
 msgstr "Réservation %1$s · %2$s"
 
-#: templates/booking/confirmation.php:58 templates/documents/invoice.php:100
+#: templates/booking/confirmation.php:60
+#: src/components/common/ContentLanguage.jsx:82
+#: src/components/layout/UserMenu.jsx:207
+#: src/modules/ContentTranslations/index.jsx:268
+msgid "Language"
+msgstr "Langue"
+
+#: templates/booking/confirmation.php:73 templates/documents/invoice.php:100
 #: templates/documents/receipt.php:79 src/admin/routes.js:166
 #: src/modules/Bookings/index.jsx:271 src/modules/Payments/index.jsx:53
 msgid "Booking"
 msgstr "Réservation"
 
 #. translators: %s: guest name.
-#: templates/booking/confirmation.php:65
+#: templates/booking/confirmation.php:80
 #, php-format
 msgid "In the name of %s"
 msgstr "Au nom de %s"
 
-#: templates/booking/confirmation.php:81
+#: templates/booking/confirmation.php:96
 #: src/components/booking/GuestBookingOnePage.jsx:234
 #: src/components/booking/GuestParts.jsx:132
 #: src/components/booking/GuestParts.jsx:137
@@ -5761,7 +5768,7 @@ msgstr "Votre séjour"
 #. translators: 1: room number, 2: booking reference.
 #. translators: 1: room number, 2: floor name.
 #. translators: 1: room number, 2: rate plan.
-#: templates/booking/confirmation.php:88
+#: templates/booking/confirmation.php:103
 #: templates/emails/guest-booking-received.php:37
 #: templates/emails/guest-booking-status.php:40
 #: src/components/booking/BookingDone.jsx:65
@@ -5772,7 +5779,7 @@ msgstr "Votre séjour"
 msgid "Room %1$s · %2$s"
 msgstr "Chambre %1$s · %2$s"
 
-#: templates/booking/confirmation.php:99
+#: templates/booking/confirmation.php:114
 #: src/components/booking/SummaryStep.jsx:76
 #: src/components/booking/SummaryStep.jsx:79
 #: src/modules/Bookings/components/RecordPaymentDialog.jsx:209
@@ -5780,36 +5787,36 @@ msgstr "Chambre %1$s · %2$s"
 msgid "Payment"
 msgstr "Paiement"
 
-#: templates/booking/confirmation.php:105
+#: templates/booking/confirmation.php:120
 #: templates/emails/guest-booking-received.php:56
 msgid "To pay"
 msgstr "À payer"
 
-#: templates/booking/confirmation.php:107
+#: templates/booking/confirmation.php:122
 msgid "Paid in full. Thank you!"
 msgstr "Payé intégralement. Merci !"
 
 #. translators: %s: payment method, e.g. Wave.
-#: templates/booking/confirmation.php:121
+#: templates/booking/confirmation.php:136
 #, php-format
 msgid "Refund · %s"
 msgstr "Remboursement · %s"
 
 #. translators: %s: payment reference, e.g. a transaction number.
-#: templates/booking/confirmation.php:131
+#: templates/booking/confirmation.php:146
 #, php-format
 msgid "Ref. %s"
 msgstr "Réf. %s"
 
 #. translators: %s: receipt number.
-#: templates/booking/confirmation.php:139 templates/documents/receipt.php:37
+#: templates/booking/confirmation.php:154 templates/documents/receipt.php:37
 #: src/modules/Bookings/components/PaymentsPanel.jsx:543
 #, php-format
 msgid "Receipt %s"
 msgstr "Reçu %s"
 
 #. translators: %s: date and time.
-#: templates/booking/confirmation.php:155
+#: templates/booking/confirmation.php:170
 #, php-format
 msgid ""
 "The payment was due %s. Please pay now or contact the hotel: your room may "
@@ -5819,31 +5826,31 @@ msgstr ""
 "votre chambre risque d'être libérée."
 
 #. translators: %s: date and time.
-#: templates/booking/confirmation.php:160
+#: templates/booking/confirmation.php:175
 #: templates/emails/guest-booking-received.php:69
 #, php-format
 msgid "Please pay before %s."
 msgstr "Veuillez payer avant le %s."
 
 #. translators: %s: booking reference.
-#: templates/booking/confirmation.php:171
+#: templates/booking/confirmation.php:186
 #: templates/emails/guest-booking-received.php:76
 #, php-format
 msgid "Quote the reference %s with your payment."
 msgstr "Indiquez la référence %s avec votre paiement."
 
-#: templates/booking/confirmation.php:205
+#: templates/booking/confirmation.php:220
 msgid "Documents"
 msgstr "Documents"
 
 #. translators: %s: invoice number.
-#: templates/booking/confirmation.php:210 templates/documents/invoice.php:40
+#: templates/booking/confirmation.php:225 templates/documents/invoice.php:40
 #, php-format
 msgid "Invoice %s"
 msgstr "Facture %s"
 
 #. translators: 1: receipt number, 2: amount.
-#: templates/booking/confirmation.php:218
+#: templates/booking/confirmation.php:233
 #, php-format
 msgid "Receipt %1$s · %2$s"
 msgstr "Reçu %1$s · %2$s"
@@ -6031,7 +6038,7 @@ msgid "Billed to"
 msgstr "Facturé à"
 
 #: templates/documents/invoice.php:138
-#: src/components/booking/GuestBookingSteps.jsx:312
+#: src/components/booking/GuestBookingSteps.jsx:313
 #: src/modules/Bookings/components/CheckInDialog.jsx:86
 #: src/modules/Bookings/index.jsx:341 src/modules/Rooms/AllRooms.jsx:165
 msgid "Room"
@@ -6197,7 +6204,7 @@ msgstr[1] "%1$s · %2$d enfants"
 #. translators: %d: number of rooms in the booking shown here.
 #: templates/embeds/rooms.php:88
 #: src/components/booking/GuestBookingOnePage.jsx:494
-#: src/components/booking/GuestBookingSteps.jsx:740
+#: src/components/booking/GuestBookingSteps.jsx:742
 #: src/components/booking/RateList.jsx:115
 #: src/components/layout/NotificationBell.jsx:256
 #: src/modules/Bookings/Detail.jsx:714 src/modules/Bookings/index.jsx:300
@@ -6211,7 +6218,7 @@ msgstr[0] "%d chambre"
 msgstr[1] "%d chambres"
 
 #: templates/embeds/rooms.php:139 templates/embeds/stays.php:67
-#: src/components/booking/RoomTypeResults.jsx:539
+#: src/components/booking/RoomTypeResults.jsx:531
 #: src/components/common/PeriodFilter.jsx:228
 #: src/modules/Rooms/components/BulkAddDialog.jsx:262
 msgid "From"
@@ -6222,7 +6229,7 @@ msgid "Details"
 msgstr "Détails"
 
 #: templates/embeds/search.php:38 src/components/booking/DatesBar.jsx:80
-#: src/components/booking/GuestBookingSteps.jsx:320
+#: src/components/booking/GuestBookingSteps.jsx:321
 #: src/modules/Payments/index.jsx:78
 #: src/modules/Rooms/components/PriceSimulator.jsx:167
 msgid "Arrival"
@@ -6721,17 +6728,30 @@ msgstr ""
 msgid "Hotel details, booking rules and appearance"
 msgstr "Informations de l'hôtel, règles de réservation et apparence"
 
-#: src/api/client.js:68 src/api/client.js:204
+#: src/api/client.js:82 src/api/client.js:223
 msgid "Request failed."
 msgstr "La requête a échoué."
 
-#: src/api/client.js:187
+#: src/api/client.js:205
 msgid "You are probably offline."
 msgstr "Vous êtes probablement hors ligne."
 
-#: src/api/client.js:195
-msgid "The response is not a valid JSON response."
-msgstr "La réponse n'est pas une réponse JSON valide."
+#: src/api/client.js:237
+msgid ""
+"The website's security check stopped this request. Please wait a moment and "
+"try again."
+msgstr "Le contrôle de sécurité du site a bloqué cette demande. Patientez un instant puis réessayez."
+
+#. translators: %d: HTTP status code, e.g. 504.
+#: src/api/client.js:244
+msgid ""
+"The server took too long or failed to answer (error %d). Please try again."
+msgstr "Le serveur a mis trop de temps ou n'a pas pu répondre (erreur %d). Veuillez réessayer."
+
+#. translators: %d: HTTP status code, e.g. 200.
+#: src/api/client.js:253
+msgid "The server sent an unexpected answer (status %d). Please try again."
+msgstr "Le serveur a envoyé une réponse inattendue (statut %d). Veuillez réessayer."
 
 #: src/blocks/booking/index.js:21
 msgid ""
@@ -6985,19 +7005,25 @@ msgstr "Ajoutez d'abord une chambre."
 msgid "Enter the guest's first name, last name and phone."
 msgstr "Saisissez le prénom, le nom et le téléphone du client."
 
-#: src/components/booking/BookingFlow.jsx:1108
+#: src/components/booking/BookingFlow.jsx:835
+msgid ""
+"We could not confirm your booking. It may still have been received: please "
+"check your e-mail before you try again."
+msgstr "Nous n'avons pas pu confirmer votre réservation. Elle a peut-être bien été reçue : vérifiez vos e-mails avant de réessayer."
+
+#: src/components/booking/BookingFlow.jsx:1124
 #: src/modules/Bookings/components/LineEditor.jsx:345
 msgid "Choose the dates and the number of guests."
 msgstr "Choisissez les dates et le nombre de personnes."
 
-#: src/components/booking/BookingFlow.jsx:1128
-#: src/components/booking/RoomTypeResults.jsx:880
+#: src/components/booking/BookingFlow.jsx:1144
+#: src/components/booking/RoomTypeResults.jsx:872
 #: src/modules/Bookings/components/LineEditor.jsx:364
 msgid "The rooms could not be loaded."
 msgstr "Les chambres n'ont pas pu être chargées."
 
-#: src/components/booking/BookingFlow.jsx:1139
-#: src/components/booking/RoomTypeResults.jsx:890
+#: src/components/booking/BookingFlow.jsx:1155
+#: src/components/booking/RoomTypeResults.jsx:882
 #: src/components/common/DataTable.jsx:472
 #: src/components/common/NotesPanel.jsx:169
 #: src/modules/Bookings/components/LineEditor.jsx:375
@@ -7019,43 +7045,43 @@ msgstr "Les chambres n'ont pas pu être chargées."
 msgid "Try again"
 msgstr "Réessayer"
 
-#: src/components/booking/BookingFlow.jsx:1177
+#: src/components/booking/BookingFlow.jsx:1193
 msgid "Customer"
 msgstr "Client"
 
-#: src/components/booking/BookingFlow.jsx:1180
+#: src/components/booking/BookingFlow.jsx:1196
 msgid "Choose the customer first: find them, or add a new guest."
 msgstr ""
 "Choisissez d'abord le client : recherchez-le ou ajoutez un nouveau client."
 
 #. translators: %s: guest name.
-#: src/components/booking/BookingFlow.jsx:1213
+#: src/components/booking/BookingFlow.jsx:1229
 msgid "Use %s"
 msgstr "Utiliser %s"
 
-#: src/components/booking/BookingFlow.jsx:1234
+#: src/components/booking/BookingFlow.jsx:1250
 msgid "Order summary"
 msgstr "Récapitulatif de la commande"
 
-#: src/components/booking/BookingFlow.jsx:1255
+#: src/components/booking/BookingFlow.jsx:1271
 msgid "No room yet. Choose a rate, then a room number."
 msgstr ""
 "Aucune chambre pour l'instant. Choisissez un tarif, puis un numéro de "
 "chambre."
 
-#: src/components/booking/BookingFlow.jsx:1295
+#: src/components/booking/BookingFlow.jsx:1311
 msgid "Dates and rate"
 msgstr "Dates et tarif"
 
-#: src/components/booking/BookingFlow.jsx:1298
+#: src/components/booking/BookingFlow.jsx:1314
 msgid "Choose the dates and guests, then a rate."
 msgstr "Choisissez les dates et le nombre de personnes, puis un tarif."
 
-#: src/components/booking/BookingFlow.jsx:1308
+#: src/components/booking/BookingFlow.jsx:1324
 msgid "Updating…"
 msgstr "Mise à jour…"
 
-#: src/components/booking/BookingFlow.jsx:1326
+#: src/components/booking/BookingFlow.jsx:1342
 #: src/modules/Rooms/components/RoomDialog.jsx:174
 msgid "Room number"
 msgstr "Numéro de chambre"
@@ -7067,7 +7093,7 @@ msgstr "Numéro de chambre"
 #. translators: 1: room type, 2: rate plan.
 #. translators: 1: guest reference, 2: "same phone" or "same e-mail".
 #. translators: 1: "2 adults", 2: "1 child".
-#: src/components/booking/BookingFlow.jsx:1332
+#: src/components/booking/BookingFlow.jsx:1348
 #: src/components/booking/RateList.jsx:266
 #: src/components/common/NotesPanel.jsx:260 src/modules/Bookings/index.jsx:348
 #: src/modules/Bookings/index.jsx:356
@@ -7076,13 +7102,13 @@ msgstr "Numéro de chambre"
 msgid "%1$s · %2$s"
 msgstr "%1$s · %2$s"
 
-#: src/components/booking/BookingFlow.jsx:1347
+#: src/components/booking/BookingFlow.jsx:1363
 msgid "Other rates"
 msgstr "Autres tarifs"
 
-#: src/components/booking/BookingFlow.jsx:1374
+#: src/components/booking/BookingFlow.jsx:1390
 #: src/components/booking/GuestBookingOnePage.jsx:363
-#: src/components/booking/GuestBookingSteps.jsx:531
+#: src/components/booking/GuestBookingSteps.jsx:532
 #: src/components/booking/GuestParts.jsx:224
 msgid "This rate is no longer available."
 msgstr "Ce tarif n'est plus disponible."
@@ -7175,7 +7201,7 @@ msgid "Phone number"
 msgstr "Numéro de téléphone"
 
 #: src/components/booking/ExpressCheckout.jsx:214
-#: src/components/booking/GuestBookingSteps.jsx:696
+#: src/components/booking/GuestBookingSteps.jsx:698
 #: src/components/booking/GuestParts.jsx:812
 #: src/modules/Rooms/components/MoveRoomDialog.jsx:254
 msgid "Continue"
@@ -7217,20 +7243,20 @@ msgid "Step %d:"
 msgstr "Étape %d :"
 
 #: src/components/booking/GuestBookingOnePage.jsx:225
-#: src/components/booking/GuestBookingSteps.jsx:724
+#: src/components/booking/GuestBookingSteps.jsx:726
 msgid "Your rooms are no longer held. Remove them and choose again."
 msgstr ""
 "Vos chambres ne sont plus retenues. Retirez-les et choisissez à nouveau."
 
 #: src/components/booking/GuestBookingOnePage.jsx:247
-#: src/components/booking/GuestBookingSteps.jsx:408
+#: src/components/booking/GuestBookingSteps.jsx:409
 msgid "Please choose your check-in date first, then select your room."
 msgstr ""
 "Veuillez d'abord choisir votre date d'arrivée, puis sélectionner votre "
 "chambre."
 
 #: src/components/booking/GuestBookingOnePage.jsx:251
-#: src/components/booking/GuestBookingSteps.jsx:412
+#: src/components/booking/GuestBookingSteps.jsx:413
 msgid ""
 "Please choose your check-in and check-out dates first, then select your room."
 msgstr ""
@@ -7243,39 +7269,39 @@ msgstr "Choisissez votre chambre"
 
 #. translators: %s: room type name.
 #: src/components/booking/GuestBookingOnePage.jsx:282
-#: src/components/booking/GuestBookingSteps.jsx:377
+#: src/components/booking/GuestBookingSteps.jsx:378
 msgid "Showing %s only."
 msgstr "Affichage de %s uniquement."
 
 #: src/components/booking/GuestBookingOnePage.jsx:288
-#: src/components/booking/GuestBookingSteps.jsx:383
+#: src/components/booking/GuestBookingSteps.jsx:384
 msgid "Showing one room type only."
 msgstr "Affichage d'un seul type de chambre."
 
 #: src/components/booking/GuestBookingOnePage.jsx:299
-#: src/components/booking/GuestBookingSteps.jsx:394
+#: src/components/booking/GuestBookingSteps.jsx:395
 msgid "See all rooms"
 msgstr "Voir toutes les chambres"
 
 #. translators: 1: room type, 2: rate name.
 #: src/components/booking/GuestBookingOnePage.jsx:311
-#: src/components/booking/GuestBookingSteps.jsx:473
+#: src/components/booking/GuestBookingSteps.jsx:474
 msgid "Choose your room: %1$s, %2$s"
 msgstr "Choisissez votre chambre : %1$s, %2$s"
 
 #. translators: 1: room type, 2: rate name.
 #: src/components/booking/GuestBookingOnePage.jsx:316
-#: src/components/booking/GuestBookingSteps.jsx:478
+#: src/components/booking/GuestBookingSteps.jsx:479
 msgid "Your arrival: %1$s, %2$s"
 msgstr "Votre arrivée : %1$s, %2$s"
 
 #: src/components/booking/GuestBookingOnePage.jsx:325
-#: src/components/booking/GuestBookingSteps.jsx:460
+#: src/components/booking/GuestBookingSteps.jsx:461
 msgid "Back to other rates"
 msgstr "Retour aux autres tarifs"
 
 #: src/components/booking/GuestBookingOnePage.jsx:377
-#: src/components/booking/GuestBookingSteps.jsx:432
+#: src/components/booking/GuestBookingSteps.jsx:433
 #: src/components/booking/GuestParts.jsx:243
 msgid "Holding a room for you…"
 msgstr "Retenue de votre chambre…"
@@ -7285,20 +7311,20 @@ msgid "To add another room, choose a rate below."
 msgstr "Pour ajouter une autre chambre, choisissez un tarif ci-dessous."
 
 #: src/components/booking/GuestBookingOnePage.jsx:414
-#: src/components/booking/GuestBookingSteps.jsx:330
-#: src/components/booking/GuestBookingSteps.jsx:579
+#: src/components/booking/GuestBookingSteps.jsx:331
+#: src/components/booking/GuestBookingSteps.jsx:580
 msgid "Your details"
 msgstr "Vos informations"
 
 #: src/components/booking/GuestBookingOnePage.jsx:425
-#: src/components/booking/GuestBookingSteps.jsx:545
+#: src/components/booking/GuestBookingSteps.jsx:546
 msgid "Your room"
 msgid_plural "Your rooms"
 msgstr[0] "Votre chambre"
 msgstr[1] "Vos chambres"
 
 #: src/components/booking/GuestBookingOnePage.jsx:463
-#: src/components/booking/GuestBookingSteps.jsx:668
+#: src/components/booking/GuestBookingSteps.jsx:669
 msgid ""
 "A price changed since you chose it; the new total is shown. Confirm again to "
 "book at this price."
@@ -7307,7 +7333,7 @@ msgstr ""
 "Confirmez à nouveau pour réserver à ce prix."
 
 #: src/components/booking/GuestBookingOnePage.jsx:470
-#: src/components/booking/GuestBookingSteps.jsx:675
+#: src/components/booking/GuestBookingSteps.jsx:676
 msgid ""
 "Your room is held while you book. Payment instructions and your invoice are "
 "on the next page and in your e-mail."
@@ -7316,25 +7342,25 @@ msgstr ""
 "paiement et votre facture figurent sur la page suivante et dans votre e-mail."
 
 #: src/components/booking/GuestBookingOnePage.jsx:519
-#: src/components/booking/GuestBookingSteps.jsx:703
+#: src/components/booking/GuestBookingSteps.jsx:705
 msgid "Booking…"
 msgstr "Réservation en cours…"
 
 #: src/components/booking/GuestBookingOnePage.jsx:520
-#: src/components/booking/GuestBookingSteps.jsx:704
+#: src/components/booking/GuestBookingSteps.jsx:706
 msgid "Confirm my booking"
 msgstr "Confirmer ma réservation"
 
-#: src/components/booking/GuestBookingSteps.jsx:56
+#: src/components/booking/GuestBookingSteps.jsx:57
 msgid "Booking steps"
 msgstr "Étapes de la réservation"
 
 #. translators: 1: current step number, 2: number of steps.
-#: src/components/booking/GuestBookingSteps.jsx:67
+#: src/components/booking/GuestBookingSteps.jsx:68
 msgid "Step %1$d of %2$d"
 msgstr "Étape %1$d sur %2$d"
 
-#: src/components/booking/GuestBookingSteps.jsx:137
+#: src/components/booking/GuestBookingSteps.jsx:138
 #: src/components/booking/GuestSearchPanel.jsx:193
 #: src/components/common/DateRangePicker.jsx:300
 #: src/modules/Dashboard/components/TodayPanel.jsx:49
@@ -7342,55 +7368,55 @@ msgstr "Étape %1$d sur %2$d"
 msgid "Done"
 msgstr "Terminé"
 
-#: src/components/booking/GuestBookingSteps.jsx:304
+#: src/components/booking/GuestBookingSteps.jsx:305
 #: src/components/booking/RateList.jsx:78 src/modules/Rooms/Detail.jsx:214
 msgid "Rates"
 msgstr "Tarifs"
 
-#: src/components/booking/GuestBookingSteps.jsx:305
+#: src/components/booking/GuestBookingSteps.jsx:306
 msgid "Dates and stay"
 msgstr "Dates et séjour"
 
-#: src/components/booking/GuestBookingSteps.jsx:313
+#: src/components/booking/GuestBookingSteps.jsx:314
 msgid "Pick your rooms"
 msgstr "Choisissez vos chambres"
 
-#: src/components/booking/GuestBookingSteps.jsx:321
+#: src/components/booking/GuestBookingSteps.jsx:322
 msgid "Choose your time"
 msgstr "Choisissez votre heure"
 
-#: src/components/booking/GuestBookingSteps.jsx:331
+#: src/components/booking/GuestBookingSteps.jsx:332
 msgid "Name and contact"
 msgstr "Nom et contact"
 
-#: src/components/booking/GuestBookingSteps.jsx:335
+#: src/components/booking/GuestBookingSteps.jsx:336
 msgid "Review"
 msgstr "Vérification"
 
-#: src/components/booking/GuestBookingSteps.jsx:336
+#: src/components/booking/GuestBookingSteps.jsx:337
 #: src/components/booking/SummaryStep.jsx:268
 msgid "Confirm booking"
 msgstr "Confirmer la réservation"
 
-#: src/components/booking/GuestBookingSteps.jsx:516
-#: src/components/booking/GuestBookingSteps.jsx:773
+#: src/components/booking/GuestBookingSteps.jsx:517
+#: src/components/booking/GuestBookingSteps.jsx:775
 msgid "Continue with my booking"
 msgstr "Poursuivre ma réservation"
 
-#: src/components/booking/GuestBookingSteps.jsx:574
+#: src/components/booking/GuestBookingSteps.jsx:575
 msgid "Add another room"
 msgstr "Ajouter une autre chambre"
 
-#: src/components/booking/GuestBookingSteps.jsx:606
+#: src/components/booking/GuestBookingSteps.jsx:607
 msgid "Change my details"
 msgstr "Modifier mes informations"
 
-#: src/components/booking/GuestBookingSteps.jsx:611
+#: src/components/booking/GuestBookingSteps.jsx:612
 msgid "Your booking"
 msgstr "Votre réservation"
 
 #. translators: 1: room number, 2: room type, 3: rate name.
-#: src/components/booking/GuestBookingSteps.jsx:623
+#: src/components/booking/GuestBookingSteps.jsx:624
 msgid "Room %1$s · %2$s, %3$s"
 msgstr "Chambre %1$s · %2$s, %3$s"
 
@@ -7832,7 +7858,7 @@ msgstr[0] "%1$d chambre · jusqu'à %2$d adultes"
 msgstr[1] "%1$d chambres · jusqu'à %2$d adultes"
 
 #: src/components/booking/RateList.jsx:205
-#: src/components/booking/RoomTypeResults.jsx:559
+#: src/components/booking/RoomTypeResults.jsx:551
 msgid "No rate matches these dates."
 msgstr "Aucun tarif ne correspond à ces dates."
 
@@ -8093,60 +8119,60 @@ msgid "Not available right now"
 msgstr "Indisponible pour le moment"
 
 #. translators: %d: number of rates not shown yet.
-#: src/components/booking/RoomTypeResults.jsx:550
+#: src/components/booking/RoomTypeResults.jsx:542
 msgid "Show %d more rate"
 msgid_plural "Show %d more rates"
 msgstr[0] "Afficher %d tarif de plus"
 msgstr[1] "Afficher %d tarifs de plus"
 
 #. translators: %d: rooms of this type in the booking.
-#: src/components/booking/RoomTypeResults.jsx:570
+#: src/components/booking/RoomTypeResults.jsx:562
 msgid "%d room in your booking"
 msgid_plural "%d rooms in your booking"
 msgstr[0] "%d chambre dans votre réservation"
 msgstr[1] "%d chambres dans votre réservation"
 
 #. translators: %d: number of other amenities.
-#: src/components/booking/RoomTypeResults.jsx:637
-#: src/components/booking/RoomTypeResults.jsx:757
+#: src/components/booking/RoomTypeResults.jsx:629
+#: src/components/booking/RoomTypeResults.jsx:749
 msgid "+%d more"
 msgstr "+%d de plus"
 
-#: src/components/booking/RoomTypeResults.jsx:659
-#: src/components/booking/RoomTypeResults.jsx:772
+#: src/components/booking/RoomTypeResults.jsx:651
+#: src/components/booking/RoomTypeResults.jsx:764
 msgid "Choose your stay"
 msgstr "Choisissez votre séjour"
 
-#: src/components/booking/RoomTypeResults.jsx:870
+#: src/components/booking/RoomTypeResults.jsx:862
 msgid "Loading rooms…"
 msgstr "Chargement des chambres…"
 
-#: src/components/booking/RoomTypeResults.jsx:902
+#: src/components/booking/RoomTypeResults.jsx:894
 msgid "No room is free for these dates"
 msgstr "Aucune chambre libre à ces dates"
 
-#: src/components/booking/RoomTypeResults.jsx:908
+#: src/components/booking/RoomTypeResults.jsx:900
 msgid "Try other dates or fewer guests."
 msgstr "Essayez d'autres dates ou moins de personnes."
 
-#: src/components/booking/RoomTypeResults.jsx:951
+#: src/components/booking/RoomTypeResults.jsx:943
 msgid "Available rooms"
 msgstr "Chambres disponibles"
 
-#: src/components/booking/RoomTypeResults.jsx:959
+#: src/components/booking/RoomTypeResults.jsx:951
 msgid "Choose your dates to see the prices and free rooms for your stay."
 msgstr ""
 "Choisissez vos dates pour voir les prix et les chambres libres pour votre "
 "séjour."
 
 #. translators: %d: number of room types.
-#: src/components/booking/RoomTypeResults.jsx:968
+#: src/components/booking/RoomTypeResults.jsx:960
 msgid "%d room type matches your search"
 msgid_plural "%d room types match your search"
 msgstr[0] "%d type de chambre correspond à votre recherche"
 msgstr[1] "%d types de chambre correspondent à votre recherche"
 
-#: src/components/booking/RoomTypeResults.jsx:988
+#: src/components/booking/RoomTypeResults.jsx:980
 msgid "Updating prices…"
 msgstr "Mise à jour des prix…"
 
@@ -8311,12 +8337,6 @@ msgstr "Saisissez %s pour confirmer"
 #: src/components/common/ConfirmDialog.jsx:233
 msgid "Working…"
 msgstr "En cours…"
-
-#: src/components/common/ContentLanguage.jsx:82
-#: src/components/layout/UserMenu.jsx:207
-#: src/modules/ContentTranslations/index.jsx:268
-msgid "Language"
-msgstr "Langue"
 
 #. translators: %s: language name, e.g. Français.
 #: src/components/common/ContentLanguage.jsx:124
@@ -14329,6 +14349,9 @@ msgstr "Réservez votre séjour"
 #: src/site/SearchBar.jsx:138
 msgid "Add date"
 msgstr "Ajouter une date"
+
+#~ msgid "The response is not a valid JSON response."
+#~ msgstr "La réponse n'est pas une réponse JSON valide."
 
 #~ msgid ""
 #~ "action_args should not be overwritten when calling rtbp_get_template."

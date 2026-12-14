@@ -49,6 +49,9 @@
             "Enter the guest's first name, last name and phone.": [
                 "Saisissez le pr\u00e9nom, le nom et le t\u00e9l\u00e9phone du client."
             ],
+            "We could not confirm your booking. It may still have been received: please check your e-mail before you try again.": [
+                "Nous n'avons pas pu confirmer votre r\u00e9servation. Elle a peut-\u00eatre bien \u00e9t\u00e9 re\u00e7ue : v\u00e9rifiez vos e-mails avant de r\u00e9essayer."
+            ],
             "Choose the dates and the number of guests.": [
                 "Choisissez les dates et le nombre de personnes."
             ],

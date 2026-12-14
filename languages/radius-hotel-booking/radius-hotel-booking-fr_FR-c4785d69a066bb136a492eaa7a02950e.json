@@ -16,8 +16,14 @@
             "You are probably offline.": [
                 "Vous \u00eates probablement hors ligne."
             ],
-            "The response is not a valid JSON response.": [
-                "La r\u00e9ponse n'est pas une r\u00e9ponse JSON valide."
+            "The website's security check stopped this request. Please wait a moment and try again.": [
+                "Le contr\u00f4le de s\u00e9curit\u00e9 du site a bloqu\u00e9 cette demande. Patientez un instant puis r\u00e9essayez."
+            ],
+            "The server took too long or failed to answer (error %d). Please try again.": [
+                "Le serveur a mis trop de temps ou n'a pas pu r\u00e9pondre (erreur %d). Veuillez r\u00e9essayer."
+            ],
+            "The server sent an unexpected answer (status %d). Please try again.": [
+                "Le serveur a envoy\u00e9 une r\u00e9ponse inattendue (statut %d). Veuillez r\u00e9essayer."
             ]
         }
     }
